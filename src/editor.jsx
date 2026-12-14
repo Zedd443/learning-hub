@@ -9,6 +9,7 @@ import {
   kinds,
   questions,
   normalizeSafe,
+  numericValue,
   encode,
   path,
 } from "./model";
@@ -180,6 +181,15 @@ export default function Editor({ d, t, item, close, commit }) {
         ];
       if (t === "assessments" && !qs.length && !r.url && !r.instructions)
         throw Error("Add instructions, questions or an exam URL");
+      if (
+        t === "assessments" &&
+        qs.some(
+          (q) =>
+            q.type === "Numeric answer" &&
+            !Number.isFinite(numericValue(q.answer)),
+        )
+      )
+        throw Error("Numeric answer keys must be a finite number or fraction.");
       await commit((data) => {
         data.documents = docs;
         if (t === "resources")
@@ -432,11 +442,28 @@ export default function Editor({ d, t, item, close, commit }) {
                   <label>
                     Answer key or grading notes
                     <input
-                      required={questions.indexOf(q.type) < 2}
+                      required={
+                        questions.indexOf(q.type) < 2 ||
+                        q.type === "Numeric answer"
+                      }
                       value={q.answer || ""}
                       onChange={(e) => update({ answer: e.target.value })}
                     />
                   </label>
+                  {q.type === "Numeric answer" && (
+                    <label>
+                      Absolute tolerance (0 for exact answers)
+                      <input
+                        type="number"
+                        min="0"
+                        step="any"
+                        value={q.tolerance ?? 0}
+                        onChange={(e) =>
+                          update({ tolerance: Number(e.target.value) })
+                        }
+                      />
+                    </label>
+                  )}
                 </section>
               );
             })}

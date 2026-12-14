@@ -1,0 +1,462 @@
+{
+  "S0Kuis bab": {
+    "fields": {
+      "url": [
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/mit18_01scf10_exam1/"
+      ],
+      "sourceLabel": [
+        null,
+        "MIT 18.01SC \u00b7 Exam 1"
+      ],
+      "duration": [
+        "3 \u00d7 20 min",
+        "20 min"
+      ],
+      "instructions": [
+        "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers.",
+        "Open the exam page and use the PDF question numbers below. Submit only the requested numerical checkpoints. This scores the checkpoints, not the full MIT exam or written reasoning."
+      ]
+    },
+    "questions": [
+      {
+        "id": "S0Kuis bab-ocw-1",
+        "assessment": "S0Kuis bab",
+        "title": "PDF Q3 \u00b7 Total distance in meters (number only)",
+        "type": "Numeric answer",
+        "answer": "22",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0817fc547c8edd2c29172f670a4d1d66_MIT18_01SCF10_exam1sol.pdf"
+      },
+      {
+        "id": "S0Kuis bab-ocw-2",
+        "assessment": "S0Kuis bab",
+        "title": "PDF Q6a \u00b7 Value of f(0)",
+        "type": "Numeric answer",
+        "answer": "0",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0817fc547c8edd2c29172f670a4d1d66_MIT18_01SCF10_exam1sol.pdf"
+      },
+      {
+        "id": "S0Kuis bab-ocw-3",
+        "assessment": "S0Kuis bab",
+        "title": "PDF Q6b \u00b7 Value of f\u2032(0)",
+        "type": "Numeric answer",
+        "answer": "1",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0817fc547c8edd2c29172f670a4d1d66_MIT18_01SCF10_exam1sol.pdf"
+      }
+    ]
+  },
+  "S0Tes mingguan": {
+    "fields": {
+      "url": [
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/mit18_01scf10_exam2/"
+      ],
+      "sourceLabel": [
+        null,
+        "MIT 18.01SC \u00b7 Exam 2"
+      ],
+      "duration": [
+        "60 min",
+        "30 min"
+      ],
+      "instructions": [
+        "Solve six problems, including one optimization problem and one integral for density normalization.",
+        "Open the exam page and use the PDF question numbers below. Submit only the requested numerical checkpoints. This scores the checkpoints, not the full MIT exam or written reasoning."
+      ]
+    },
+    "questions": [
+      {
+        "id": "S0Tes mingguan-ocw-1",
+        "assessment": "S0Tes mingguan",
+        "title": "PDF Q1b \u00b7 Quadratic approximation to ln(1.2) about x = 1",
+        "type": "Numeric answer",
+        "answer": "0.18",
+        "tolerance": 1e-08,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8bc1745cc348551cb9b30fb6cc7f9ecf_MIT18_01SCF10_exam2sol.pdf"
+      },
+      {
+        "id": "S0Tes mingguan-ocw-2",
+        "assessment": "S0Tes mingguan",
+        "title": "PDF Q2 \u00b7 Height increase in ft/min (round to at least 4 decimal places)",
+        "type": "Numeric answer",
+        "answer": "0.3819718634205488",
+        "tolerance": 5e-05,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8bc1745cc348551cb9b30fb6cc7f9ecf_MIT18_01SCF10_exam2sol.pdf"
+      },
+      {
+        "id": "S0Tes mingguan-ocw-3",
+        "assessment": "S0Tes mingguan",
+        "title": "PDF Q4 \u00b7 Ratio of cylinder height to radius, h/r, at the minimum",
+        "type": "Numeric answer",
+        "answer": "1",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8bc1745cc348551cb9b30fb6cc7f9ecf_MIT18_01SCF10_exam2sol.pdf"
+      }
+    ]
+  },
+  "S1Kuis bab": {
+    "fields": {
+      "url": [
+        "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/",
+        "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam1_s10/"
+      ],
+      "sourceLabel": [
+        null,
+        "MIT 18.06 \u00b7 Exam 1"
+      ],
+      "duration": [
+        "3 \u00d7 20 min",
+        "20 min"
+      ],
+      "instructions": [
+        "Work with vector spaces, inverses, rank, determinants, orthogonality, eigenvalues, singular value decomposition, and least squares. Import, clean, and visualize data.",
+        "Open the exam page and use the PDF question numbers below. Submit only the requested numerical checkpoints. This scores the checkpoints, not the full MIT exam or written reasoning."
+      ],
+      "sources": [
+        [
+          "https://www.khanacademy.org/math/statistics-probability"
+        ],
+        []
+      ]
+    },
+    "questions": [
+      {
+        "id": "S1Kuis bab-ocw-1",
+        "assessment": "S1Kuis bab",
+        "title": "PDF Q1a \u00b7 Rank of R",
+        "type": "Numeric answer",
+        "answer": "1",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/b7efef974f7a2c8b5c925f5ea8fc9152_MIT18_06S10_exam1_s10_sol.pdf"
+      },
+      {
+        "id": "S1Kuis bab-ocw-2",
+        "assessment": "S1Kuis bab",
+        "title": "PDF Q1a \u00b7 Entry in row 1, column 3 of R",
+        "type": "Numeric answer",
+        "answer": "-5",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/b7efef974f7a2c8b5c925f5ea8fc9152_MIT18_06S10_exam1_s10_sol.pdf"
+      },
+      {
+        "id": "S1Kuis bab-ocw-3",
+        "assessment": "S1Kuis bab",
+        "title": "PDF Q1b \u00b7 Third entry of the original vector b",
+        "type": "Numeric answer",
+        "answer": "20",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/b7efef974f7a2c8b5c925f5ea8fc9152_MIT18_06S10_exam1_s10_sol.pdf"
+      }
+    ]
+  },
+  "S1Tes mingguan": {
+    "fields": {
+      "url": [
+        "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/",
+        "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam2_s10/"
+      ],
+      "sourceLabel": [
+        null,
+        "MIT 18.06 \u00b7 Exam 2"
+      ],
+      "duration": [
+        "60 min",
+        "30 min"
+      ],
+      "instructions": [
+        "Reproduce a least-squares solution in R and inspect residuals. Create summary plots.",
+        "Open the exam page and use the PDF question numbers below. Submit only the requested numerical checkpoints. This scores the checkpoints, not the full MIT exam or written reasoning."
+      ],
+      "sources": [
+        [
+          "https://www.khanacademy.org/math/statistics-probability"
+        ],
+        []
+      ]
+    },
+    "questions": [
+      {
+        "id": "S1Tes mingguan-ocw-1",
+        "assessment": "S1Tes mingguan",
+        "title": "PDF Q1a \u00b7 Entry in row 1, column 1 of P",
+        "type": "Numeric answer",
+        "answer": "2/7",
+        "tolerance": 5e-05,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/d669bf89c103559d51427d0916c5db61_MIT18_06S10_exam2_s10_soln.pdf"
+      },
+      {
+        "id": "S1Tes mingguan-ocw-2",
+        "assessment": "S1Tes mingguan",
+        "title": "PDF Q1a \u00b7 Entry in row 3, column 3 of P",
+        "type": "Numeric answer",
+        "answer": "9/14",
+        "tolerance": 5e-05,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/d669bf89c103559d51427d0916c5db61_MIT18_06S10_exam2_s10_soln.pdf"
+      },
+      {
+        "id": "S1Tes mingguan-ocw-3",
+        "assessment": "S1Tes mingguan",
+        "title": "PDF Q1c \u00b7 Trace of P",
+        "type": "Numeric answer",
+        "answer": "1",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/d669bf89c103559d51427d0916c5db61_MIT18_06S10_exam2_s10_soln.pdf"
+      }
+    ]
+  },
+  "C0Kuis bab": {
+    "fields": {
+      "url": [
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/mit18_01scf10_exam1/"
+      ],
+      "sourceLabel": [
+        null,
+        "MIT 18.01SC \u00b7 Exam 1"
+      ],
+      "duration": [
+        "3 \u00d7 20 min",
+        "20 min"
+      ],
+      "instructions": [
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations.",
+        "Open the exam page and use the PDF question numbers below. Submit only the requested numerical checkpoints. This scores the checkpoints, not the full MIT exam or written reasoning."
+      ],
+      "sources": [
+        [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/"
+        ],
+        [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam1_s10/"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "id": "C0Kuis bab-ocw-1",
+        "assessment": "C0Kuis bab",
+        "title": "PDF Q3 \u00b7 Total distance in meters (number only)",
+        "type": "Numeric answer",
+        "answer": "22",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0817fc547c8edd2c29172f670a4d1d66_MIT18_01SCF10_exam1sol.pdf"
+      },
+      {
+        "id": "C0Kuis bab-ocw-2",
+        "assessment": "C0Kuis bab",
+        "title": "PDF Q6a \u00b7 Value of f(0)",
+        "type": "Numeric answer",
+        "answer": "0",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0817fc547c8edd2c29172f670a4d1d66_MIT18_01SCF10_exam1sol.pdf"
+      },
+      {
+        "id": "C0Kuis bab-ocw-3",
+        "assessment": "C0Kuis bab",
+        "title": "PDF Q6b \u00b7 Value of f\u2032(0)",
+        "type": "Numeric answer",
+        "answer": "1",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/0817fc547c8edd2c29172f670a4d1d66_MIT18_01SCF10_exam1sol.pdf"
+      }
+    ]
+  },
+  "C0Tes mingguan": {
+    "fields": {
+      "url": [
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+        "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/mit18_01scf10_exam2/"
+      ],
+      "sourceLabel": [
+        null,
+        "MIT 18.01SC \u00b7 Exam 2"
+      ],
+      "duration": [
+        "60 min",
+        "30 min"
+      ],
+      "instructions": [
+        "Solve six calculus problems and two systems of equations. Check solutions by substitution.",
+        "Open the exam page and use the PDF question numbers below. Submit only the requested numerical checkpoints. This scores the checkpoints, not the full MIT exam or written reasoning."
+      ],
+      "sources": [
+        [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/"
+        ],
+        [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/mit18_06s10_exam2_s10/"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "id": "C0Tes mingguan-ocw-1",
+        "assessment": "C0Tes mingguan",
+        "title": "PDF Q1b \u00b7 Quadratic approximation to ln(1.2) about x = 1",
+        "type": "Numeric answer",
+        "answer": "0.18",
+        "tolerance": 1e-08,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8bc1745cc348551cb9b30fb6cc7f9ecf_MIT18_01SCF10_exam2sol.pdf"
+      },
+      {
+        "id": "C0Tes mingguan-ocw-2",
+        "assessment": "C0Tes mingguan",
+        "title": "PDF Q2 \u00b7 Height increase in ft/min (round to at least 4 decimal places)",
+        "type": "Numeric answer",
+        "answer": "0.3819718634205488",
+        "tolerance": 5e-05,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8bc1745cc348551cb9b30fb6cc7f9ecf_MIT18_01SCF10_exam2sol.pdf"
+      },
+      {
+        "id": "C0Tes mingguan-ocw-3",
+        "assessment": "C0Tes mingguan",
+        "title": "PDF Q4 \u00b7 Ratio of cylinder height to radius, h/r, at the minimum",
+        "type": "Numeric answer",
+        "answer": "1",
+        "tolerance": 0,
+        "solutionUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/8bc1745cc348551cb9b30fb6cc7f9ecf_MIT18_01SCF10_exam2sol.pdf"
+      }
+    ]
+  },
+  "A3Kuis bab": {
+    "fields": {
+      "url": [
+        "https://openstax.org/books/principles-financial-accounting/pages/10-multiple-choice",
+        "https://openstax.org/books/principles-financial-accounting/pages/10-multiple-choice"
+      ],
+      "sourceLabel": [
+        null,
+        "OpenStax \u00b7 Chapter 10 Multiple Choice"
+      ],
+      "duration": [
+        "3 \u00d7 20 min",
+        "15 min"
+      ],
+      "instructions": [
+        "Calculate depreciation and carrying amounts. Connect liabilities, equity, income, financial position, and cash flows.",
+        "Use the numbered questions from OpenStax and answer with A, B, C or D in the displayed option order. This is an inventory checkpoint, not a full financial accounting exam."
+      ],
+      "sources": [
+        [
+          "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html"
+        ],
+        []
+      ]
+    },
+    "questions": [
+      {
+        "title": "Chapter 10 \u00b7 Multiple choice Q1",
+        "type": "Multiple choice",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": "D",
+        "solutionUrl": "https://openstax.org/books/principles-financial-accounting/pages/chapter-10",
+        "id": "A3Kuis bab-openstax-1",
+        "assessment": "A3Kuis bab"
+      },
+      {
+        "title": "Chapter 10 \u00b7 Multiple choice Q3",
+        "type": "Multiple choice",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": "A",
+        "solutionUrl": "https://openstax.org/books/principles-financial-accounting/pages/chapter-10",
+        "id": "A3Kuis bab-openstax-2",
+        "assessment": "A3Kuis bab"
+      },
+      {
+        "title": "Chapter 10 \u00b7 Multiple choice Q5",
+        "type": "Multiple choice",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": "A",
+        "solutionUrl": "https://openstax.org/books/principles-financial-accounting/pages/chapter-10",
+        "id": "A3Kuis bab-openstax-3",
+        "assessment": "A3Kuis bab"
+      }
+    ]
+  },
+  "A3Tes mingguan": {
+    "fields": {
+      "url": [
+        "https://openstax.org/books/principles-financial-accounting/pages/10-multiple-choice",
+        "https://openstax.org/books/principles-financial-accounting/pages/10-exercise-set-a"
+      ],
+      "sourceLabel": [
+        null,
+        "OpenStax \u00b7 Chapter 10 Exercise Set A"
+      ],
+      "duration": [
+        "60 min",
+        "25 min"
+      ],
+      "instructions": [
+        "Submit four consistent financial statements and reconcile ending cash.",
+        "Use Exercise Set A and enter the specific values requested. The numeric key is calculated from the published inputs. This is an inventory checkpoint, not a full financial accounting exam."
+      ],
+      "sources": [
+        [
+          "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html"
+        ],
+        []
+      ]
+    },
+    "questions": [
+      {
+        "title": "EA 1 \u00b7 Total goods available for sale (units)",
+        "type": "Numeric answer",
+        "answer": "600",
+        "tolerance": 0,
+        "id": "A3Tes mingguan-openstax-1",
+        "assessment": "A3Tes mingguan"
+      },
+      {
+        "title": "EA 1 \u00b7 Total cost of goods available for sale (USD)",
+        "type": "Numeric answer",
+        "answer": "46580",
+        "tolerance": 0,
+        "id": "A3Tes mingguan-openstax-2",
+        "assessment": "A3Tes mingguan"
+      },
+      {
+        "title": "EA 3 \u00b7 Inventory value using lower of cost or market per item (USD)",
+        "type": "Numeric answer",
+        "answer": "922",
+        "tolerance": 0,
+        "id": "A3Tes mingguan-openstax-3",
+        "assessment": "A3Tes mingguan"
+      },
+      {
+        "title": "EA 5a \u00b7 Ending inventory using periodic FIFO (USD)",
+        "type": "Numeric answer",
+        "answer": "750",
+        "tolerance": 0,
+        "id": "A3Tes mingguan-openstax-4",
+        "assessment": "A3Tes mingguan"
+      },
+      {
+        "title": "EA 5b \u00b7 Ending inventory using periodic LIFO (USD)",
+        "type": "Numeric answer",
+        "answer": "500",
+        "tolerance": 0,
+        "id": "A3Tes mingguan-openstax-5",
+        "assessment": "A3Tes mingguan"
+      }
+    ]
+  }
+}

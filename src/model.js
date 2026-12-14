@@ -32,6 +32,7 @@ export const questions = [
   "Multiple choice",
   "True / false",
   "Short answer",
+  "Numeric answer",
   "Essay",
   "Problem set",
   "Practical assignment",
@@ -149,20 +150,39 @@ export function remove(d, t, id) {
   for (const key of ["links", "questions", "attempts", "bookmarks"])
     d[key] = d[key].filter((x) => x[singular(t)] !== id);
 }
-export function grade(qs, answers, pass) {
+// Supports plain decimals, scientific notation and simple fractions. No expression evaluation.
+export function numericValue(value) {
+  if (typeof value !== "string") return NaN;
+  const parts = value
+    .trim()
+    .replaceAll("−", "-")
+    .split(/\s*\/\s*/);
+  const number = /^[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:e[+-]?[0-9]+)?$/i;
   if (
-    !qs.length ||
-    qs.some((q) => !questions.slice(0, 3).includes(q.type) || !q.answer)
+    parts.length > 2 ||
+    parts.some((part) => !number.test(part) || !Number.isFinite(Number(part)))
   )
-    return { status: "Submitted" };
-  const score = Math.round(
-    (100 *
-      qs.filter(
-        (q) =>
-          answers[q.id]?.trim().toLowerCase() === q.answer.trim().toLowerCase(),
-      ).length) /
-      qs.length,
-  );
+    return NaN;
+  const valueNumber =
+    parts.length === 1 ? Number(parts[0]) : Number(parts[0]) / Number(parts[1]);
+  return Number.isFinite(valueNumber) ? valueNumber : NaN;
+}
+export function answerResult(q, response) {
+  if (!q.answer || !questions.slice(0, 4).includes(q.type)) return null;
+  if (q.type === "Numeric answer") {
+    const key = numericValue(q.answer),
+      entered = numericValue(response);
+    return (
+      Math.abs(key - entered) <=
+      (q.tolerance ?? 0) + Number.EPSILON * Math.abs(key) * 4
+    );
+  }
+  return response?.trim().toLowerCase() === q.answer.trim().toLowerCase();
+}
+export function grade(qs, answers, pass) {
+  const results = qs.map((q) => answerResult(q, answers[q.id]));
+  if (!results.length || results.includes(null)) return { status: "Submitted" };
+  const score = Math.round((100 * results.filter(Boolean).length) / qs.length);
   return { score, status: score >= pass ? "Passed" : "Failed" };
 }
 export function normalize(url) {

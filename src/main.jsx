@@ -56,6 +56,7 @@ import {
   resourceTrackingAllowed,
   remove,
   grade,
+  answerResult,
   download,
   merge,
   parseImport,
@@ -388,8 +389,8 @@ function Hub() {
         )}
         <div className="inner">
           <small>
-            {x.demo && "Demo · "}
-            {[x.institution || p.programs?.title, x.type, x.duration]
+            {!exam && x.demo && "Demo · "}
+            {[x.institution || p.programs?.title, !exam && x.type, x.duration]
               .filter(Boolean)
               .join(" · ")}
           </small>
@@ -409,14 +410,7 @@ function Hub() {
             </small>
           )}
           {t === "programs" && <p>{x.description}</p>}
-          {exam ? (
-            <small>
-              {x.due ? "Due " + x.due : "Available now"} · Pass {x.pass}% ·{" "}
-              {p.modules?.title || p.courses?.title || p.semesters?.title}
-            </small>
-          ) : (
-            progress(t, x)
-          )}
+          {exam ? x.due && <small>Due {x.due}</small> : progress(t, x)}
           {(course || res || exam || t === "lessons") && badge(t, x)}
           <div className="row bottom">
             {controls(t, x)}
@@ -985,22 +979,29 @@ function Hub() {
         {header(a.title, controls(page, a))}
         <div className="panel">
           {badge(page, a)}
-          <p>
-            {a.type} · {a.duration} · Pass {a.pass}%
-          </p>
+          {a.duration && <p>{a.duration}</p>}
           <p>{a.instructions}</p>
-          {[a.url, ...(a.sources || [])].filter(Boolean).map((u, i) => (
-            <a
-              className="button"
-              href={u}
-              key={u}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Exam source {i + 1}
-              <ExternalLink />
-            </a>
-          ))}
+          {!qs.length && !running && (
+            <p>
+              Work from the linked material. This assessment does not have an
+              automatic score.
+            </p>
+          )}
+          {[...new Set([a.url, ...(a.sources || [])].filter(Boolean))].map(
+            (u, i) => (
+              <a
+                className="button"
+                href={u}
+                key={u}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {(u === a.url && a.sourceLabel) ||
+                  (i === 0 ? "Open source" : "Source " + (i + 1))}
+                <ExternalLink />
+              </a>
+            ),
+          )}
           {!running ? (
             <button className="primary" onClick={start}>
               {last ? "New attempt" : "Start assessment"}
@@ -1019,6 +1020,16 @@ function Hub() {
                 ))}
               </div>
               <h3>{q?.title || "Work and answers"}</h3>
+              {q?.type === "Numeric answer" && (
+                <p>Enter a number or fraction. Do not include units.</p>
+              )}
+              {!qs.length &&
+                d.questions.some((item) => item.assessment === id) && (
+                  <p>
+                    This attempt predates the question set. To use the new
+                    questions, submit this attempt, then select New attempt.
+                  </p>
+                )}
               {q?.options?.length ? (
                 q.options.map((o) => (
                   <label key={o}>
@@ -1048,7 +1059,12 @@ function Hub() {
                     clearTimeout(e.target.autosave);
                     saveAnswer(e.target.value);
                   }}
-                  placeholder="Enter your work. Leave the field to save."
+                  rows={q?.type === "Numeric answer" ? 2 : 6}
+                  placeholder={
+                    q?.type === "Numeric answer"
+                      ? "Number or fraction"
+                      : "Enter your work. Leave the field to save."
+                  }
                 />
               )}
               <button className="primary" onClick={submit}>
@@ -1066,14 +1082,37 @@ function Hub() {
               <summary>
                 {x.date} · {x.status} {x.score != null && x.score + "%"}
               </summary>
-              {x.snapshot?.map((v) => (
-                <p key={v.id}>
-                  {v.title} — {x.answers[v.id]}{" "}
-                  {x.status !== "In progress" &&
-                    v.answer &&
-                    " · Key: " + v.answer}
-                </p>
-              ))}
+              {x.snapshot?.map((v) => {
+                const result =
+                  x.status === "In progress"
+                    ? null
+                    : answerResult(v, x.answers[v.id]);
+                return (
+                  <p key={v.id}>
+                    {v.title} — {x.answers[v.id] || "No answer"}
+                    {result !== null &&
+                      (result ? " · Correct" : " · Incorrect")}
+                    {x.status !== "In progress" &&
+                      v.answer &&
+                      " · Key: " + v.answer}
+                  </p>
+                );
+              })}
+              {x.status !== "In progress" &&
+                [
+                  ...new Set(
+                    x.snapshot.flatMap((v) =>
+                      v.solutionUrl ? [v.solutionUrl] : [],
+                    ),
+                  ),
+                ].map((url, i) => (
+                  <p key={url}>
+                    <a href={url} target="_blank" rel="noreferrer">
+                      Official solutions{i ? " " + (i + 1) : ""}{" "}
+                      <ExternalLink />
+                    </a>
+                  </p>
+                ))}
               <p>{x.answers.work}</p>
               {x.status === "Submitted" && (
                 <form

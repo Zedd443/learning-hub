@@ -71,3 +71,12 @@ React with Vite, local Inter fonts, Lucide, Papa Parse and PDF.js. The frontend 
 - POST /api/progress applies individual learning actions atomically. POST /api/extension accepts a paired bearer key with lookup, add, save, start, manual and complete actions. All writes require X-Hub: 1. Keep the service on loopback.
 
 Run `npm test` and `python -m unittest discover -s tests` using the installed environment. The Python suite uses temporary databases. Run `npm run build` to check the production bundle.
+
+
+## Built-in assessment grading
+
+Eight starter assessments use 26 numbered checkpoints, with at least one pack in each curriculum. The Calculus and Engineering Mathematics packs point to distinct MIT OCW 18.01SC Exam 1 and Exam 2 document pages. Linear Algebra and R uses selected linear algebra checkpoints from MIT 18.06 Exam 1 and Exam 2; the packs do not grade R work. Accounting uses selected inventory exercises from OpenStax *Principles of Accounting, Volume 1: Financial Accounting*, chapter 10 (Mitchell Franklin, Patty Graybeal, and Dixon Cooper; [free access](https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters)). The multiple-choice answers match the published key. Exercise Set A numeric keys were calculated from the original inputs and are not official OpenStax keys.
+
+Open the linked source and use the question numbers shown by the app. The original exam documents and question text are not bundled. Grading covers only the selected answers; it does not award credit for working, interpret symbolic equations, or grade the entire source document. Numeric inputs accept decimal values, simple fractions, and scientific notation. Official solutions, where available, are linked in the attempt after submission. The remaining assessments retain their existing external links and manual grading.
+
+Schema migration v3 updates only unedited starter entries without a user question bank. Existing submissions and in-progress attempts are preserved. An earlier attempt with no question snapshot can be submitted as notes; choose New attempt to load the new checkpoints.

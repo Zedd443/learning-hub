@@ -75,3 +75,35 @@ test("previewing courses and zero-only legacy records do not start learning", ()
   d.progress[0].started = true;
   assert.equal(status(d, "lessons", l), "In progress");
 });
+
+test("numeric assessment grading accepts equivalent fractions and applies tolerance", () => {
+  const qs = [
+    { id: "a", type: "Numeric answer", answer: "1/2", tolerance: 0.001 },
+  ];
+  for (const a of ["2/4", ".5", "0.5009", "5e-1"])
+    assert.deepEqual(grade(qs, { a }, 80), { score: 100, status: "Passed" });
+  for (const a of ["", "0.502", "5/0", "0x1", "1-0.5", "0.5 m", "Infinity"])
+    assert.deepEqual(grade(qs, { a }, 80), { score: 0, status: "Failed" });
+  assert.equal(grade(qs, {}, 80).score, 0);
+});
+
+test("all keyed starter assessments grade from their own answer bank", () => {
+  const d = demo();
+  const ids = new Set(d.questions.map((q) => q.assessment));
+  assert.equal(ids.size, 8);
+  assert.equal(d.questions.length, 26);
+  assert.deepEqual(
+    new Set([...ids].map((id) => id[0])),
+    new Set(["A", "C", "S"]),
+  );
+  for (const id of ids) {
+    const a = d.assessments.find((x) => x.id === id);
+    const qs = d.questions.filter((q) => q.assessment === id);
+    assert.equal(
+      grade(qs, Object.fromEntries(qs.map((q) => [q.id, q.answer])), a.pass)
+        .score,
+      100,
+    );
+    assert.equal(grade(qs, {}, a.pass).score, 0);
+  }
+});

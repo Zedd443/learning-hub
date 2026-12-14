@@ -64,3 +64,23 @@ def upgrade_enrollments(state, force=False):
         l["id"] == state["prefs"]["lastLesson"] and l.get("started") for l in state["lessons"]
     ):
         state["prefs"].pop("lastLesson", None)
+
+
+ASSESSMENT_PACKS = json.loads(
+    Path(__file__).with_name("003_assessment_packs.json").read_text(encoding="utf-8")
+)
+
+
+def upgrade_assessments(state):
+    """Install vetted packs only where the original source is still in use."""
+    occupied = {q.get("assessment") for q in state["questions"]}
+    for assessment in state["assessments"]:
+        pack = ASSESSMENT_PACKS.get(assessment.get("id"))
+        if not assessment.get("demo") or not pack or assessment["id"] in occupied:
+            continue
+        fields = pack["fields"]
+        if any(assessment.get(k) != before for k, (before, _) in fields.items()):
+            continue
+        for k, (_, after) in fields.items():
+            assessment[k] = after
+        state["questions"].extend(pack["questions"])

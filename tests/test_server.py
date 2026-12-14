@@ -152,3 +152,33 @@ class TestHub(unittest.TestCase):
         self.assertNotIn("started", result["lessons"][0])
         self.assertEqual(len(result["progress"]), 1)
         self.assertEqual(result["progress"][0]["position"], 30)
+
+    def test_assessment_pack_migration_keeps_attempts_and_custom_sources(self):
+        from migrations.upgrade import ASSESSMENT_PACKS
+        ids = ["S0Kuis bab", "S0Tes mingguan"]
+        old_id, edited_id = ids
+        self.state["questions"] = [
+            q for q in self.state["questions"] if q["assessment"] not in ids
+        ]
+        for a in self.state["assessments"]:
+            if a["id"] in ids:
+                for k, (before, _) in ASSESSMENT_PACKS[a["id"]]["fields"].items():
+                    if before is None:
+                        a.pop(k, None)
+                    else:
+                        a[k] = before
+                if a["id"] == edited_id:
+                    a["url"] = "https://example.org/my-exam"
+        self.state["attempts"] = [dict(id="old", assessment=old_id, snapshot=[], answers={"work":"My existing answer"}, status="In progress") | {"pass": 80}]
+        self.assertEqual(self.save().status_code, 200)
+        with sqlite3.connect(server.HOME / "hub.sqlite") as conn:
+            conn.execute("PRAGMA user_version=2")
+        actual = self.client.get("/api/state").json()
+        by_id = {a["id"]: a for a in actual["assessments"]}
+        self.assertTrue(by_id[old_id]["url"].endswith("/mit18_01scf10_exam1/"))
+        self.assertEqual(by_id[edited_id]["url"], "https://example.org/my-exam")
+        self.assertEqual(sum(q["assessment"] == old_id for q in actual["questions"]), 3)
+        self.assertEqual(sum(q["assessment"] == edited_id for q in actual["questions"]), 0)
+        self.assertEqual(actual["attempts"][0]["snapshot"], [])
+        self.assertEqual(actual["attempts"][0]["answers"]["work"], "My existing answer")
+        self.assertEqual(self.client.get("/api/state").json()["questions"], actual["questions"])

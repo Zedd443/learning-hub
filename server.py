@@ -3,11 +3,12 @@ from pathlib import Path
 from contextlib import contextmanager
 from urllib.parse import urlsplit, parse_qs, parse_qsl, urlencode
 import re
+import math
 from fastapi import FastAPI, Request, HTTPException, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import JSONResponse
 from metadata import metadata
-from migrations.upgrade import upgrade_records, upgrade_enrollments, meaningful
+from migrations.upgrade import upgrade_records, upgrade_enrollments, upgrade_assessments, meaningful
 
 ROOT = Path(__file__).parent.resolve()
 HOME = Path(os.getenv("HUB_DATA", ROOT / "data")).resolve()
@@ -71,6 +72,14 @@ def db(write=False):
                 replace(conn, saved)
                 conn.execute("PRAGMA user_version=2")
             conn.commit()
+        if conn.execute("PRAGMA user_version").fetchone()[0] < 3:
+            conn.execute("BEGIN IMMEDIATE")
+            if conn.execute("PRAGMA user_version").fetchone()[0] < 3:
+                saved = read(conn)
+                upgrade_assessments(saved)
+                replace(conn, saved)
+                conn.execute("PRAGMA user_version=3")
+            conn.commit()
         conn.execute("BEGIN IMMEDIATE" if write else "BEGIN")
         yield conn
         conn.commit()
@@ -133,7 +142,7 @@ def validate(table, r, conn):
             check(isinstance(r[k], str), "Expected text for " + k)
     if table not in ["links", "progress", "attempts", "bookmarks"]:
         check(r.get("title", "").strip(), "Missing title in " + table)
-    for key in ["thumbnail", "url"]:
+    for key in ["thumbnail", "url", "solutionUrl"]:
         if r.get(key) and not (
             key == "url" and table == "resources" and r[key].startswith("pdf:")
         ):
@@ -178,6 +187,7 @@ def validate(table, r, conn):
                 "Multiple choice",
                 "True / false",
                 "Short answer",
+                "Numeric answer",
                 "Essay",
                 "Problem set",
                 "Practical assignment",
@@ -190,6 +200,16 @@ def validate(table, r, conn):
             isinstance(options, list) and all(isinstance(o, str) for o in options),
             "Invalid answer options",
         )
+        if r["type"] == "Numeric answer":
+            parts = re.split(r"\s*/\s*", r.get("answer", "").strip())
+            numeric = r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?"
+            check(len(parts) <= 2 and all(re.fullmatch(numeric, p) for p in parts),
+                  "Use a number or fraction as the answer")
+            for part in parts:
+                check(math.isfinite(float(part)), "Use a finite number")
+            check(len(parts) != 2 or float(parts[1]) != 0, "Zero denominator")
+            check(len(parts) == 1 or math.isfinite(float(parts[0]) / float(parts[1])), "Use a finite fraction")
+            number(r.get("tolerance", 0), 0, 1e12)
         if r["type"] in ("Multiple choice", "True / false"):
             check(
                 len(set(options)) >= 2 and r.get("answer") in options,
