@@ -3,8 +3,8 @@
   <meta charset="UTF-8" /><title>Learning Hub</title>
   <style>
     body {
-      width: 290px;
-      font: 15px system-ui;
+      width: 340px;
+      font: 18px system-ui;
       color: #18181b;
       padding: 12px;
     }
@@ -36,11 +36,23 @@
   </style>
   <h2>Learning Hub</h2>
   <p id="info">Connecting…</p>
-  <button id="save">Save progress</button
-  ><button id="complete">Mark as completed</button
-  ><button id="add">Add to library</button
-  ><button id="allow">Enable auto-resume on this site</button>
-  <label>Local pairing key<input type="password" id="key" /></label
+  <button id="save" disabled>Save video position</button
+  ><button id="complete" disabled>Mark as completed</button
+  ><button id="add" disabled>Add to library</button
+  ><button id="allow" disabled>Enable auto-resume on this site</button>
+  <button id="start" disabled>Start learning</button
+  ><label
+    >Manual progress (%)
+    <input
+      type="number"
+      min="0"
+      max="100"
+      id="manualPercent"
+      disabled
+      value="0" /></label
+  ><button id="manualSave" disabled>Save percentage</button
+  ><button id="hub">Open Learning Hub settings</button
+  ><label>Local pairing key<input type="password" id="key" /></label
   ><button id="pair">Pair</button>
   <script src="popup.js"></script>
 </html>

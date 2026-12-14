@@ -51,6 +51,9 @@ import {
   find,
   status,
   percent,
+  enrolled,
+  meaningfulProgress,
+  resourceTrackingAllowed,
   remove,
   grade,
   download,
@@ -145,6 +148,7 @@ function Hub() {
       }
     });
   const install = (data) => {
+    if (current.current && data.version < current.current.version) return;
     current.current = data;
     set(data);
   };
@@ -155,7 +159,16 @@ function Hub() {
       await change(next);
       install(await api("state", next));
     });
-    queue.current = work.catch(warn);
+    queue.current = work.catch(async (e) => {
+      warn(e);
+      if (e.status === 409) {
+        try {
+          install(await api("state"));
+        } catch (reloadError) {
+          warn(reloadError);
+        }
+      }
+    });
     return work;
   }
   useEffect(() => {
@@ -163,7 +176,7 @@ function Hub() {
       queue.current
         .then(async () => {
           const next = await api("state");
-          if (!current.current || next.version !== current.current.version)
+          if (!current.current || next.version > current.current.version)
             install(next);
         })
         .catch(warn);
@@ -171,6 +184,7 @@ function Hub() {
     const refresh = () => {
       if (!document.hidden) load();
     };
+    const timer = setInterval(refresh, 5000);
     const hash = () => {
       navigate(location.hash);
       open(false);
@@ -184,6 +198,7 @@ function Hub() {
     addEventListener("hashchange", hash);
     document.addEventListener("visibilitychange", refresh);
     return () => {
+      clearInterval(timer);
       removeEventListener("hashchange", hash);
       document.removeEventListener("visibilitychange", refresh);
     };
@@ -191,7 +206,7 @@ function Hub() {
   const prefs = d?.prefs || {};
   useEffect(() => {
     document.documentElement.dataset.theme = prefs.theme || "light";
-    document.documentElement.style.fontSize = (prefs.font || 16) + "px";
+    document.documentElement.style.fontSize = (prefs.font || 18) + "px";
   }, [prefs.theme, prefs.font]);
   const target =
     fields[page] &&
@@ -201,36 +216,28 @@ function Hub() {
   const resource =
     page === "resources"
       ? target
-      : lesson && (find(d, "resources", rid) || materials(d, id)[0]);
+      : lesson &&
+        (materials(d, id).find((r) => r.id === rid) || materials(d, id)[0]);
   const record = (resource && find(d, "progress", resource.id)) || {};
-  const updateProgress = (changes) =>
-    commit((data) => {
-      const r = resource;
-      if (r) {
-        let p = find(data, "progress", r.id);
-        if (!p) {
-          p = { id: r.id, percent: 0 };
-          data.progress.push(p);
-        }
-        Object.assign(p, changes, { last: Date.now() });
-        if (changes.seconds)
-          p.percent = Math.max(
-            p.percent,
-            Math.floor((100 * changes.position) / changes.seconds),
-          );
-        if (changes.seconds && p.percent >= (data.prefs.threshold || 95))
-          p.percent = 100;
-      }
-      if (lesson) {
-        data.prefs.lastLesson = lesson.id;
-        const l = find(data, "lessons", id);
-        l.started = true;
-        if (changes.percent !== undefined) l.done = changes.percent === 100;
-      }
+  const trackingAllowed =
+    d &&
+    (lesson
+      ? enrolled(d, "lessons", lesson)
+      : resource && resourceTrackingAllowed(d, resource.id));
+  const updateProgress = (changes) => {
+    if (!trackingAllowed) return Promise.resolve();
+    const work = queue.current.then(async () => {
+      install(
+        await api("progress", {
+          resource: resource?.id,
+          lesson: lesson?.id,
+          changes,
+        }),
+      );
     });
-  useEffect(() => {
-    if (resource || lesson) updateProgress({}).catch(warn);
-  }, [resource?.id, lesson?.id]);
+    queue.current = work.catch(warn);
+    return work.catch(() => {});
+  };
   if (!d)
     return (
       <div className="loading">
@@ -323,6 +330,21 @@ function Hub() {
       </span>
     );
   }
+  function enrollmentButton(c, primary = false) {
+    return (
+      <button
+        className={primary && !c.enrolled ? "primary" : "button"}
+        onClick={() =>
+          commit((n) => {
+            const course = find(n, "courses", c.id);
+            course.enrolled = !course.enrolled;
+          })
+        }
+      >
+        {c.enrolled ? "Unenroll" : "Enroll"}
+      </button>
+    );
+  }
   function resume(c) {
     const list = lessons(d, "courses", c);
     const needed = list.filter(
@@ -395,14 +417,20 @@ function Hub() {
           ) : (
             progress(t, x)
           )}
-          {(res || exam || t === "lessons") && badge(t, x)}
+          {(course || res || exam || t === "lessons") && badge(t, x)}
           <div className="row bottom">
             {controls(t, x)}
-            <a className="button" href={course ? next.url : href(t, x.id)}>
+            {course && !x.enrolled && enrollmentButton(x, true)}
+            <a
+              className="button"
+              href={course && x.enrolled ? next.url : href(t, x.id)}
+            >
               {course
-                ? percent(d, t, x) === 100
-                  ? "Review"
-                  : "Continue learning"
+                ? !x.enrolled
+                  ? "Preview"
+                  : percent(d, t, x) === 100
+                    ? "Review"
+                    : "Continue learning"
                 : exam
                   ? status(d, t, x) === "In progress"
                     ? "Resume"
@@ -432,17 +460,27 @@ function Hub() {
     );
   }
   function dashboard() {
+    const active = d.courses.filter((c) => c.enrolled);
+    const activeLessons = d.lessons.filter((l) => enrolled(d, "lessons", l));
     const recent = d.progress
-      .slice()
-      .sort((a, b) => b.last - a.last)
-      .find((v) => v.percent < 100);
-    const link =
+      .filter(
+        (p) =>
+          meaningfulProgress(p) &&
+          p.percent < 100 &&
+          resourceTrackingAllowed(d, p.id),
+      )
+      .sort((a, b) => b.last - a.last)[0];
+    const linked =
       recent &&
-      (d.links.find(
-        (l) => l.resource === recent.id && l.lesson === prefs.lastLesson,
-      ) ||
-        d.links.find((l) => l.resource === recent.id && !l.optional));
-    const first = d.courses.find(
+      d.links.filter(
+        (l) =>
+          l.resource === recent.id &&
+          activeLessons.some((item) => item.id === l.lesson),
+      );
+    const link =
+      linked &&
+      (linked.find((l) => l.lesson === prefs.lastLesson) || linked[0]);
+    const first = active.find(
       (c) => percent(d, "courses", c) < 100 && lessons(d, "courses", c).length,
     );
     const next = link
@@ -456,9 +494,14 @@ function Hub() {
         materials(d, next.id).find((v) => percent(d, "resources", v) < 100);
     const c = next && path(d, "lessons", next).courses;
     const pending = d.assessments
-      .filter(
-        (a) => !["Passed", "Submitted"].includes(status(d, "assessments", a)),
-      )
+      .filter((a) => {
+        const p = path(d, "assessments", a);
+        return (
+          !["Passed", "Submitted"].includes(status(d, "assessments", a)) &&
+          (p.courses?.enrolled ||
+            (!p.courses && active.some((c) => c.semester === p.semesters?.id)))
+        );
+      })
       .sort((a, b) => (a.due || "z").localeCompare(b.due || "z"));
     return (
       <>
@@ -492,27 +535,16 @@ function Hub() {
           </a>
         )}
         <h2>Active curricula</h2>
-        {grid("programs", d.programs)}
-        <h2>Enrolled courses</h2>
         {grid(
-          "courses",
-          [
-            ...new Set(
-              [
-                c,
-                ...d.programs.map((p) =>
-                  d.courses.find(
-                    (x) =>
-                      path(d, "courses", x).programs.id === p.id &&
-                      percent(d, "courses", x) < 100,
-                  ),
-                ),
-                ...d.courses,
-              ].filter(Boolean),
-            ),
-          ].slice(0, 6),
+          "programs",
+          d.programs.filter((p) =>
+            active.some((c) => path(d, "courses", c).programs.id === p.id),
+          ),
         )}
-        {d.courses.length > 6 && <a href="#courses">All enrolled courses →</a>}
+        <a href="#programs">Browse all curricula</a>
+        <h2>Enrolled courses</h2>
+        {grid("courses", active.slice(0, 6))}
+        {active.length > 6 && <a href="#courses">All enrolled courses →</a>}
         <h2>Upcoming assessments</h2>
         {grid("assessments", pending.slice(0, 3))}
         <h2>Recently added resources</h2>
@@ -562,9 +594,11 @@ function Hub() {
               <ChevronDown />
               {x.title} {x.optional ? "· Elective" : ""}
               {t === "lessons" ? badge(t, x) : progress(t, x)}
+              {t === "courses" && badge(t, x)}
             </summary>
             <div className="row">
               <a href={href(t, x.id)}>Open {fields[t]}</a>
+              {t === "courses" && enrollmentButton(x)}
               {i > 0 && (
                 <Icon
                   icon={MoveUp}
@@ -599,6 +633,7 @@ function Hub() {
       p = path(d, page, x),
       next = hierarchy[hierarchy.indexOf(page) + 1];
     const ls = lessons(d, page, x);
+    const activeLessons = ls.filter((l) => enrolled(d, "lessons", l));
     const assessments = d.assessments.filter(
       (a) => path(d, "assessments", a)[page]?.id === id,
     );
@@ -636,7 +671,13 @@ function Hub() {
           )}
           {x.requirements && <p>{x.requirements}</p>}
           {progress(page, x)}
-          {ls.length > 0 && (
+          {page === "courses" && (
+            <div className="row">
+              {badge("courses", x)}
+              {enrollmentButton(x, true)}
+            </div>
+          )}
+          {activeLessons.length > 0 && (
             <a
               className="button primary"
               href={
@@ -644,8 +685,11 @@ function Hub() {
                   ? resume(x).url
                   : href(
                       "lessons",
-                      (ls.find((l) => percent(d, "lessons", l) < 100) || ls[0])
-                        .id,
+                      (
+                        activeLessons.find(
+                          (l) => percent(d, "lessons", l) < 100,
+                        ) || activeLessons[0]
+                      ).id,
                     )
               }
             >
@@ -712,6 +756,16 @@ function Hub() {
       <>
         {crumbs(page, target)}
         {header(target.title, controls(page, target))}
+        {!trackingAllowed && (
+          <div className="panel row between">
+            <span>
+              Preview mode. Enroll in{" "}
+              {course ? "this course" : "an associated course"} to save
+              progress.
+            </span>
+            {course && enrollmentButton(course, true)}
+          </div>
+        )}
         {l && (
           <button onClick={() => hide(!hidden)}>
             {hidden ? <PanelLeftOpen /> : <PanelLeftClose />}Lessons
@@ -811,6 +865,15 @@ function Hub() {
                   <ExternalLink />
                   Open original
                 </a>
+                {!r.url.startsWith("pdf:") && (
+                  <p className="tracking-note">
+                    <Puzzle />{" "}
+                    {prefs.extension
+                      ? "External tracking enabled in settings. Pair the browser extension and allow this site, then play a registered video or save progress manually."
+                      : "Track learning outside this app with the browser extension."}{" "}
+                    <a href="#settings">Browser extension setup</a>
+                  </p>
+                )}
                 {progress("resources", r)}
                 {record.seconds > 0 && (
                   <small>
@@ -825,12 +888,13 @@ function Hub() {
                     type="number"
                     min="0"
                     max="100"
+                    disabled={!trackingAllowed}
                     defaultValue={record.percent || 0}
                     onBlur={(e) => {
                       if (
                         e.target.value &&
                         e.target.validity.valid &&
-                        +e.target.value !== record.percent
+                        +e.target.value !== (record.percent || 0)
                       )
                         updateProgress({ percent: +e.target.value });
                     }}
@@ -848,8 +912,16 @@ function Hub() {
                   Previous lesson
                 </a>
               )}
+              {trackingAllowed &&
+                !(r ? meaningfulProgress(record) : l.started) && (
+                  <button onClick={() => updateProgress({ started: true })}>
+                    <PlayCircle />
+                    Start learning
+                  </button>
+                )}
               <button
                 className="primary"
+                disabled={!trackingAllowed}
                 onClick={() =>
                   updateProgress({
                     percent: (r ? record.percent === 100 : l.done) ? 0 : 100,
@@ -1046,6 +1118,7 @@ function Hub() {
     let all = [];
     for (const t of query ? Object.keys(fields) : [page])
       for (const x of d[t] || []) {
+        if (!query && page === "courses" && !x.enrolled) continue;
         const p = path(d, t, x),
           v = t === "bookmarks" ? Object.values(p).at(-2) : x;
         const key = t === "bookmarks" ? Object.keys(p).at(-2) : t;
@@ -1141,6 +1214,7 @@ function Hub() {
                 ]),
               ],
               status: [
+                "Not enrolled",
                 "Not started",
                 "In progress",
                 "Completed",
@@ -1241,7 +1315,7 @@ function Hub() {
                 }[k]
               }
               <select
-                value={prefs[k] || (k === "font" ? 16 : opts[0])}
+                value={prefs[k] || (k === "font" ? 18 : opts[0])}
                 onChange={(e) => {
                   setPref({
                     [k]: k === "font" ? +e.target.value : e.target.value,
@@ -1280,6 +1354,32 @@ function Hub() {
           <h2>
             <Puzzle /> Browser extension
           </h2>
+          <ol className="setup-steps">
+            <li>
+              Open chrome://extensions or edge://extensions in your browser,
+              enable Developer mode, and load the <code>extension/</code> folder
+              from the Learning Hub project.
+            </li>
+            <li>
+              Enable pairing below and copy the pairing key. Open the extension
+              popup on a learning page and choose Pair.
+            </li>
+            <li>
+              Open a registered resource. For automatic video resume, choose
+              Enable auto-resume on this site in the popup. Allow the website
+              permission.
+            </li>
+            <li>
+              Play a compatible video, or use Start learning / Mark as completed
+              for reading. Progress is synced to this app. Keep the local server
+              running.
+            </li>
+          </ol>
+          <p className="tracking-note">
+            Register individual video or lesson URLs. A course homepage does not
+            track every child page or an embedded cross-origin video. Use manual
+            progress for articles and unsupported players.
+          </p>
           <label>
             <input
               type="checkbox"

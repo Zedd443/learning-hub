@@ -72,10 +72,24 @@ export function materials(d, id) {
     .filter((a) => a.lesson === id)
     .map((a) => find(d, "resources", a.resource));
 }
+export function meaningfulProgress(p) {
+  return !!(p && (p.started || p.percent > 0 || p.position > 0 || p.page > 1));
+}
+export function enrolled(d, t, x) {
+  return !!path(d, t, x).courses?.enrolled;
+}
+export function resourceTrackingAllowed(d, id) {
+  const linked = d.links.filter((a) => a.resource === id);
+  return (
+    !linked.length ||
+    linked.some((a) => enrolled(d, "lessons", find(d, "lessons", a.lesson)))
+  );
+}
 export function percent(d, t, x) {
   if (t === "resources") return find(d, "progress", x.id)?.percent || 0;
   if (t === "lessons") {
-    let links = d.links.filter((l) => l.lesson === x.id && !l.optional);
+    if (!enrolled(d, t, x)) return 0;
+    const links = d.links.filter((l) => l.lesson === x.id && !l.optional);
     if (!links.length) return x.done ? 100 : 0;
     return Math.floor(
       links.reduce(
@@ -84,11 +98,13 @@ export function percent(d, t, x) {
       ) / links.length,
     );
   }
-  let list = lessons(d, t, x).filter(
-    (l) => !l.optional && !path(d, "lessons", l).courses.optional,
+  const list = lessons(d, t, x).filter(
+    (l) =>
+      !l.optional &&
+      (t === "courses" ||
+        t === "modules" ||
+        !path(d, "lessons", l).courses.optional),
   );
-  if (t === "courses" || t === "modules")
-    list = lessons(d, t, x).filter((l) => !l.optional);
   return list.length
     ? Math.floor(
         (100 * list.filter((l) => percent(d, "lessons", l) === 100).length) /
@@ -102,19 +118,22 @@ export function status(d, t, x) {
       d.attempts.filter((a) => a.assessment === x.id).at(-1)?.status ||
       "Not started"
     );
+  if (t === "courses" && !x.enrolled) return "Not enrolled";
+  if (t === "lessons" && !enrolled(d, t, x)) return "Not started";
   const p = percent(d, t, x);
-  return p === 100
-    ? "Completed"
-    : p ||
-        (t === "resources"
-          ? find(d, "progress", x.id)
-          : lessons(d, t, x).some(
-              (l) =>
-                l.started ||
-                materials(d, l.id).some((r) => find(d, "progress", r.id)),
-            ))
-      ? "In progress"
-      : "Not started";
+  if (p === 100) return "Completed";
+  const started =
+    t === "resources"
+      ? meaningfulProgress(find(d, "progress", x.id))
+      : lessons(d, t, x).some(
+          (l) =>
+            enrolled(d, "lessons", l) &&
+            (l.started ||
+              materials(d, l.id).some((r) =>
+                meaningfulProgress(find(d, "progress", r.id)),
+              )),
+        );
+  return started || p > 0 ? "In progress" : "Not started";
 }
 export function remove(d, t, id) {
   d[t] = d[t].filter((x) => x.id !== id);

@@ -1,70 +1,130 @@
 (() => {
   if (globalThis.hubCompanion) return;
   globalThis.hubCompanion = true;
-  let url = "",
-    active = false,
+
+  let url,
     video,
+    eligible = false,
+    played = false,
     previous,
+    pending = false;
+  let generation = 0,
     checking = false;
+
+  function player() {
+    return (
+      document.querySelector("video.html5-main-video") ||
+      document.querySelector("video")
+    );
+  }
+
+  function advertising() {
+    return !!document.querySelector(
+      "#movie_player.ad-showing, #movie_player.ad-interrupting",
+    );
+  }
+
+  function send(action, extra = {}) {
+    return chrome.runtime.sendMessage({ action, url, ...extra });
+  }
+
   function save() {
     if (
-      !active ||
+      !eligible ||
+      !played ||
+      pending ||
       url !== location.href ||
-      !video ||
+      video !== player() ||
+      advertising() ||
+      video.seeking ||
       !Number.isFinite(video.duration) ||
-      !video.duration ||
+      video.duration <= 0 ||
+      video.currentTime <= 0 ||
       previous === video.currentTime
     )
       return;
-    previous = video.currentTime;
-    chrome.runtime
-      .sendMessage({
-        action: "save",
-        position: previous,
-        seconds: video.duration,
+    const position = video.currentTime,
+      seconds = video.duration,
+      session = generation;
+    pending = true;
+    send("save", { position, seconds })
+      .then((result) => {
+        if (session !== generation) return;
+        if (result?.error) eligible = false;
+        else previous = position;
       })
-      .then((r) => {
-        if (r?.error) previous = null;
+      .catch(() => {})
+      .finally(() => {
+        pending = false;
       });
   }
+
+  function playing() {
+    if (eligible && !advertising()) played = true;
+  }
+
+  function unbind() {
+    video?.removeEventListener("playing", playing);
+    video?.removeEventListener("pause", save);
+    video?.removeEventListener("ended", save);
+  }
+
   async function check() {
     if (checking) return;
-    if (location.href !== url || video !== document.querySelector("video")) {
-      checking = true;
-      video?.removeEventListener("pause", save);
-      active = false;
-      url = location.href;
-      video = document.querySelector("video");
-      try {
-        const data = await chrome.runtime.sendMessage({ action: "lookup" });
-        if (!data.title || url !== location.href) return;
-        active = true;
-        if (!video) return;
-        function restore() {
-          if (
-            url !== location.href ||
-            video !== document.querySelector("video")
-          )
-            return;
-          if (
-            data.position &&
-            data.percent < 100 &&
-            data.position < video.duration
-          )
-            video.currentTime = data.position;
-          previous = video.currentTime;
-          video.addEventListener("pause", save);
-        }
-        if (video.readyState) restore();
-        else video.addEventListener("loadedmetadata", restore, { once: true });
-      } finally {
-        checking = false;
-      }
-    } else save();
+    const current = player(),
+      nextUrl = location.href;
+    if (url !== nextUrl || current !== video) {
+      unbind();
+      generation++;
+      url = nextUrl;
+      video = current;
+      eligible = played = false;
+      previous = undefined;
+    }
+    if (!video || advertising()) return;
+    if (eligible) {
+      if (!video.paused && !video.seeking) played = true;
+      save();
+      return;
+    }
+    checking = true;
+    try {
+      const session = generation;
+      const data = await send("lookup");
+      if (
+        session !== generation ||
+        url !== location.href ||
+        video !== player() ||
+        !data?.title ||
+        !data.tracking_allowed ||
+        advertising()
+      )
+        return;
+      if (!video.readyState || !Number.isFinite(video.duration)) return;
+      eligible = true;
+      if (
+        data.position > 0 &&
+        data.percent < 100 &&
+        data.position < video.duration &&
+        video.currentTime < 2
+      )
+        video.currentTime = data.position;
+      previous = video.currentTime;
+      video.addEventListener("playing", playing);
+      video.addEventListener("pause", save);
+      video.addEventListener("ended", save);
+      if (!video.paused && !video.seeking) played = true;
+    } catch {
+      // Retry when the local server becomes available again.
+    } finally {
+      checking = false;
+    }
   }
-  chrome.runtime.onMessage.addListener((m) => {
-    if (m.refresh) {
-      url = "";
+
+  chrome.runtime.onMessage.addListener((message) => {
+    if (message.refresh) {
+      unbind();
+      eligible = false;
       check();
     }
   });

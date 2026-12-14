@@ -7,6 +7,8 @@ import {
   merge,
   remove,
   percent,
+  status,
+  resourceTrackingAllowed,
   parseImport,
 } from "../src/model.js";
 const demo = () => JSON.parse(readFileSync("templates/demo.json"));
@@ -15,6 +17,7 @@ test("required lesson completion, shared resources, and cascading deletion", () 
   const c = d.courses[0];
   const l = d.lessons[0];
   const r = d.links[0].resource;
+  c.enrolled = true;
   d.progress.push({ id: r, percent: 100 });
   assert.equal(percent(d, "lessons", l), 100);
   assert.equal(percent(d, "courses", c), 25);
@@ -54,4 +57,21 @@ test("standalone course export includes ancestors and deduplicates on import", (
     n = copy.links.length;
   merge(copy, { ...x, format: "hub-1", scope: "courses" });
   assert.equal(copy.links.length, n);
+});
+
+test("previewing courses and zero-only legacy records do not start learning", () => {
+  const d = demo(),
+    c = d.courses[0],
+    l = d.lessons[0],
+    r = d.links[0].resource;
+  d.progress.push({ id: r, percent: 0, last: 100 });
+  assert.equal(status(d, "courses", c), "Not enrolled");
+  assert.equal(status(d, "lessons", l), "Not started");
+  assert.equal(resourceTrackingAllowed(d, r), false);
+  c.enrolled = true;
+  assert.equal(status(d, "courses", c), "Not started");
+  assert.equal(status(d, "lessons", l), "Not started");
+  assert.equal(resourceTrackingAllowed(d, r), true);
+  d.progress[0].started = true;
+  assert.equal(status(d, "lessons", l), "In progress");
 });

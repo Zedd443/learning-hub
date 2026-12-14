@@ -90,7 +90,9 @@ function Document({ url, progress, save }) {
 export default function Viewer({ r, p, save, url }) {
   const video = useRef(),
     frame = useRef(),
-    latest = useRef(save);
+    latest = useRef(save),
+    played = useRef(false),
+    lastSaved = useRef(0);
   latest.current = save;
   const id = youtube(r.url);
   useEffect(() => {
@@ -98,7 +100,8 @@ export default function Viewer({ r, p, save, url }) {
     const target = frame.current;
     let player,
       timer,
-      active = true;
+      active = true,
+      hasPlayed = false;
     function setup() {
       if (!active) return;
       player = new window.YT.Player(target, {
@@ -110,13 +113,20 @@ export default function Viewer({ r, p, save, url }) {
           onStateChange: (e) => {
             clearInterval(timer);
             const update = () => {
-              if (player?.getDuration?.())
+              if (
+                hasPlayed &&
+                player?.getDuration?.() &&
+                player.getCurrentTime() > 0
+              )
                 latest.current({
                   position: player.getCurrentTime(),
                   seconds: player.getDuration(),
                 });
             };
-            if (e.data === 1) timer = setInterval(update, 5000);
+            if (e.data === 1) {
+              hasPlayed = true;
+              timer = setInterval(update, 5000);
+            }
             if ([0, 2].includes(e.data)) update();
           },
         },
@@ -153,16 +163,25 @@ export default function Viewer({ r, p, save, url }) {
         ref={video}
         src={url}
         onLoadedMetadata={(e) => (e.target.currentTime = p.position || 0)}
+        onPlaying={() => (played.current = true)}
         onTimeUpdate={(e) => {
           let v = e.target;
           if (
+            played.current &&
             Number.isFinite(v.duration) &&
-            (Math.abs(v.currentTime - (p.position || 0)) > 5 || v.paused)
-          )
+            v.currentTime > 0 &&
+            Math.abs(v.currentTime - lastSaved.current) >= 5
+          ) {
+            lastSaved.current = v.currentTime;
             save({ position: v.currentTime, seconds: v.duration });
+          }
         }}
         onPause={(e) => {
-          if (Number.isFinite(e.target.duration))
+          if (
+            played.current &&
+            e.target.currentTime > 0 &&
+            Number.isFinite(e.target.duration)
+          )
             save({
               position: e.target.currentTime,
               seconds: e.target.duration,

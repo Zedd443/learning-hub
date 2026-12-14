@@ -2,9 +2,9 @@
   "programs": [
     {
       "id": "S",
-      "title": "Statistika",
+      "title": "Statistics",
       "duration": "16 weeks \u00b7 384 h",
-      "description": "Kurikulum mandiri dari dasar sampai proyek akhir.",
+      "description": "Independent study curriculum from fundamentals through the capstone project.",
       "demo": true
     }
   ],
@@ -20,14 +20,15 @@
     {
       "id": "S0",
       "semester": "Ss0",
-      "title": "Kalkulus",
-      "description": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
-      "objectives": "Selesaikan enam soal, termasuk satu optimasi dan satu integral untuk normalisasi densitas.",
+      "title": "Calculus",
+      "description": "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers.",
+      "objectives": "Solve six problems, including one optimization problem and one integral for density normalization.",
       "institution": "Harvard \u00b7 Penn State",
-      "subject": "Statistika",
+      "subject": "Statistics",
       "duration": "24 h",
       "requires": [],
-      "demo": true
+      "demo": true,
+      "enrolled": false
     }
   ],
   "modules": [],
@@ -59,7 +60,10 @@
       "assessment": "exam01",
       "type": "True / false",
       "title": "A constant has zero derivative.",
-      "options": ["True", "False"],
+      "options": [
+        "True",
+        "False"
+      ],
       "answer": "True"
     }
   ],

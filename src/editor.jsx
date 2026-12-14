@@ -24,10 +24,13 @@ export async function api(route, body) {
       : {},
   );
   const result = await response.json();
-  if (!response.ok)
-    throw Error(
+  if (!response.ok) {
+    const error = Error(
       typeof result.detail === "string" ? result.detail : "Invalid input",
     );
+    error.status = response.status;
+    throw error;
+  }
   return result;
 }
 export default function Editor({ d, t, item, close, commit }) {
@@ -139,6 +142,7 @@ export default function Editor({ d, t, item, close, commit }) {
     report("");
     try {
       let row = { ...r, id: r.id || uid() };
+      if (t === "courses") row.enrolled = !!row.enrolled;
       if (t !== "assessments") delete row.pass;
       if (!["assessments", "resources"].includes(t)) delete row.type;
       let docs = {};

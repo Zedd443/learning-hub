@@ -1,0 +1,4931 @@
+{
+  "programs": {
+    "S": {
+      "title": [
+        "Statistika",
+        "Statistics"
+      ],
+      "description": [
+        "Kurikulum mandiri dari dasar sampai proyek akhir.",
+        "Independent study curriculum from fundamentals through the capstone project."
+      ]
+    },
+    "A": {
+      "title": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "description": [
+        "Kurikulum mandiri dari dasar sampai proyek akhir.",
+        "Independent study curriculum from fundamentals through the capstone project."
+      ]
+    },
+    "C": {
+      "title": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "description": [
+        "Kurikulum mandiri dari dasar sampai proyek akhir.",
+        "Independent study curriculum from fundamentals through the capstone project."
+      ]
+    }
+  },
+  "semesters": {},
+  "courses": {
+    "S0": {
+      "title": [
+        "Kalkulus",
+        "Calculus"
+      ],
+      "description": [
+        "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+        "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Selesaikan enam soal, termasuk satu optimasi dan satu integral untuk normalisasi densitas.",
+        "Solve six problems, including one optimization problem and one integral for density normalization."
+      ]
+    },
+    "S1": {
+      "title": [
+        "Aljabar linear dan R",
+        "Linear Algebra and R"
+      ],
+      "description": [
+        "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+        "Work with vector spaces, inverses, rank, determinants, orthogonality, eigenvalues, singular value decomposition, and least squares. Import, clean, and visualize data."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Reproduksi solusi kuadrat terkecil di R dan periksa residual. Buat grafik ringkasan.",
+        "Reproduce a least-squares solution in R and inspect residuals. Create summary plots."
+      ]
+    },
+    "S2": {
+      "title": [
+        "Peluang dasar",
+        "Probability Fundamentals"
+      ],
+      "description": [
+        "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF.",
+        "Study sets, combinatorics, conditional probability, independence, Bayes' theorem, random variables, PMFs, PDFs, and CDFs."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Kerjakan kasus Bayes dan bangun CDF dari PMF. Pilih kuliah Harvard 1\u201317 sesuai topik.",
+        "Solve a Bayes' theorem problem and construct a CDF from a PMF. Select Harvard lectures 1\u201317 by topic."
+      ]
+    },
+    "S3": {
+      "title": [
+        "Distribusi dan limit",
+        "Distributions and Limit Theorems"
+      ],
+      "description": [
+        "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama.",
+        "Compare Bernoulli, binomial, Poisson, normal, gamma, and beta distributions. Calculate expectations, variances, covariances, moment-generating functions, and joint distributions."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Simulasikan 100.000 ulangan untuk LLN dan CLT. Jelaskan beda distribusi data dan rata-rata.",
+        "Simulate 100,000 repetitions to demonstrate the LLN and CLT. Explain the difference between the distribution of observations and the distribution of sample means."
+      ]
+    },
+    "S4": {
+      "title": [
+        "Estimasi titik",
+        "Point Estimation"
+      ],
+      "description": [
+        "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi.",
+        "Distinguish populations, samples, and sampling distributions. Derive method-of-moments and maximum likelihood estimators. Examine bias and consistency."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Turunkan MLE Bernoulli, Poisson dan normal. Uji bias pada tiga ukuran sampel.",
+        "Derive MLEs for Bernoulli, Poisson, and normal distributions. Evaluate bias for three sample sizes."
+      ]
+    },
+    "S5": {
+      "title": [
+        "Inferensi",
+        "Statistical Inference"
+      ],
+      "description": [
+        "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power.",
+        "Study efficiency, sufficiency, Fisher information, confidence intervals, bootstrap, null hypotheses, p-values, Type I and II errors, and statistical power."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Bandingkan cakupan interval teoritis dan bootstrap pada data simulasi.",
+        "Compare coverage of theoretical and bootstrap intervals using simulated data."
+      ]
+    },
+    "S6": {
+      "title": [
+        "Pengujian dan sampling",
+        "Hypothesis Testing and Sampling"
+      ],
+      "description": [
+        "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster.",
+        "Select Z, t, chi-square, F, likelihood ratio, or nonparametric tests. Compare random, stratified, and cluster sampling."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Rancang survei, tentukan pembobotan dan jelaskan pilihan uji untuk tiga skenario.",
+        "Design a survey, determine weights, and justify the choice of test for three scenarios."
+      ]
+    },
+    "S7": {
+      "title": [
+        "Regresi linear",
+        "Linear Regression"
+      ],
+      "description": [
+        "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi.",
+        "Derive simple and multiple OLS. Examine Gauss-Markov assumptions, residuals, interactions, VIF, heteroskedasticity, and autocorrelation."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Laporkan koefisien beserta interval, diagnosis dan satu perbaikan. Hindari klaim kausal tanpa desain yang sesuai.",
+        "Report coefficients, intervals, diagnostics, and one improvement. Avoid causal claims without an appropriate design."
+      ]
+    },
+    "S8": {
+      "title": [
+        "Model linear umum",
+        "Generalized Linear Models"
+      ],
+      "description": [
+        "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi.",
+        "Connect link functions, likelihood, logistic regression, Poisson regression, and model selection. Recognize overdispersion."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Modelkan kejadian biner dan data hitung. Interpretasikan odds ratio dan rasio laju.",
+        "Model binary outcomes and count data. Interpret odds ratios and rate ratios."
+      ]
+    },
+    "S9": {
+      "title": [
+        "Eksperimen",
+        "Experimental Design"
+      ],
+      "description": [
+        "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok.",
+        "Study randomization, blocking, factorial designs, ANOVA, ANCOVA, interactions, and group comparisons."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Rancang eksperimen dua faktor. Tetapkan unit eksperimen dan jelaskan hasil interaksi.",
+        "Design a two-factor experiment. Identify the experimental unit and explain the interaction effects."
+      ]
+    },
+    "S10": {
+      "title": [
+        "Multivariat",
+        "Multivariate Statistics"
+      ],
+      "description": [
+        "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering.",
+        "Study the multivariate normal distribution and MANOVA. Compare PCA, factor analysis, discriminant analysis, and clustering."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Terapkan PCA dan clustering pada data yang sama. Uji pengaruh standardisasi.",
+        "Apply PCA and clustering to the same data. Assess the effect of standardization."
+      ]
+    },
+    "S11": {
+      "title": [
+        "Deret waktu",
+        "Time Series Analysis"
+      ],
+      "description": [
+        "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman.",
+        "Examine stationarity, ACF, PACF, white noise, random walks, AR, MA, ARMA, ARIMA, and seasonality."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Bandingkan ARIMA dan ramalan naif pada periode uji. Periksa autokorelasi residual.",
+        "Compare ARIMA and naive forecasts on a test period. Check residual autocorrelation."
+      ]
+    },
+    "S12": {
+      "title": [
+        "Peramalan dan Bayes",
+        "Forecasting and Bayesian Inference"
+      ],
+      "description": [
+        "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior.",
+        "Apply exponential smoothing, dynamic regression, and rolling validation. Connect conjugate priors, likelihoods, and posteriors."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Catat galat setiap jendela dan tunjukkan perubahan posterior setelah data baru masuk.",
+        "Record errors for each validation window and demonstrate how the posterior changes with new data."
+      ]
+    },
+    "S13": {
+      "title": [
+        "Bayes dan pembelajaran mesin",
+        "Bayesian Modeling and Machine Learning"
+      ],
+      "description": [
+        "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+        "Study MCMC, hierarchical models, bias-variance tradeoffs, cross-validation, ridge, LASSO, trees, random forests, boosting, and SVMs."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Bandingkan tiga model dengan lipatan identik. Cek diagnostik rantai pada satu model Bayesian.",
+        "Compare three models using identical folds. Check chain diagnostics for a Bayesian model."
+      ]
+    },
+    "S14": {
+      "title": [
+        "Spesialisasi dan desain riset",
+        "Specialization and Research Design"
+      ],
+      "description": [
+        "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+        "Choose one specialization: Markov and Poisson processes, survival analysis, causal inference, Monte Carlo, or high-dimensional regularization."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Rumuskan pertanyaan dan hipotesis, tinjau literatur, pilih data, kunci periode uji dan rencana analisis.",
+        "Formulate a research question and hypotheses, review literature, select data, and lock the test period and analysis plan."
+      ]
+    },
+    "S15": {
+      "title": [
+        "Riset dan ujian akhir",
+        "Research Project and Final Examination"
+      ],
+      "description": [
+        "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+        "Clean and explore data, engineer features, estimate models, check assumptions, perform out-of-sample validation, and test robustness."
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ],
+      "objectives": [
+        "Serahkan artikel ringkas dan kode yang dapat dijalankan ulang. Pertahankan interpretasi dan batas generalisasi.",
+        "Submit a short paper and reproducible code. Defend the interpretation and limits of generalization."
+      ]
+    },
+    "A0": {
+      "title": [
+        "Akun dan persamaan",
+        "Accounts and Accounting Equation"
+      ],
+      "description": [
+        "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo.",
+        "Distinguish assets, liabilities, and equity. Record debits and credits, post journal entries to the ledger, and check balances."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Susun jurnal 20 transaksi dan telusuri satu selisih ke bukti asal.",
+        "Journalize 20 transactions and trace one discrepancy to its original evidence."
+      ]
+    },
+    "A1": {
+      "title": [
+        "Penutupan periode",
+        "Period Closing"
+      ],
+      "description": [
+        "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+        "Apply accrual accounting, adjustments, trial balances, closing entries, and statements of changes in equity."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Lengkapi siklus 50 transaksi termasuk beban terutang dan pendapatan diterima di muka.",
+        "Complete a 50-transaction accounting cycle, including accrued expenses and deferred revenue."
+      ]
+    },
+    "A2": {
+      "title": [
+        "Kas dan persediaan",
+        "Cash and Inventory"
+      ],
+      "description": [
+        "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba.",
+        "Reconcile bank accounts, estimate uncollectible receivables, and apply FIFO and weighted-average costing. Explain effects on profit."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Cocokkan saldo kas dan hitung HPP dengan dua metode dari data yang sama.",
+        "Reconcile cash balances and calculate cost of goods sold using two methods on the same data."
+      ]
+    },
+    "A3": {
+      "title": [
+        "Aset dan laporan",
+        "Assets and Financial Statements"
+      ],
+      "description": [
+        "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas.",
+        "Calculate depreciation and carrying amounts. Connect liabilities, equity, income, financial position, and cash flows."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Serahkan empat laporan yang konsisten dan rekonsiliasi kas akhir.",
+        "Submit four consistent financial statements and reconcile ending cash."
+      ]
+    },
+    "A4": {
+      "title": [
+        "Biaya produksi",
+        "Production Costs"
+      ],
+      "description": [
+        "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing.",
+        "Separate direct costs and overhead. Compare job costing, process costing, ABC, absorption costing, and variable costing."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Hitung biaya per unit dua produk dan jelaskan perbedaan alokasi.",
+        "Calculate unit costs for two products and explain allocation differences."
+      ]
+    },
+    "A5": {
+      "title": [
+        "Anggaran dan keputusan",
+        "Budgeting and Decision-Making"
+      ],
+      "description": [
+        "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer.",
+        "Apply CVP, break-even analysis, master and flexible budgets, standard costs, variances, relevant costs, and transfer pricing."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Buat anggaran tahunan dan memo produksi sendiri atau beli berdasarkan biaya relevan.",
+        "Prepare an annual budget and a make-or-buy memo based on relevant costs."
+      ]
+    },
+    "A6": {
+      "title": [
+        "Pengakuan dan pengukuran",
+        "Recognition and Measurement"
+      ],
+      "description": [
+        "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai.",
+        "Apply the IFRS framework to revenue, inventory, property, plant and equipment, and intangible assets. Test impairment."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Susun jurnal dan memo kebijakan untuk kontrak penjualan dan satu aset yang turun nilai.",
+        "Prepare journal entries and a policy memo for a sales contract and an impaired asset."
+      ]
+    },
+    "A7": {
+      "title": [
+        "Pelaporan keuangan",
+        "Financial Reporting"
+      ],
+      "description": [
+        "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan.",
+        "Examine changes in estimates, fair value, provisions, and contingencies. Distinguish recognition from disclosure."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Koreksi laporan kasus baru dan jelaskan pengaruh setiap koreksi pada laba.",
+        "Correct a new financial statement case and explain the impact of each correction on profit."
+      ]
+    },
+    "A8": {
+      "title": [
+        "Keuangan perusahaan",
+        "Corporate Finance"
+      ],
+      "description": [
+        "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+        "Calculate time value of money, NPV, IRR, WACC, and working capital needs. Compare capital structures and ratios."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Bandingkan dua proyek, uji sensitivitas arus kas dan pertahankan pilihan investasi.",
+        "Compare two projects, test cash flow sensitivity, and defend the investment decision."
+      ]
+    },
+    "A9": {
+      "title": [
+        "Pajak Indonesia",
+        "Indonesian Taxation"
+      ],
+      "description": [
+        "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi.",
+        "Map PPh 21, 22, 23, 25, 29, corporate income tax, and VAT. Record the applicable tax period for the simulated case."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Buat rekonsiliasi fiskal dan cocokkan pajak terutang dengan kredit pajak.",
+        "Prepare a fiscal reconciliation and reconcile tax payable with tax credits."
+      ]
+    },
+    "A10": {
+      "title": [
+        "Audit dan sistem informasi",
+        "Audit and Information Systems"
+      ],
+      "description": [
+        "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini.",
+        "Map transaction cycles, internal controls, fraud risk, materiality, sampling, evidence, substantive tests, ethics, and audit opinions."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Buat kertas kerja audit piutang dengan risiko, sampel, prosedur dan kesimpulan.",
+        "Prepare an accounts receivable audit working paper with risks, samples, procedures, and conclusions."
+      ]
+    },
+    "A11": {
+      "title": [
+        "Sektor publik dan grup",
+        "Public Sector and Group Accounting"
+      ],
+      "description": [
+        "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi.",
+        "Read Indonesian government accounting standards (SAP). In a separate case, calculate acquisitions, goodwill, non-controlling interests, and eliminations."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Serahkan ringkasan SAP serta lembar konsolidasi induk dan anak.",
+        "Submit an SAP summary and a parent-subsidiary consolidation worksheet."
+      ]
+    },
+    "A12": {
+      "title": [
+        "Konsolidasi lanjutan",
+        "Advanced Consolidation"
+      ],
+      "description": [
+        "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup.",
+        "Combine group cash flows, associates, joint arrangements, and foreign currency translation. Check intragroup profit."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Rekonsiliasi arus kas grup dan jelaskan asal setiap eliminasi.",
+        "Reconcile group cash flows and explain each elimination."
+      ]
+    },
+    "A13": {
+      "title": [
+        "Pelaporan kompleks",
+        "Complex Financial Reporting"
+      ],
+      "description": [
+        "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen.",
+        "Analyze financial instruments, expected credit losses, deferred tax, leases, employee benefits, EPS, and segment reporting."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Buat memo perlakuan dua transaksi kompleks serta hitung EPS setelah koreksi.",
+        "Write a memo on two complex transactions and calculate EPS after corrections."
+      ]
+    },
+    "A14": {
+      "title": [
+        "Kinerja dan valuasi",
+        "Performance and Valuation"
+      ],
+      "description": [
+        "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+        "Connect EVA, balanced scorecards, audit risk, and valuation. Obtain five years of reports from a listed company and assess earnings quality."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Bangun model historis tiga laporan. Catat sumber setiap angka dan tiga risiko utama.",
+        "Build a historical three-statement model. Record the source of each figure and three major risks."
+      ]
+    },
+    "A15": {
+      "title": [
+        "Proyek dan ujian akhir",
+        "Capstone Project and Final Examination"
+      ],
+      "description": [
+        "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+        "Produce a five-year projection, test scenarios and valuation, and defend assumptions. Select a new SBR case."
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ],
+      "objectives": [
+        "Kumpulkan model, memo investasi, ringkasan audit dan presentasi lima slide.",
+        "Submit the model, an investment memo, an audit summary, and a five-slide presentation."
+      ]
+    },
+    "C0": {
+      "title": [
+        "Matematika rekayasa",
+        "Engineering Mathematics"
+      ],
+      "description": [
+        "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Selesaikan enam soal kalkulus dan dua sistem persamaan. Periksa dengan substitusi.",
+        "Solve six calculus problems and two systems of equations. Check solutions by substitution."
+      ]
+    },
+    "C1": {
+      "title": [
+        "Fisika dan vektor",
+        "Physics and Vectors"
+      ],
+      "description": [
+        "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+        "Resolve forces using Newton's laws, resultants, moments, and couples. Define axes, units, and signs before calculations."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Gambar delapan diagram benda bebas dan periksa arah serta satuan setiap gaya.",
+        "Draw eight free-body diagrams and check the direction and units of each force."
+      ]
+    },
+    "C2": {
+      "title": [
+        "Statika",
+        "Statics"
+      ],
+      "description": [
+        "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas.",
+        "Calculate support reactions, distributed loads, trusses, frames, centroids, and second moments of area."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Selesaikan 20 soal keseimbangan termasuk dua rangka. Uji jumlah gaya dan momen.",
+        "Solve 20 equilibrium problems, including two trusses. Check force and moment sums."
+      ]
+    },
+    "C3": {
+      "title": [
+        "Kekuatan bahan",
+        "Mechanics of Materials"
+      ],
+      "description": [
+        "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+        "Connect stress, strain, elasticity, axial deformation, torsion, bending, shear, deflection, Mohr's circle, and buckling."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Lengkapi 20 soal mekanika tambahan dan bandingkan dua diagram gaya dalam.",
+        "Solve 20 additional mechanics problems and compare two internal force diagrams."
+      ]
+    },
+    "C4": {
+      "title": [
+        "Pengukuran dan gambar",
+        "Surveying and Engineering Drawing"
+      ],
+      "description": [
+        "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+        "Process elevations, leveling, traverses, coordinates, and contours. Draw cross sections and calculate cut-and-fill volumes."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Serahkan peta, profil memanjang dan tabel volume dari titik simulasi. Laporkan galat penutup.",
+        "Submit a map, longitudinal profile, and volume table from simulated survey points. Report closure error."
+      ]
+    },
+    "C5": {
+      "title": [
+        "Analisis struktur dasar",
+        "Fundamental Structural Analysis"
+      ],
+      "description": [
+        "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen.",
+        "Distinguish statically determinate and indeterminate structures. Calculate trusses, influence lines, shear and moment diagrams."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Analisis dua balok dengan beban berbeda dan cek diagram terhadap reaksi.",
+        "Analyze two beams under different loads and check diagrams against reactions."
+      ]
+    },
+    "C6": {
+      "title": [
+        "Analisis struktur lanjut",
+        "Advanced Structural Analysis"
+      ],
+      "description": [
+        "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+        "Apply virtual work, slope-deflection, moment distribution, and stiffness matrices to a simple frame."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Bandingkan perpindahan dari dua metode. Jelaskan pengaruh kondisi batas.",
+        "Compare displacements from two methods. Explain the effect of boundary conditions."
+      ]
+    },
+    "C7": {
+      "title": [
+        "Material dan beton",
+        "Construction Materials and Concrete"
+      ],
+      "description": [
+        "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat.",
+        "Study cement, aggregates, reinforcing steel, and concrete behavior. Examine bending, shear, cracking, and deflection in beams and slabs."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Kerjakan kasus akademik balok dan pelat. Cantumkan asumsi bahan dan cek hasil numerik.",
+        "Solve academic beam and slab cases. State material assumptions and check numerical results."
+      ]
+    },
+    "C8": {
+      "title": [
+        "Struktur baja",
+        "Steel Structures"
+      ],
+      "description": [
+        "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las.",
+        "Study tension and compression members, local and lateral buckling, beams, columns, frames, and bolted and welded connections."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Bandingkan dua mode kegagalan pada soal kuliah dan tunjukkan pengaruh panjang efektif.",
+        "Compare two failure modes from lecture problems and show the effect of effective length."
+      ]
+    },
+    "C9": {
+      "title": [
+        "Mekanika tanah",
+        "Soil Mechanics"
+      ],
+      "description": [
+        "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser.",
+        "Study soil classification, compaction, permeability, effective stress, consolidation, and shear strength."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Baca data uji contoh, gambar profil tegangan dan periksa pengaruh perubahan muka air.",
+        "Interpret sample test data, plot a stress profile, and examine the effect of changing groundwater levels."
+      ]
+    },
+    "C10": {
+      "title": [
+        "Fondasi dan lereng",
+        "Foundations and Slopes"
+      ],
+      "description": [
+        "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam.",
+        "Examine bearing capacity, settlement, slope stability, and the behavior of shallow and deep foundations."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Bandingkan dua alternatif fondasi pada data sintetis dan laporkan sensitivitas parameter.",
+        "Compare two foundation alternatives on synthetic data and report parameter sensitivity."
+      ]
+    },
+    "C11": {
+      "title": [
+        "Hidraulika dan hidrologi",
+        "Hydraulics and Hydrology"
+      ],
+      "description": [
+        "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+        "Apply hydrostatics, continuity, Bernoulli's equation, and pipe and channel flow. Connect rainfall, runoff, groundwater, drainage, and flooding."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Buat hidrograf dan profil aliran simulasi. Uji neraca air dan perubahan debit puncak.",
+        "Generate a simulated hydrograph and flow profile. Check the water balance and changes in peak discharge."
+      ]
+    },
+    "C12": {
+      "title": [
+        "Transportasi",
+        "Transportation Engineering"
+      ],
+      "description": [
+        "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan.",
+        "Study horizontal and vertical alignment, traffic flow, capacity, pavement, and network planning."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Bandingkan dua skenario volume lalu lintas. Jelaskan pengaruhnya terhadap tingkat pelayanan.",
+        "Compare two traffic volume scenarios. Explain effects on level of service."
+      ]
+    },
+    "C13": {
+      "title": [
+        "Manajemen konstruksi",
+        "Construction Management"
+      ],
+      "description": [
+        "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan.",
+        "Calculate quantities, cost estimates, activity dependencies, critical paths, and earned value. Integrate site study data."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Susun RAB dan jadwal. Simulasikan satu keterlambatan, lalu hitung dampak waktunya.",
+        "Prepare a cost estimate and schedule. Simulate one delay and calculate its schedule impact."
+      ]
+    },
+    "C14": {
+      "title": [
+        "Elemen hingga",
+        "Finite Element Analysis"
+      ],
+      "description": [
+        "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+        "Develop discretization, shape functions, element matrices, and boundary conditions. Examine linear solutions, mesh convergence, dynamics, and nonlinearity."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Bandingkan tiga ukuran mesh dengan kasus analitik dan laporkan galat relatif.",
+        "Compare three mesh sizes with an analytical case and report relative errors."
+      ]
+    },
+    "C15": {
+      "title": [
+        "Proyek kawasan",
+        "Infrastructure Capstone Project"
+      ],
+      "description": [
+        "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+        "Combine maps, engineering drawings, structural and soil analysis, drainage modeling, quantities, costs, schedules, and finite element results."
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ],
+      "objectives": [
+        "Serahkan laporan akademik beserta model, keterbatasan data dan catatan pemeriksaan silang.",
+        "Submit an academic report with models, data limitations, and cross-checking notes."
+      ]
+    }
+  },
+  "modules": {
+    "S0m": {
+      "title": [
+        "Minggu 1 \u00b7 Kalkulus",
+        "Week 1 \u00b7 Calculus"
+      ]
+    },
+    "S1m": {
+      "title": [
+        "Minggu 2 \u00b7 Aljabar linear dan R",
+        "Week 2 \u00b7 Linear Algebra and R"
+      ]
+    },
+    "S2m": {
+      "title": [
+        "Minggu 3 \u00b7 Peluang dasar",
+        "Week 3 \u00b7 Probability Fundamentals"
+      ]
+    },
+    "S3m": {
+      "title": [
+        "Minggu 4 \u00b7 Distribusi dan limit",
+        "Week 4 \u00b7 Distributions and Limit Theorems"
+      ]
+    },
+    "S4m": {
+      "title": [
+        "Minggu 5 \u00b7 Estimasi titik",
+        "Week 5 \u00b7 Point Estimation"
+      ]
+    },
+    "S5m": {
+      "title": [
+        "Minggu 6 \u00b7 Inferensi",
+        "Week 6 \u00b7 Statistical Inference"
+      ]
+    },
+    "S6m": {
+      "title": [
+        "Minggu 7 \u00b7 Pengujian dan sampling",
+        "Week 7 \u00b7 Hypothesis Testing and Sampling"
+      ]
+    },
+    "S7m": {
+      "title": [
+        "Minggu 8 \u00b7 Regresi linear",
+        "Week 8 \u00b7 Linear Regression"
+      ]
+    },
+    "S8m": {
+      "title": [
+        "Minggu 9 \u00b7 Model linear umum",
+        "Week 9 \u00b7 Generalized Linear Models"
+      ]
+    },
+    "S9m": {
+      "title": [
+        "Minggu 10 \u00b7 Eksperimen",
+        "Week 10 \u00b7 Experimental Design"
+      ]
+    },
+    "S10m": {
+      "title": [
+        "Minggu 11 \u00b7 Multivariat",
+        "Week 11 \u00b7 Multivariate Statistics"
+      ]
+    },
+    "S11m": {
+      "title": [
+        "Minggu 12 \u00b7 Deret waktu",
+        "Week 12 \u00b7 Time Series Analysis"
+      ]
+    },
+    "S12m": {
+      "title": [
+        "Minggu 13 \u00b7 Peramalan dan Bayes",
+        "Week 13 \u00b7 Forecasting and Bayesian Inference"
+      ]
+    },
+    "S13m": {
+      "title": [
+        "Minggu 14 \u00b7 Bayes dan pembelajaran mesin",
+        "Week 14 \u00b7 Bayesian Modeling and Machine Learning"
+      ]
+    },
+    "S14m": {
+      "title": [
+        "Minggu 15 \u00b7 Spesialisasi dan desain riset",
+        "Week 15 \u00b7 Specialization and Research Design"
+      ]
+    },
+    "S15m": {
+      "title": [
+        "Minggu 16 \u00b7 Riset dan ujian akhir",
+        "Week 16 \u00b7 Research Project and Final Examination"
+      ]
+    },
+    "A0m": {
+      "title": [
+        "Minggu 1 \u00b7 Akun dan persamaan",
+        "Week 1 \u00b7 Accounts and Accounting Equation"
+      ]
+    },
+    "A1m": {
+      "title": [
+        "Minggu 2 \u00b7 Penutupan periode",
+        "Week 2 \u00b7 Period Closing"
+      ]
+    },
+    "A2m": {
+      "title": [
+        "Minggu 3 \u00b7 Kas dan persediaan",
+        "Week 3 \u00b7 Cash and Inventory"
+      ]
+    },
+    "A3m": {
+      "title": [
+        "Minggu 4 \u00b7 Aset dan laporan",
+        "Week 4 \u00b7 Assets and Financial Statements"
+      ]
+    },
+    "A4m": {
+      "title": [
+        "Minggu 5 \u00b7 Biaya produksi",
+        "Week 5 \u00b7 Production Costs"
+      ]
+    },
+    "A5m": {
+      "title": [
+        "Minggu 6 \u00b7 Anggaran dan keputusan",
+        "Week 6 \u00b7 Budgeting and Decision-Making"
+      ]
+    },
+    "A6m": {
+      "title": [
+        "Minggu 7 \u00b7 Pengakuan dan pengukuran",
+        "Week 7 \u00b7 Recognition and Measurement"
+      ]
+    },
+    "A7m": {
+      "title": [
+        "Minggu 8 \u00b7 Pelaporan keuangan",
+        "Week 8 \u00b7 Financial Reporting"
+      ]
+    },
+    "A8m": {
+      "title": [
+        "Minggu 9 \u00b7 Keuangan perusahaan",
+        "Week 9 \u00b7 Corporate Finance"
+      ]
+    },
+    "A9m": {
+      "title": [
+        "Minggu 10 \u00b7 Pajak Indonesia",
+        "Week 10 \u00b7 Indonesian Taxation"
+      ]
+    },
+    "A10m": {
+      "title": [
+        "Minggu 11 \u00b7 Audit dan sistem informasi",
+        "Week 11 \u00b7 Audit and Information Systems"
+      ]
+    },
+    "A11m": {
+      "title": [
+        "Minggu 12 \u00b7 Sektor publik dan grup",
+        "Week 12 \u00b7 Public Sector and Group Accounting"
+      ]
+    },
+    "A12m": {
+      "title": [
+        "Minggu 13 \u00b7 Konsolidasi lanjutan",
+        "Week 13 \u00b7 Advanced Consolidation"
+      ]
+    },
+    "A13m": {
+      "title": [
+        "Minggu 14 \u00b7 Pelaporan kompleks",
+        "Week 14 \u00b7 Complex Financial Reporting"
+      ]
+    },
+    "A14m": {
+      "title": [
+        "Minggu 15 \u00b7 Kinerja dan valuasi",
+        "Week 15 \u00b7 Performance and Valuation"
+      ]
+    },
+    "A15m": {
+      "title": [
+        "Minggu 16 \u00b7 Proyek dan ujian akhir",
+        "Week 16 \u00b7 Capstone Project and Final Examination"
+      ]
+    },
+    "C0m": {
+      "title": [
+        "Minggu 1 \u00b7 Matematika rekayasa",
+        "Week 1 \u00b7 Engineering Mathematics"
+      ]
+    },
+    "C1m": {
+      "title": [
+        "Minggu 2 \u00b7 Fisika dan vektor",
+        "Week 2 \u00b7 Physics and Vectors"
+      ]
+    },
+    "C2m": {
+      "title": [
+        "Minggu 3 \u00b7 Statika",
+        "Week 3 \u00b7 Statics"
+      ]
+    },
+    "C3m": {
+      "title": [
+        "Minggu 4 \u00b7 Kekuatan bahan",
+        "Week 4 \u00b7 Mechanics of Materials"
+      ]
+    },
+    "C4m": {
+      "title": [
+        "Minggu 5 \u00b7 Pengukuran dan gambar",
+        "Week 5 \u00b7 Surveying and Engineering Drawing"
+      ]
+    },
+    "C5m": {
+      "title": [
+        "Minggu 6 \u00b7 Analisis struktur dasar",
+        "Week 6 \u00b7 Fundamental Structural Analysis"
+      ]
+    },
+    "C6m": {
+      "title": [
+        "Minggu 7 \u00b7 Analisis struktur lanjut",
+        "Week 7 \u00b7 Advanced Structural Analysis"
+      ]
+    },
+    "C7m": {
+      "title": [
+        "Minggu 8 \u00b7 Material dan beton",
+        "Week 8 \u00b7 Construction Materials and Concrete"
+      ]
+    },
+    "C8m": {
+      "title": [
+        "Minggu 9 \u00b7 Struktur baja",
+        "Week 9 \u00b7 Steel Structures"
+      ]
+    },
+    "C9m": {
+      "title": [
+        "Minggu 10 \u00b7 Mekanika tanah",
+        "Week 10 \u00b7 Soil Mechanics"
+      ]
+    },
+    "C10m": {
+      "title": [
+        "Minggu 11 \u00b7 Fondasi dan lereng",
+        "Week 11 \u00b7 Foundations and Slopes"
+      ]
+    },
+    "C11m": {
+      "title": [
+        "Minggu 12 \u00b7 Hidraulika dan hidrologi",
+        "Week 12 \u00b7 Hydraulics and Hydrology"
+      ]
+    },
+    "C12m": {
+      "title": [
+        "Minggu 13 \u00b7 Transportasi",
+        "Week 13 \u00b7 Transportation Engineering"
+      ]
+    },
+    "C13m": {
+      "title": [
+        "Minggu 14 \u00b7 Manajemen konstruksi",
+        "Week 14 \u00b7 Construction Management"
+      ]
+    },
+    "C14m": {
+      "title": [
+        "Minggu 15 \u00b7 Elemen hingga",
+        "Week 15 \u00b7 Finite Element Analysis"
+      ]
+    },
+    "C15m": {
+      "title": [
+        "Minggu 16 \u00b7 Proyek kawasan",
+        "Week 16 \u00b7 Infrastructure Capstone Project"
+      ]
+    }
+  },
+  "lessons": {
+    "S0m0": {
+      "title": [
+        "MIT \u00b7 Kalkulus I",
+        "MIT \u00b7 Calculus I"
+      ],
+      "description": [
+        "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+        "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers."
+      ]
+    },
+    "S0m1": {
+      "title": [
+        "MIT \u00b7 Multivariabel",
+        "MIT \u00b7 Multivariable Calculus"
+      ],
+      "description": [
+        "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+        "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers."
+      ]
+    },
+    "S0m2": {
+      "title": [
+        "Paul\u2019s Math Notes",
+        "Paul's Math Notes"
+      ],
+      "description": [
+        "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+        "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers."
+      ]
+    },
+    "S0m3": {
+      "title": [
+        "3Blue1Brown \u00b7 Kalkulus",
+        "3Blue1Brown \u00b7 Calculus"
+      ],
+      "description": [
+        "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+        "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers."
+      ]
+    },
+    "S1m0": {
+      "description": [
+        "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+        "Work with vector spaces, inverses, rank, determinants, orthogonality, eigenvalues, singular value decomposition, and least squares. Import, clean, and visualize data."
+      ]
+    },
+    "S1m1": {
+      "title": [
+        "3Blue1Brown \u00b7 Matriks",
+        "3Blue1Brown \u00b7 Matrices"
+      ],
+      "description": [
+        "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+        "Work with vector spaces, inverses, rank, determinants, orthogonality, eigenvalues, singular value decomposition, and least squares. Import, clean, and visualize data."
+      ]
+    },
+    "S1m2": {
+      "description": [
+        "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+        "Work with vector spaces, inverses, rank, determinants, orthogonality, eigenvalues, singular value decomposition, and least squares. Import, clean, and visualize data."
+      ]
+    },
+    "S1m3": {
+      "description": [
+        "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+        "Work with vector spaces, inverses, rank, determinants, orthogonality, eigenvalues, singular value decomposition, and least squares. Import, clean, and visualize data."
+      ]
+    },
+    "S2m0": {
+      "title": [
+        "Harvard 110 \u00b7 Video",
+        "Harvard 110 \u00b7 Video Lectures"
+      ],
+      "description": [
+        "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF.",
+        "Study sets, combinatorics, conditional probability, independence, Bayes' theorem, random variables, PMFs, PDFs, and CDFs."
+      ]
+    },
+    "S2m1": {
+      "description": [
+        "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF.",
+        "Study sets, combinatorics, conditional probability, independence, Bayes' theorem, random variables, PMFs, PDFs, and CDFs."
+      ]
+    },
+    "S2m2": {
+      "description": [
+        "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF.",
+        "Study sets, combinatorics, conditional probability, independence, Bayes' theorem, random variables, PMFs, PDFs, and CDFs."
+      ]
+    },
+    "S3m0": {
+      "title": [
+        "Harvard 110 \u00b7 Video",
+        "Harvard 110 \u00b7 Video Lectures"
+      ],
+      "description": [
+        "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama.",
+        "Compare Bernoulli, binomial, Poisson, normal, gamma, and beta distributions. Calculate expectations, variances, covariances, moment-generating functions, and joint distributions."
+      ]
+    },
+    "S3m1": {
+      "description": [
+        "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama.",
+        "Compare Bernoulli, binomial, Poisson, normal, gamma, and beta distributions. Calculate expectations, variances, covariances, moment-generating functions, and joint distributions."
+      ]
+    },
+    "S3m2": {
+      "description": [
+        "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama.",
+        "Compare Bernoulli, binomial, Poisson, normal, gamma, and beta distributions. Calculate expectations, variances, covariances, moment-generating functions, and joint distributions."
+      ]
+    },
+    "S4m0": {
+      "description": [
+        "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi.",
+        "Distinguish populations, samples, and sampling distributions. Derive method-of-moments and maximum likelihood estimators. Examine bias and consistency."
+      ]
+    },
+    "S4m1": {
+      "description": [
+        "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi.",
+        "Distinguish populations, samples, and sampling distributions. Derive method-of-moments and maximum likelihood estimators. Examine bias and consistency."
+      ]
+    },
+    "S4m2": {
+      "description": [
+        "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi.",
+        "Distinguish populations, samples, and sampling distributions. Derive method-of-moments and maximum likelihood estimators. Examine bias and consistency."
+      ]
+    },
+    "S5m0": {
+      "description": [
+        "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power.",
+        "Study efficiency, sufficiency, Fisher information, confidence intervals, bootstrap, null hypotheses, p-values, Type I and II errors, and statistical power."
+      ]
+    },
+    "S5m1": {
+      "description": [
+        "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power.",
+        "Study efficiency, sufficiency, Fisher information, confidence intervals, bootstrap, null hypotheses, p-values, Type I and II errors, and statistical power."
+      ]
+    },
+    "S5m2": {
+      "description": [
+        "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power.",
+        "Study efficiency, sufficiency, Fisher information, confidence intervals, bootstrap, null hypotheses, p-values, Type I and II errors, and statistical power."
+      ]
+    },
+    "S6m0": {
+      "description": [
+        "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster.",
+        "Select Z, t, chi-square, F, likelihood ratio, or nonparametric tests. Compare random, stratified, and cluster sampling."
+      ]
+    },
+    "S6m1": {
+      "description": [
+        "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster.",
+        "Select Z, t, chi-square, F, likelihood ratio, or nonparametric tests. Compare random, stratified, and cluster sampling."
+      ]
+    },
+    "S6m2": {
+      "description": [
+        "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster.",
+        "Select Z, t, chi-square, F, likelihood ratio, or nonparametric tests. Compare random, stratified, and cluster sampling."
+      ]
+    },
+    "S7m0": {
+      "description": [
+        "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi.",
+        "Derive simple and multiple OLS. Examine Gauss-Markov assumptions, residuals, interactions, VIF, heteroskedasticity, and autocorrelation."
+      ]
+    },
+    "S7m1": {
+      "title": [
+        "ISL \u00b7 Buku dan lab R/Python",
+        "ISL \u00b7 R/Python Textbook and Labs"
+      ],
+      "description": [
+        "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi.",
+        "Derive simple and multiple OLS. Examine Gauss-Markov assumptions, residuals, interactions, VIF, heteroskedasticity, and autocorrelation."
+      ]
+    },
+    "S7m2": {
+      "description": [
+        "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi.",
+        "Derive simple and multiple OLS. Examine Gauss-Markov assumptions, residuals, interactions, VIF, heteroskedasticity, and autocorrelation."
+      ]
+    },
+    "S8m0": {
+      "description": [
+        "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi.",
+        "Connect link functions, likelihood, logistic regression, Poisson regression, and model selection. Recognize overdispersion."
+      ]
+    },
+    "S8m1": {
+      "title": [
+        "ISL \u00b7 Buku dan lab R/Python",
+        "ISL \u00b7 R/Python Textbook and Labs"
+      ],
+      "description": [
+        "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi.",
+        "Connect link functions, likelihood, logistic regression, Poisson regression, and model selection. Recognize overdispersion."
+      ]
+    },
+    "S8m2": {
+      "title": [
+        "Bayes Rules \u00b7 Logistik",
+        "Bayes Rules \u00b7 Logistic Regression"
+      ],
+      "description": [
+        "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi.",
+        "Connect link functions, likelihood, logistic regression, Poisson regression, and model selection. Recognize overdispersion."
+      ]
+    },
+    "S9m0": {
+      "description": [
+        "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok.",
+        "Study randomization, blocking, factorial designs, ANOVA, ANCOVA, interactions, and group comparisons."
+      ]
+    },
+    "S9m1": {
+      "description": [
+        "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok.",
+        "Study randomization, blocking, factorial designs, ANOVA, ANCOVA, interactions, and group comparisons."
+      ]
+    },
+    "S10m0": {
+      "description": [
+        "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering.",
+        "Study the multivariate normal distribution and MANOVA. Compare PCA, factor analysis, discriminant analysis, and clustering."
+      ]
+    },
+    "S10m1": {
+      "title": [
+        "ISL \u00b7 Buku dan lab R/Python",
+        "ISL \u00b7 R/Python Textbook and Labs"
+      ],
+      "description": [
+        "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering.",
+        "Study the multivariate normal distribution and MANOVA. Compare PCA, factor analysis, discriminant analysis, and clustering."
+      ]
+    },
+    "S10m2": {
+      "title": [
+        "ISL \u00b7 Video kuliah",
+        "ISL \u00b7 Video Lectures"
+      ],
+      "description": [
+        "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering.",
+        "Study the multivariate normal distribution and MANOVA. Compare PCA, factor analysis, discriminant analysis, and clustering."
+      ]
+    },
+    "S11m0": {
+      "title": [
+        "FPP3 \u00b7 Bab 1\u201310",
+        "FPP3 \u00b7 Chapters 1\u201310"
+      ],
+      "description": [
+        "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman.",
+        "Examine stationarity, ACF, PACF, white noise, random walks, AR, MA, ARMA, ARIMA, and seasonality."
+      ]
+    },
+    "S11m1": {
+      "description": [
+        "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman.",
+        "Examine stationarity, ACF, PACF, white noise, random walks, AR, MA, ARMA, ARIMA, and seasonality."
+      ]
+    },
+    "S11m2": {
+      "title": [
+        "Statsmodels \u00b7 Deret waktu",
+        "Statsmodels \u00b7 Time Series"
+      ],
+      "description": [
+        "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman.",
+        "Examine stationarity, ACF, PACF, white noise, random walks, AR, MA, ARMA, ARIMA, and seasonality."
+      ]
+    },
+    "S12m0": {
+      "title": [
+        "FPP3 \u00b7 Bab 1\u201310",
+        "FPP3 \u00b7 Chapters 1\u201310"
+      ],
+      "description": [
+        "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior.",
+        "Apply exponential smoothing, dynamic regression, and rolling validation. Connect conjugate priors, likelihoods, and posteriors."
+      ]
+    },
+    "S12m1": {
+      "title": [
+        "Bayes Rules \u00b7 Latihan",
+        "Bayes Rules \u00b7 Exercises"
+      ],
+      "description": [
+        "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior.",
+        "Apply exponential smoothing, dynamic regression, and rolling validation. Connect conjugate priors, likelihoods, and posteriors."
+      ]
+    },
+    "S12m2": {
+      "title": [
+        "PyMC \u00b7 Studi kasus",
+        "PyMC \u00b7 Case Studies"
+      ],
+      "description": [
+        "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior.",
+        "Apply exponential smoothing, dynamic regression, and rolling validation. Connect conjugate priors, likelihoods, and posteriors."
+      ]
+    },
+    "S13m0": {
+      "title": [
+        "ISL \u00b7 Buku dan lab R/Python",
+        "ISL \u00b7 R/Python Textbook and Labs"
+      ],
+      "description": [
+        "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+        "Study MCMC, hierarchical models, bias-variance tradeoffs, cross-validation, ridge, LASSO, trees, random forests, boosting, and SVMs."
+      ]
+    },
+    "S13m1": {
+      "title": [
+        "ISL \u00b7 Video kuliah",
+        "ISL \u00b7 Video Lectures"
+      ],
+      "description": [
+        "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+        "Study MCMC, hierarchical models, bias-variance tradeoffs, cross-validation, ridge, LASSO, trees, random forests, boosting, and SVMs."
+      ]
+    },
+    "S13m2": {
+      "title": [
+        "PyMC \u00b7 Studi kasus",
+        "PyMC \u00b7 Case Studies"
+      ],
+      "description": [
+        "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+        "Study MCMC, hierarchical models, bias-variance tradeoffs, cross-validation, ridge, LASSO, trees, random forests, boosting, and SVMs."
+      ]
+    },
+    "S13m3": {
+      "title": [
+        "Scikit-learn \u00b7 Panduan",
+        "Scikit-learn \u00b7 User Guide"
+      ],
+      "description": [
+        "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+        "Study MCMC, hierarchical models, bias-variance tradeoffs, cross-validation, ridge, LASSO, trees, random forests, boosting, and SVMs."
+      ]
+    },
+    "S13m4": {
+      "description": [
+        "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+        "Study MCMC, hierarchical models, bias-variance tradeoffs, cross-validation, ridge, LASSO, trees, random forests, boosting, and SVMs."
+      ]
+    },
+    "S14m0": {
+      "description": [
+        "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+        "Choose one specialization: Markov and Poisson processes, survival analysis, causal inference, Monte Carlo, or high-dimensional regularization."
+      ]
+    },
+    "S14m1": {
+      "title": [
+        "MIT \u00b7 Proses stokastik",
+        "MIT \u00b7 Stochastic Processes"
+      ],
+      "description": [
+        "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+        "Choose one specialization: Markov and Poisson processes, survival analysis, causal inference, Monte Carlo, or high-dimensional regularization."
+      ]
+    },
+    "S14m2": {
+      "description": [
+        "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+        "Choose one specialization: Markov and Poisson processes, survival analysis, causal inference, Monte Carlo, or high-dimensional regularization."
+      ]
+    },
+    "S14m3": {
+      "description": [
+        "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+        "Choose one specialization: Markov and Poisson processes, survival analysis, causal inference, Monte Carlo, or high-dimensional regularization."
+      ]
+    },
+    "S14m4": {
+      "description": [
+        "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+        "Choose one specialization: Markov and Poisson processes, survival analysis, causal inference, Monte Carlo, or high-dimensional regularization."
+      ]
+    },
+    "S15m0": {
+      "description": [
+        "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+        "Clean and explore data, engineer features, estimate models, check assumptions, perform out-of-sample validation, and test robustness."
+      ]
+    },
+    "S15m1": {
+      "description": [
+        "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+        "Clean and explore data, engineer features, estimate models, check assumptions, perform out-of-sample validation, and test robustness."
+      ]
+    },
+    "S15m2": {
+      "description": [
+        "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+        "Clean and explore data, engineer features, estimate models, check assumptions, perform out-of-sample validation, and test robustness."
+      ]
+    },
+    "S15m3": {
+      "description": [
+        "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+        "Clean and explore data, engineer features, estimate models, check assumptions, perform out-of-sample validation, and test robustness."
+      ]
+    },
+    "S15m4": {
+      "description": [
+        "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+        "Clean and explore data, engineer features, estimate models, check assumptions, perform out-of-sample validation, and test robustness."
+      ]
+    },
+    "A0m0": {
+      "title": [
+        "Accounting Stuff \u00b7 Dasar",
+        "Accounting Stuff \u00b7 Fundamentals"
+      ],
+      "description": [
+        "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo.",
+        "Distinguish assets, liabilities, and equity. Record debits and credits, post journal entries to the ledger, and check balances."
+      ]
+    },
+    "A0m1": {
+      "title": [
+        "OpenStax \u00b7 Keuangan bab 1\u20135",
+        "OpenStax \u00b7 Accounting Chapters 1\u20135"
+      ],
+      "description": [
+        "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo.",
+        "Distinguish assets, liabilities, and equity. Record debits and credits, post journal entries to the ledger, and check balances."
+      ]
+    },
+    "A0m2": {
+      "title": [
+        "ACCA FA \u00b7 Latihan",
+        "ACCA FA \u00b7 Practice"
+      ],
+      "description": [
+        "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo.",
+        "Distinguish assets, liabilities, and equity. Record debits and credits, post journal entries to the ledger, and check balances."
+      ]
+    },
+    "A1m0": {
+      "title": [
+        "OpenStax \u00b7 Keuangan bab 1\u20135",
+        "OpenStax \u00b7 Accounting Chapters 1\u20135"
+      ],
+      "description": [
+        "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+        "Apply accrual accounting, adjustments, trial balances, closing entries, and statements of changes in equity."
+      ]
+    },
+    "A1m1": {
+      "title": [
+        "Accounting Stuff \u00b7 Kanal",
+        "Accounting Stuff \u00b7 Channel"
+      ],
+      "description": [
+        "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+        "Apply accrual accounting, adjustments, trial balances, closing entries, and statements of changes in equity."
+      ]
+    },
+    "A1m2": {
+      "title": [
+        "Tony Bell \u00b7 Kuliah",
+        "Tony Bell \u00b7 Lectures"
+      ],
+      "description": [
+        "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+        "Apply accrual accounting, adjustments, trial balances, closing entries, and statements of changes in equity."
+      ]
+    },
+    "A1m3": {
+      "description": [
+        "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+        "Apply accrual accounting, adjustments, trial balances, closing entries, and statements of changes in equity."
+      ]
+    },
+    "A2m0": {
+      "title": [
+        "OpenStax \u00b7 Bab 6\u201316",
+        "OpenStax \u00b7 Chapters 6\u201316"
+      ],
+      "description": [
+        "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba.",
+        "Reconcile bank accounts, estimate uncollectible receivables, and apply FIFO and weighted-average costing. Explain effects on profit."
+      ]
+    },
+    "A2m1": {
+      "title": [
+        "Tony Bell \u00b7 Kuliah",
+        "Tony Bell \u00b7 Lectures"
+      ],
+      "description": [
+        "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba.",
+        "Reconcile bank accounts, estimate uncollectible receivables, and apply FIFO and weighted-average costing. Explain effects on profit."
+      ]
+    },
+    "A3m0": {
+      "title": [
+        "OpenStax \u00b7 Bab 6\u201316",
+        "OpenStax \u00b7 Chapters 6\u201316"
+      ],
+      "description": [
+        "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas.",
+        "Calculate depreciation and carrying amounts. Connect liabilities, equity, income, financial position, and cash flows."
+      ]
+    },
+    "A3m1": {
+      "title": [
+        "Accounting Stuff \u00b7 Kanal",
+        "Accounting Stuff \u00b7 Channel"
+      ],
+      "description": [
+        "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas.",
+        "Calculate depreciation and carrying amounts. Connect liabilities, equity, income, financial position, and cash flows."
+      ]
+    },
+    "A4m0": {
+      "title": [
+        "OpenStax \u00b7 Manajerial",
+        "OpenStax \u00b7 Managerial Accounting"
+      ],
+      "description": [
+        "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing.",
+        "Separate direct costs and overhead. Compare job costing, process costing, ABC, absorption costing, and variable costing."
+      ]
+    },
+    "A4m1": {
+      "title": [
+        "Manajerial \u00b7 PDF",
+        "Managerial Accounting \u00b7 PDF"
+      ],
+      "description": [
+        "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing.",
+        "Separate direct costs and overhead. Compare job costing, process costing, ABC, absorption costing, and variable costing."
+      ]
+    },
+    "A4m2": {
+      "title": [
+        "ACCA MA \u00b7 Biaya",
+        "ACCA MA \u00b7 Cost Accounting"
+      ],
+      "description": [
+        "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing.",
+        "Separate direct costs and overhead. Compare job costing, process costing, ABC, absorption costing, and variable costing."
+      ]
+    },
+    "A5m0": {
+      "title": [
+        "OpenStax \u00b7 Manajerial",
+        "OpenStax \u00b7 Managerial Accounting"
+      ],
+      "description": [
+        "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer.",
+        "Apply CVP, break-even analysis, master and flexible budgets, standard costs, variances, relevant costs, and transfer pricing."
+      ]
+    },
+    "A5m1": {
+      "title": [
+        "ACCA PM \u00b7 Kinerja",
+        "ACCA PM \u00b7 Performance"
+      ],
+      "description": [
+        "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer.",
+        "Apply CVP, break-even analysis, master and flexible budgets, standard costs, variances, relevant costs, and transfer pricing."
+      ]
+    },
+    "A5m2": {
+      "title": [
+        "PM \u00b7 Catatan dan soal",
+        "PM \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer.",
+        "Apply CVP, break-even analysis, master and flexible budgets, standard costs, variances, relevant costs, and transfer pricing."
+      ]
+    },
+    "A6m0": {
+      "title": [
+        "ACCA FR \u00b7 Pelaporan",
+        "ACCA FR \u00b7 Reporting"
+      ],
+      "description": [
+        "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai.",
+        "Apply the IFRS framework to revenue, inventory, property, plant and equipment, and intangible assets. Test impairment."
+      ]
+    },
+    "A6m1": {
+      "title": [
+        "FR \u00b7 Catatan dan soal",
+        "FR \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai.",
+        "Apply the IFRS framework to revenue, inventory, property, plant and equipment, and intangible assets. Test impairment."
+      ]
+    },
+    "A6m2": {
+      "title": [
+        "FR \u00b7 Video revisi",
+        "FR \u00b7 Revision Videos"
+      ],
+      "description": [
+        "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai.",
+        "Apply the IFRS framework to revenue, inventory, property, plant and equipment, and intangible assets. Test impairment."
+      ]
+    },
+    "A7m0": {
+      "title": [
+        "ACCA FR \u00b7 Pelaporan",
+        "ACCA FR \u00b7 Reporting"
+      ],
+      "description": [
+        "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan.",
+        "Examine changes in estimates, fair value, provisions, and contingencies. Distinguish recognition from disclosure."
+      ]
+    },
+    "A7m1": {
+      "title": [
+        "FR \u00b7 Catatan dan soal",
+        "FR \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan.",
+        "Examine changes in estimates, fair value, provisions, and contingencies. Distinguish recognition from disclosure."
+      ]
+    },
+    "A7m2": {
+      "title": [
+        "FR \u00b7 Video revisi",
+        "FR \u00b7 Revision Videos"
+      ],
+      "description": [
+        "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan.",
+        "Examine changes in estimates, fair value, provisions, and contingencies. Distinguish recognition from disclosure."
+      ]
+    },
+    "A8m0": {
+      "description": [
+        "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+        "Calculate time value of money, NPV, IRR, WACC, and working capital needs. Compare capital structures and ratios."
+      ]
+    },
+    "A8m1": {
+      "title": [
+        "ACCA FM \u00b7 Keuangan",
+        "ACCA FM \u00b7 Financial Management"
+      ],
+      "description": [
+        "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+        "Calculate time value of money, NPV, IRR, WACC, and working capital needs. Compare capital structures and ratios."
+      ]
+    },
+    "A8m2": {
+      "title": [
+        "FM \u00b7 Catatan dan soal",
+        "FM \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+        "Calculate time value of money, NPV, IRR, WACC, and working capital needs. Compare capital structures and ratios."
+      ]
+    },
+    "A8m3": {
+      "title": [
+        "Damodaran \u00b7 Valuasi",
+        "Damodaran \u00b7 Valuation"
+      ],
+      "description": [
+        "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+        "Calculate time value of money, NPV, IRR, WACC, and working capital needs. Compare capital structures and ratios."
+      ]
+    },
+    "A9m0": {
+      "title": [
+        "DJP \u00b7 Edukasi pajak",
+        "DJP \u00b7 Tax Education"
+      ],
+      "description": [
+        "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi.",
+        "Map PPh 21, 22, 23, 25, 29, corporate income tax, and VAT. Record the applicable tax period for the simulated case."
+      ]
+    },
+    "A9m1": {
+      "title": [
+        "DJP \u00b7 Panduan Coretax",
+        "DJP \u00b7 Coretax Guide"
+      ],
+      "description": [
+        "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi.",
+        "Map PPh 21, 22, 23, 25, 29, corporate income tax, and VAT. Record the applicable tax period for the simulated case."
+      ]
+    },
+    "A9m2": {
+      "title": [
+        "DJP \u00b7 Kanal video",
+        "DJP \u00b7 Video Channel"
+      ],
+      "description": [
+        "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi.",
+        "Map PPh 21, 22, 23, 25, 29, corporate income tax, and VAT. Record the applicable tax period for the simulated case."
+      ]
+    },
+    "A10m0": {
+      "title": [
+        "OpenStax \u00b7 Sistem informasi",
+        "OpenStax \u00b7 Accounting Information Systems"
+      ],
+      "description": [
+        "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini.",
+        "Map transaction cycles, internal controls, fraud risk, materiality, sampling, evidence, substantive tests, ethics, and audit opinions."
+      ]
+    },
+    "A10m1": {
+      "description": [
+        "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini.",
+        "Map transaction cycles, internal controls, fraud risk, materiality, sampling, evidence, substantive tests, ethics, and audit opinions."
+      ]
+    },
+    "A10m2": {
+      "title": [
+        "AA \u00b7 Catatan dan soal",
+        "AA \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini.",
+        "Map transaction cycles, internal controls, fraud risk, materiality, sampling, evidence, substantive tests, ethics, and audit opinions."
+      ]
+    },
+    "A11m0": {
+      "description": [
+        "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi.",
+        "Read Indonesian government accounting standards (SAP). In a separate case, calculate acquisitions, goodwill, non-controlling interests, and eliminations."
+      ]
+    },
+    "A11m1": {
+      "title": [
+        "ACCA SBR \u00b7 Kasus grup",
+        "ACCA SBR \u00b7 Group Reporting Cases"
+      ],
+      "description": [
+        "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi.",
+        "Read Indonesian government accounting standards (SAP). In a separate case, calculate acquisitions, goodwill, non-controlling interests, and eliminations."
+      ]
+    },
+    "A11m2": {
+      "title": [
+        "SBR \u00b7 Catatan dan soal",
+        "SBR \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi.",
+        "Read Indonesian government accounting standards (SAP). In a separate case, calculate acquisitions, goodwill, non-controlling interests, and eliminations."
+      ]
+    },
+    "A12m0": {
+      "title": [
+        "ACCA SBR \u00b7 Kasus grup",
+        "ACCA SBR \u00b7 Group Reporting Cases"
+      ],
+      "description": [
+        "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup.",
+        "Combine group cash flows, associates, joint arrangements, and foreign currency translation. Check intragroup profit."
+      ]
+    },
+    "A12m1": {
+      "title": [
+        "SBR \u00b7 Catatan dan soal",
+        "SBR \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup.",
+        "Combine group cash flows, associates, joint arrangements, and foreign currency translation. Check intragroup profit."
+      ]
+    },
+    "A12m2": {
+      "title": [
+        "SBR \u00b7 Arus kas grup",
+        "SBR \u00b7 Group Cash Flows"
+      ],
+      "description": [
+        "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup.",
+        "Combine group cash flows, associates, joint arrangements, and foreign currency translation. Check intragroup profit."
+      ]
+    },
+    "A13m0": {
+      "title": [
+        "SBR \u00b7 Catatan dan soal",
+        "SBR \u00b7 Notes and Questions"
+      ],
+      "description": [
+        "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen.",
+        "Analyze financial instruments, expected credit losses, deferred tax, leases, employee benefits, EPS, and segment reporting."
+      ]
+    },
+    "A13m1": {
+      "title": [
+        "ACCA SBR \u00b7 Kasus grup",
+        "ACCA SBR \u00b7 Group Reporting Cases"
+      ],
+      "description": [
+        "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen.",
+        "Analyze financial instruments, expected credit losses, deferred tax, leases, employee benefits, EPS, and segment reporting."
+      ]
+    },
+    "A13m2": {
+      "title": [
+        "ACCA AAA \u00b7 Audit lanjut",
+        "ACCA AAA \u00b7 Advanced Audit"
+      ],
+      "description": [
+        "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen.",
+        "Analyze financial instruments, expected credit losses, deferred tax, leases, employee benefits, EPS, and segment reporting."
+      ]
+    },
+    "A14m0": {
+      "title": [
+        "IDX \u00b7 Laporan emiten",
+        "IDX \u00b7 Listed Company Reports"
+      ],
+      "description": [
+        "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+        "Connect EVA, balanced scorecards, audit risk, and valuation. Obtain five years of reports from a listed company and assess earnings quality."
+      ]
+    },
+    "A14m1": {
+      "title": [
+        "Damodaran \u00b7 Valuasi",
+        "Damodaran \u00b7 Valuation"
+      ],
+      "description": [
+        "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+        "Connect EVA, balanced scorecards, audit risk, and valuation. Obtain five years of reports from a listed company and assess earnings quality."
+      ]
+    },
+    "A14m2": {
+      "description": [
+        "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+        "Connect EVA, balanced scorecards, audit risk, and valuation. Obtain five years of reports from a listed company and assess earnings quality."
+      ]
+    },
+    "A14m3": {
+      "title": [
+        "ACCA APM \u00b7 Kinerja",
+        "ACCA APM \u00b7 Performance"
+      ],
+      "description": [
+        "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+        "Connect EVA, balanced scorecards, audit risk, and valuation. Obtain five years of reports from a listed company and assess earnings quality."
+      ]
+    },
+    "A14m4": {
+      "title": [
+        "ACCA AFM \u00b7 Valuasi",
+        "ACCA AFM \u00b7 Valuation"
+      ],
+      "description": [
+        "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+        "Connect EVA, balanced scorecards, audit risk, and valuation. Obtain five years of reports from a listed company and assess earnings quality."
+      ]
+    },
+    "A15m0": {
+      "title": [
+        "IDX \u00b7 Laporan emiten",
+        "IDX \u00b7 Listed Company Reports"
+      ],
+      "description": [
+        "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+        "Produce a five-year projection, test scenarios and valuation, and defend assumptions. Select a new SBR case."
+      ]
+    },
+    "A15m1": {
+      "title": [
+        "Damodaran \u00b7 Valuasi",
+        "Damodaran \u00b7 Valuation"
+      ],
+      "description": [
+        "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+        "Produce a five-year projection, test scenarios and valuation, and defend assumptions. Select a new SBR case."
+      ]
+    },
+    "A15m2": {
+      "description": [
+        "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+        "Produce a five-year projection, test scenarios and valuation, and defend assumptions. Select a new SBR case."
+      ]
+    },
+    "A15m3": {
+      "title": [
+        "ACCA SBR \u00b7 Kasus grup",
+        "ACCA SBR \u00b7 Group Reporting Cases"
+      ],
+      "description": [
+        "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+        "Produce a five-year projection, test scenarios and valuation, and defend assumptions. Select a new SBR case."
+      ]
+    },
+    "C0m0": {
+      "title": [
+        "MIT \u00b7 Kalkulus I",
+        "MIT \u00b7 Calculus I"
+      ],
+      "description": [
+        "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations."
+      ]
+    },
+    "C0m1": {
+      "title": [
+        "MIT \u00b7 Multivariabel",
+        "MIT \u00b7 Multivariable Calculus"
+      ],
+      "description": [
+        "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations."
+      ]
+    },
+    "C0m2": {
+      "description": [
+        "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations."
+      ]
+    },
+    "C0m3": {
+      "title": [
+        "3Blue1Brown \u00b7 Kalkulus",
+        "3Blue1Brown \u00b7 Calculus"
+      ],
+      "description": [
+        "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations."
+      ]
+    },
+    "C0m4": {
+      "title": [
+        "Paul\u2019s Math Notes",
+        "Paul's Math Notes"
+      ],
+      "description": [
+        "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations."
+      ]
+    },
+    "C1m0": {
+      "description": [
+        "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+        "Resolve forces using Newton's laws, resultants, moments, and couples. Define axes, units, and signs before calculations."
+      ]
+    },
+    "C1m1": {
+      "description": [
+        "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+        "Resolve forces using Newton's laws, resultants, moments, and couples. Define axes, units, and signs before calculations."
+      ]
+    },
+    "C1m2": {
+      "description": [
+        "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+        "Resolve forces using Newton's laws, resultants, moments, and couples. Define axes, units, and signs before calculations."
+      ]
+    },
+    "C1m3": {
+      "title": [
+        "OpenStax \u00b7 Fisika I",
+        "OpenStax \u00b7 Physics I"
+      ],
+      "description": [
+        "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+        "Resolve forces using Newton's laws, resultants, moments, and couples. Define axes, units, and signs before calculations."
+      ]
+    },
+    "C2m0": {
+      "description": [
+        "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas.",
+        "Calculate support reactions, distributed loads, trusses, frames, centroids, and second moments of area."
+      ]
+    },
+    "C2m1": {
+      "description": [
+        "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas.",
+        "Calculate support reactions, distributed loads, trusses, frames, centroids, and second moments of area."
+      ]
+    },
+    "C2m2": {
+      "description": [
+        "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas.",
+        "Calculate support reactions, distributed loads, trusses, frames, centroids, and second moments of area."
+      ]
+    },
+    "C3m0": {
+      "description": [
+        "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+        "Connect stress, strain, elasticity, axial deformation, torsion, bending, shear, deflection, Mohr's circle, and buckling."
+      ]
+    },
+    "C3m1": {
+      "title": [
+        "Soal kekuatan bahan",
+        "Mechanics of Materials \u00b7 Problems"
+      ],
+      "description": [
+        "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+        "Connect stress, strain, elasticity, axial deformation, torsion, bending, shear, deflection, Mohr's circle, and buckling."
+      ]
+    },
+    "C3m2": {
+      "description": [
+        "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+        "Connect stress, strain, elasticity, axial deformation, torsion, bending, shear, deflection, Mohr's circle, and buckling."
+      ]
+    },
+    "C3m3": {
+      "title": [
+        "Statika \u00b7 Diagram interaktif",
+        "Statics \u00b7 Interactive Diagrams"
+      ],
+      "description": [
+        "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+        "Connect stress, strain, elasticity, axial deformation, torsion, bending, shear, deflection, Mohr's circle, and buckling."
+      ]
+    },
+    "C4m0": {
+      "description": [
+        "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+        "Process elevations, leveling, traverses, coordinates, and contours. Draw cross sections and calculate cut-and-fill volumes."
+      ]
+    },
+    "C4m1": {
+      "description": [
+        "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+        "Process elevations, leveling, traverses, coordinates, and contours. Draw cross sections and calculate cut-and-fill volumes."
+      ]
+    },
+    "C4m2": {
+      "title": [
+        "QGIS \u00b7 Manual latihan",
+        "QGIS \u00b7 Training Manual"
+      ],
+      "description": [
+        "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+        "Process elevations, leveling, traverses, coordinates, and contours. Draw cross sections and calculate cut-and-fill volumes."
+      ]
+    },
+    "C4m3": {
+      "title": [
+        "FreeCAD \u00b7 Dokumentasi",
+        "FreeCAD \u00b7 Documentation"
+      ],
+      "description": [
+        "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+        "Process elevations, leveling, traverses, coordinates, and contours. Draw cross sections and calculate cut-and-fill volumes."
+      ]
+    },
+    "C4m4": {
+      "description": [
+        "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+        "Process elevations, leveling, traverses, coordinates, and contours. Draw cross sections and calculate cut-and-fill volumes."
+      ]
+    },
+    "C5m0": {
+      "title": [
+        "Udoeyo \u00b7 Analisis struktur",
+        "Udoeyo \u00b7 Structural Analysis"
+      ],
+      "description": [
+        "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen.",
+        "Distinguish statically determinate and indeterminate structures. Calculate trusses, influence lines, shear and moment diagrams."
+      ]
+    },
+    "C5m1": {
+      "description": [
+        "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen.",
+        "Distinguish statically determinate and indeterminate structures. Calculate trusses, influence lines, shear and moment diagrams."
+      ]
+    },
+    "C5m2": {
+      "title": [
+        "Statika \u00b7 Diagram interaktif",
+        "Statics \u00b7 Interactive Diagrams"
+      ],
+      "description": [
+        "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen.",
+        "Distinguish statically determinate and indeterminate structures. Calculate trusses, influence lines, shear and moment diagrams."
+      ]
+    },
+    "C6m0": {
+      "title": [
+        "Udoeyo \u00b7 Analisis struktur",
+        "Udoeyo \u00b7 Structural Analysis"
+      ],
+      "description": [
+        "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+        "Apply virtual work, slope-deflection, moment distribution, and stiffness matrices to a simple frame."
+      ]
+    },
+    "C6m1": {
+      "description": [
+        "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+        "Apply virtual work, slope-deflection, moment distribution, and stiffness matrices to a simple frame."
+      ]
+    },
+    "C6m2": {
+      "description": [
+        "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+        "Apply virtual work, slope-deflection, moment distribution, and stiffness matrices to a simple frame."
+      ]
+    },
+    "C6m3": {
+      "description": [
+        "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+        "Apply virtual work, slope-deflection, moment distribution, and stiffness matrices to a simple frame."
+      ]
+    },
+    "C7m0": {
+      "title": [
+        "MIT \u00b7 Beton",
+        "MIT \u00b7 Concrete Structures"
+      ],
+      "description": [
+        "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat.",
+        "Study cement, aggregates, reinforcing steel, and concrete behavior. Examine bending, shear, cracking, and deflection in beams and slabs."
+      ]
+    },
+    "C7m1": {
+      "title": [
+        "NPTEL \u00b7 Beton bertulang",
+        "NPTEL \u00b7 Reinforced Concrete"
+      ],
+      "description": [
+        "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat.",
+        "Study cement, aggregates, reinforcing steel, and concrete behavior. Examine bending, shear, cracking, and deflection in beams and slabs."
+      ]
+    },
+    "C7m2": {
+      "title": [
+        "IIT \u00b7 Pengantar beton",
+        "IIT \u00b7 Introduction to Concrete"
+      ],
+      "description": [
+        "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat.",
+        "Study cement, aggregates, reinforcing steel, and concrete behavior. Examine bending, shear, cracking, and deflection in beams and slabs."
+      ]
+    },
+    "C8m0": {
+      "title": [
+        "NPTEL \u00b7 Baja",
+        "NPTEL \u00b7 Steel Structures"
+      ],
+      "description": [
+        "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las.",
+        "Study tension and compression members, local and lateral buckling, beams, columns, frames, and bolted and welded connections."
+      ]
+    },
+    "C8m1": {
+      "title": [
+        "NPTEL \u00b7 Sambungan",
+        "NPTEL \u00b7 Connections"
+      ],
+      "description": [
+        "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las.",
+        "Study tension and compression members, local and lateral buckling, beams, columns, frames, and bolted and welded connections."
+      ]
+    },
+    "C8m2": {
+      "title": [
+        "NPTEL \u00b7 Silabus baja",
+        "NPTEL \u00b7 Steel Structures Syllabus"
+      ],
+      "description": [
+        "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las.",
+        "Study tension and compression members, local and lateral buckling, beams, columns, frames, and bolted and welded connections."
+      ]
+    },
+    "C9m0": {
+      "title": [
+        "LibreTexts \u00b7 Fondasi",
+        "LibreTexts \u00b7 Foundation Engineering"
+      ],
+      "description": [
+        "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser.",
+        "Study soil classification, compaction, permeability, effective stress, consolidation, and shear strength."
+      ]
+    },
+    "C9m1": {
+      "title": [
+        "MIT \u00b7 Mekanika tanah",
+        "MIT \u00b7 Soil Mechanics"
+      ],
+      "description": [
+        "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser.",
+        "Study soil classification, compaction, permeability, effective stress, consolidation, and shear strength."
+      ]
+    },
+    "C9m2": {
+      "title": [
+        "MIT \u00b7 Catatan tanah",
+        "MIT \u00b7 Soil Mechanics Notes"
+      ],
+      "description": [
+        "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser.",
+        "Study soil classification, compaction, permeability, effective stress, consolidation, and shear strength."
+      ]
+    },
+    "C10m0": {
+      "title": [
+        "LibreTexts \u00b7 Fondasi",
+        "LibreTexts \u00b7 Foundation Engineering"
+      ],
+      "description": [
+        "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam.",
+        "Examine bearing capacity, settlement, slope stability, and the behavior of shallow and deep foundations."
+      ]
+    },
+    "C10m1": {
+      "title": [
+        "MIT \u00b7 Catatan tanah",
+        "MIT \u00b7 Soil Mechanics Notes"
+      ],
+      "description": [
+        "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam.",
+        "Examine bearing capacity, settlement, slope stability, and the behavior of shallow and deep foundations."
+      ]
+    },
+    "C11m0": {
+      "title": [
+        "MIT \u00b7 Mekanika fluida",
+        "MIT \u00b7 Fluid Mechanics"
+      ],
+      "description": [
+        "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+        "Apply hydrostatics, continuity, Bernoulli's equation, and pipe and channel flow. Connect rainfall, runoff, groundwater, drainage, and flooding."
+      ]
+    },
+    "C11m1": {
+      "title": [
+        "MIT \u00b7 Air tanah",
+        "MIT \u00b7 Groundwater Hydrology"
+      ],
+      "description": [
+        "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+        "Apply hydrostatics, continuity, Bernoulli's equation, and pipe and channel flow. Connect rainfall, runoff, groundwater, drainage, and flooding."
+      ]
+    },
+    "C11m2": {
+      "title": [
+        "MIT \u00b7 Sistem air",
+        "MIT \u00b7 Water Resource Systems"
+      ],
+      "description": [
+        "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+        "Apply hydrostatics, continuity, Bernoulli's equation, and pipe and channel flow. Connect rainfall, runoff, groundwater, drainage, and flooding."
+      ]
+    },
+    "C11m3": {
+      "description": [
+        "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+        "Apply hydrostatics, continuity, Bernoulli's equation, and pipe and channel flow. Connect rainfall, runoff, groundwater, drainage, and flooding."
+      ]
+    },
+    "C11m4": {
+      "description": [
+        "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+        "Apply hydrostatics, continuity, Bernoulli's equation, and pipe and channel flow. Connect rainfall, runoff, groundwater, drainage, and flooding."
+      ]
+    },
+    "C12m0": {
+      "title": [
+        "IIT Bombay \u00b7 Transportasi",
+        "IIT Bombay \u00b7 Transportation"
+      ],
+      "description": [
+        "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan.",
+        "Study horizontal and vertical alignment, traffic flow, capacity, pavement, and network planning."
+      ]
+    },
+    "C12m1": {
+      "title": [
+        "QGIS \u00b7 Manual latihan",
+        "QGIS \u00b7 Training Manual"
+      ],
+      "description": [
+        "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan.",
+        "Study horizontal and vertical alignment, traffic flow, capacity, pavement, and network planning."
+      ]
+    },
+    "C13m0": {
+      "title": [
+        "CMU \u00b7 Manajemen proyek",
+        "CMU \u00b7 Construction Project Management"
+      ],
+      "description": [
+        "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan.",
+        "Calculate quantities, cost estimates, activity dependencies, critical paths, and earned value. Integrate site study data."
+      ]
+    },
+    "C13m1": {
+      "description": [
+        "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan.",
+        "Calculate quantities, cost estimates, activity dependencies, critical paths, and earned value. Integrate site study data."
+      ]
+    },
+    "C13m2": {
+      "description": [
+        "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan.",
+        "Calculate quantities, cost estimates, activity dependencies, critical paths, and earned value. Integrate site study data."
+      ]
+    },
+    "C14m0": {
+      "title": [
+        "MIT \u00b7 Elemen hingga",
+        "MIT \u00b7 Finite Element Analysis"
+      ],
+      "description": [
+        "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+        "Develop discretization, shape functions, element matrices, and boundary conditions. Examine linear solutions, mesh convergence, dynamics, and nonlinearity."
+      ]
+    },
+    "C14m1": {
+      "description": [
+        "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+        "Develop discretization, shape functions, element matrices, and boundary conditions. Examine linear solutions, mesh convergence, dynamics, and nonlinearity."
+      ]
+    },
+    "C14m2": {
+      "description": [
+        "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+        "Develop discretization, shape functions, element matrices, and boundary conditions. Examine linear solutions, mesh convergence, dynamics, and nonlinearity."
+      ]
+    },
+    "C14m3": {
+      "description": [
+        "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+        "Develop discretization, shape functions, element matrices, and boundary conditions. Examine linear solutions, mesh convergence, dynamics, and nonlinearity."
+      ]
+    },
+    "C14m4": {
+      "description": [
+        "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+        "Develop discretization, shape functions, element matrices, and boundary conditions. Examine linear solutions, mesh convergence, dynamics, and nonlinearity."
+      ]
+    },
+    "C15m0": {
+      "title": [
+        "QGIS \u00b7 Manual latihan",
+        "QGIS \u00b7 Training Manual"
+      ],
+      "description": [
+        "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+        "Combine maps, engineering drawings, structural and soil analysis, drainage modeling, quantities, costs, schedules, and finite element results."
+      ]
+    },
+    "C15m1": {
+      "title": [
+        "FreeCAD \u00b7 Dokumentasi",
+        "FreeCAD \u00b7 Documentation"
+      ],
+      "description": [
+        "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+        "Combine maps, engineering drawings, structural and soil analysis, drainage modeling, quantities, costs, schedules, and finite element results."
+      ]
+    },
+    "C15m2": {
+      "description": [
+        "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+        "Combine maps, engineering drawings, structural and soil analysis, drainage modeling, quantities, costs, schedules, and finite element results."
+      ]
+    },
+    "C15m3": {
+      "description": [
+        "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+        "Combine maps, engineering drawings, structural and soil analysis, drainage modeling, quantities, costs, schedules, and finite element results."
+      ]
+    },
+    "C15m4": {
+      "description": [
+        "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+        "Combine maps, engineering drawings, structural and soil analysis, drainage modeling, quantities, costs, schedules, and finite element results."
+      ]
+    }
+  },
+  "resources": {
+    "fb403947bb61d9a55557437443866f90": {
+      "title": [
+        "MIT \u00b7 Kalkulus I",
+        "MIT \u00b7 Calculus I"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "17faf7e4fa6652b4ed156022fcdbfa0a": {
+      "title": [
+        "MIT \u00b7 Multivariabel",
+        "MIT \u00b7 Multivariable Calculus"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "d2e052c2fff446320f43c9f339fad785": {
+      "title": [
+        "Paul\u2019s Math Notes",
+        "Paul's Math Notes"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "04a8128e545a204bde5781ee344fc136": {
+      "title": [
+        "3Blue1Brown \u00b7 Kalkulus",
+        "3Blue1Brown \u00b7 Calculus"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "1248ad7a2c3eb60fdaf3138ddb28f1c9": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "7078e2f25983548e7be830ec4b873025": {
+      "title": [
+        "3Blue1Brown \u00b7 Matriks",
+        "3Blue1Brown \u00b7 Matrices"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "6de93b1ced0b4d4edb8d38fc0948a7d6": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "f8b535ecac1bed0cdcfedaf1e4aae17a": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "049a7c8a4eb3662d8db118c4b351627a": {
+      "title": [
+        "Harvard 110 \u00b7 Video",
+        "Harvard 110 \u00b7 Video Lectures"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "7e807fa82f7477963cd1602ece04c5a1": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "bc6b3f8248da6904f71fa81030dd944a": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "5326c4cdd02f7d99bcab194c75404a90": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "bb39ce54b493af0bbe32b9cec0aa194e": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "183200a5c43b580bbf0aa2e7df2375e7": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "6979e637326761d4981d1fba2a179e91": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "290cdc09938d7fc149d5cdbe14eed55c": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "60b6cd0bdf3b8ed68a091a848347b1d3": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "6a656b67585f5796bb2f8f7518311f67": {
+      "title": [
+        "ISL \u00b7 Buku dan lab R/Python",
+        "ISL \u00b7 R/Python Textbook and Labs"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "880e41595e6fb443b63afe9a05fa0a85": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "5d7a25f04c0a34000f7446022483f545": {
+      "title": [
+        "Bayes Rules \u00b7 Logistik",
+        "Bayes Rules \u00b7 Logistic Regression"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "bb69fceb7efe878eae10e169f98cd6ff": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "6942d6118b296a3a329939246391cd18": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "774f157b606ffa652da365660dbb810e": {
+      "title": [
+        "ISL \u00b7 Video kuliah",
+        "ISL \u00b7 Video Lectures"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "7be10114272deffabce2640ef00538fd": {
+      "title": [
+        "FPP3 \u00b7 Bab 1\u201310",
+        "FPP3 \u00b7 Chapters 1\u201310"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "724f1fbc192de03e825172ba01143417": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "5498d1edd6b58b1c87f4c69eb22b67c8": {
+      "title": [
+        "Statsmodels \u00b7 Deret waktu",
+        "Statsmodels \u00b7 Time Series"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "312bc30656edc11bef44722b90b95665": {
+      "title": [
+        "Bayes Rules \u00b7 Latihan",
+        "Bayes Rules \u00b7 Exercises"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "f94fa51960159082fd522938b31fabad": {
+      "title": [
+        "PyMC \u00b7 Studi kasus",
+        "PyMC \u00b7 Case Studies"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "2024e0283891350f432ea6ae80a0bd42": {
+      "title": [
+        "Scikit-learn \u00b7 Panduan",
+        "Scikit-learn \u00b7 User Guide"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "4c3dc1a18f940e96b4e24e6f0b7380d5": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "6c3da2b96ebe4e7b50b408ed4fb63699": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "40ae1731f4e81937ba54eea9ced78438": {
+      "title": [
+        "MIT \u00b7 Proses stokastik",
+        "MIT \u00b7 Stochastic Processes"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "e5813eec872920fa769ddbb4b75ddd0b": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "a254a1d92281255dc197ff5dc2619ff0": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "2da551545bbd608e497a5cb83e662314": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "e5ea329214183a97a60032460b5ecab5": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "d180b8a8092ddbfb09ed9aafc68a9560": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "ef5a3ded45ac6e918c212bd590a1deff": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "e2d113a293315aa5800a52bafca4d9c3": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "fcf92db5e21a03d62bf3c92a7b5fa46a": {
+      "title": [
+        "MIT \u00b7 Ujian kalkulus",
+        "MIT \u00b7 Calculus Exams"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "d865c36f970c693a9127d45f22a6b95c": {
+      "title": [
+        "MIT \u00b7 Ujian matriks",
+        "MIT \u00b7 Linear Algebra Exams"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "96a88519ec69d47100edf80cbeece8d1": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "eae0b29ce5a2db31863beb5b21abc857": {
+      "title": [
+        "Harvard \u00b7 Soal dan solusi",
+        "Harvard \u00b7 Problems and Solutions"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "133648078aba7d98c712ae0962a3e152": {
+      "title": [
+        "MIT \u00b7 Ujian 18.443",
+        "MIT \u00b7 18.443 Exams"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "06f21747c00f62bb5c12f1c4a29ccaaa": {
+      "title": [
+        "MIT \u00b7 Tugas 18.650",
+        "MIT \u00b7 18.650 Assignments"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "8efeb0fff82f7cbf643d5ce3b1c32c76": {
+      "title": [
+        "GATE \u00b7 ST 2025 dan kunci",
+        "GATE \u00b7 ST 2025 and Answer Key"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "fd938325020af4e171df75216bc540ce": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "722699f6b300d0e447bdff278526470c": {
+      "title": [
+        "GATE \u00b7 ST 2026 dan kunci",
+        "GATE \u00b7 ST 2026 and Answer Key"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "efeea785bad5ba065e245b83dfc52c07": {
+      "title": [
+        "GATE \u00b7 Format dan skor",
+        "GATE \u00b7 Format and Scoring"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "f79682a19b5759451f941a0bf2276ebe": {
+      "title": [
+        "GATE \u00b7 Silabus",
+        "GATE \u00b7 Syllabus"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "e4455513b1ed21c0b6dbb39a58039aec": {
+      "title": [
+        "GATE \u00b7 Arsip",
+        "GATE \u00b7 Past Exams"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "a6fced8e5deb6227e828cf04a9a159cb": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "3239a8519f66512f6f72e5a406ecdca5": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "fde59f3abf5ee64eb8bc53f81963ca02": {
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "c90cb4cccbd3feffa49d98aad4c832e3": {
+      "title": [
+        "UC Berkeley \u00b7 Statistika",
+        "UC Berkeley \u00b7 Statistics"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "39a1d641817a605379e2e503954cd3b2": {
+      "title": [
+        "ASA \u00b7 Kurikulum statistika",
+        "ASA \u00b7 Statistics Curriculum"
+      ],
+      "subject": [
+        "Statistika",
+        "Statistics"
+      ]
+    },
+    "865c1a13a081b13c3d66f14007803035": {
+      "title": [
+        "Accounting Stuff \u00b7 Dasar",
+        "Accounting Stuff \u00b7 Fundamentals"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "77e48ce4935a5d1c53487a8a4191c95d": {
+      "title": [
+        "OpenStax \u00b7 Keuangan bab 1\u20135",
+        "OpenStax \u00b7 Accounting Chapters 1\u20135"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "babae2cdc092c312873326fe4c1edbaa": {
+      "title": [
+        "ACCA FA \u00b7 Latihan",
+        "ACCA FA \u00b7 Practice"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "16ac8e33850b87b301df3420b646084d": {
+      "title": [
+        "Accounting Stuff \u00b7 Kanal",
+        "Accounting Stuff \u00b7 Channel"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "f6b384eb8c335b595316d5b98fd565a1": {
+      "title": [
+        "Tony Bell \u00b7 Kuliah",
+        "Tony Bell \u00b7 Lectures"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "62498d26e4438b89ed1758dc7df0b3ab": {
+      "title": [
+        "OpenStax \u00b7 Bab 1",
+        "OpenStax \u00b7 Chapter 1"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "a14a167b67fb450a8343d94fbf603ccb": {
+      "title": [
+        "OpenStax \u00b7 Bab 6\u201316",
+        "OpenStax \u00b7 Chapters 6\u201316"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "8341d007054d87c0d8f121a4a18e671f": {
+      "title": [
+        "OpenStax \u00b7 Kuis bab 9",
+        "OpenStax \u00b7 Chapter 9 Quiz"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "871d328cbe553517e9983c50d3589658": {
+      "title": [
+        "OpenStax \u00b7 Kuis bab 10",
+        "OpenStax \u00b7 Chapter 10 Quiz"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "1102cea292a035bcb201eff47b9e5a58": {
+      "title": [
+        "OpenStax \u00b7 Manajerial",
+        "OpenStax \u00b7 Managerial Accounting"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "52a839f6cbc83c21b4d9eb7e57e1157e": {
+      "title": [
+        "Manajerial \u00b7 PDF",
+        "Managerial Accounting \u00b7 PDF"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "41fad4e9d34107561eb853fc64416ff6": {
+      "title": [
+        "ACCA MA \u00b7 Biaya",
+        "ACCA MA \u00b7 Cost Accounting"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "634e39b308c201ed36327978bcb6be6d": {
+      "title": [
+        "ACCA PM \u00b7 Kinerja",
+        "ACCA PM \u00b7 Performance"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "10156080400910c5241d1139c1fef2ba": {
+      "title": [
+        "PM \u00b7 Catatan dan soal",
+        "PM \u00b7 Notes and Questions"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "5956971bc146f1b4445adeed86399e14": {
+      "title": [
+        "ACCA FR \u00b7 Pelaporan",
+        "ACCA FR \u00b7 Reporting"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "1596a41da7db5a10d84507533c9d1e43": {
+      "title": [
+        "FR \u00b7 Catatan dan soal",
+        "FR \u00b7 Notes and Questions"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "cc898d5136abe382089b9b8d00b8d8e9": {
+      "title": [
+        "FR \u00b7 Video revisi",
+        "FR \u00b7 Revision Videos"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "7ef71f82bf698e49fe91f70461f019f8": {
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "cb1066f00c21f4c3deffd426972a3e5d": {
+      "title": [
+        "ACCA FM \u00b7 Keuangan",
+        "ACCA FM \u00b7 Financial Management"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "c519d165ff74b65fae2916be88bc928d": {
+      "title": [
+        "FM \u00b7 Catatan dan soal",
+        "FM \u00b7 Notes and Questions"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "a5a05be7e0a151fe29a29f5856fbe001": {
+      "title": [
+        "DJP \u00b7 Edukasi pajak",
+        "DJP \u00b7 Tax Education"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "30b4827df015587b07b91114e2ec3ead": {
+      "title": [
+        "DJP \u00b7 Panduan Coretax",
+        "DJP \u00b7 Coretax Guide"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "9781c8c25a9dd95572d502e6ecb6274e": {
+      "title": [
+        "DJP \u00b7 Kanal video",
+        "DJP \u00b7 Video Channel"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "4ba4541f90db551d730959400d376741": {
+      "title": [
+        "ACCA \u00b7 Contoh resmi FFA",
+        "ACCA \u00b7 Official FFA Specimen"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "9a32eca531c89723f54bc95b03342810": {
+      "title": [
+        "FR \u00b7 Kasus bagian C",
+        "FR \u00b7 Section C Practice"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "49d4ccdf6fe857a23c3645456a0ef6db": {
+      "title": [
+        "FR \u00b7 Simulasi 3 jam",
+        "FR \u00b7 Three-Hour Mock Exam"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "8603448b5a25552b9f1716bd37911ca0": {
+      "title": [
+        "OpenStax \u00b7 Sistem informasi",
+        "OpenStax \u00b7 Accounting Information Systems"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "e34de0a5df2c5242a597001b692bcd79": {
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "0e7800376a641430645b00d61e5d311a": {
+      "title": [
+        "AA \u00b7 Catatan dan soal",
+        "AA \u00b7 Notes and Questions"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "ea64256f9edd2d869ffc5cdcf29fca65": {
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "8503d4c7b9d180ac65c8ea3e90c600b1": {
+      "title": [
+        "IDX \u00b7 Laporan emiten",
+        "IDX \u00b7 Listed Company Reports"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "bb798f62e9ae6aa6006a5cd1097cf221": {
+      "title": [
+        "Damodaran \u00b7 Valuasi",
+        "Damodaran \u00b7 Valuation"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "209ccc20159ecb555929d53b0daeb267": {
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "367962458247f08f5a7efa7942811b1e": {
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "57c042d71ded5760bfb649e93af309f3": {
+      "title": [
+        "ACCA SBR \u00b7 Kasus grup",
+        "ACCA SBR \u00b7 Group Reporting Cases"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "90209308e01df2a59e7c1fe77399dde0": {
+      "title": [
+        "SBR \u00b7 Catatan dan soal",
+        "SBR \u00b7 Notes and Questions"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "7fc9f2f421fef80fb46e330c2a37ae4e": {
+      "title": [
+        "SBR \u00b7 Arus kas grup",
+        "SBR \u00b7 Group Cash Flows"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "5cb8a933b839aed434d72b15ac844ac6": {
+      "title": [
+        "ACCA APM \u00b7 Kinerja",
+        "ACCA APM \u00b7 Performance"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "ee552a9aaa0c778fd9a2f24b6ece5ef8": {
+      "title": [
+        "ACCA AFM \u00b7 Valuasi",
+        "ACCA AFM \u00b7 Valuation"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "ea55dfdbc89be65c4787c8ff8df05b54": {
+      "title": [
+        "ACCA AAA \u00b7 Audit lanjut",
+        "ACCA AAA \u00b7 Advanced Audit"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "157d3210d856801191a9a9b7b4736e62": {
+      "title": [
+        "ACCA \u00b7 Platform opsional",
+        "ACCA \u00b7 Optional Platform"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "bda282bc6931e1ff8b1f79b2ff342dd7": {
+      "title": [
+        "OpenTuition \u00b7 Semua ACCA",
+        "OpenTuition \u00b7 All ACCA Courses"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "b8512b81390586d3bf95c3a30cad97a2": {
+      "title": [
+        "FA \u00b7 Soal per bab",
+        "FA \u00b7 Chapter Questions"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "7c35fd17767da0f1152dda5d87619c8e": {
+      "title": [
+        "NTU \u00b7 Struktur Akuntansi",
+        "NTU \u00b7 Accounting Curriculum"
+      ],
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "7dab3d394899f4a65c71cb4967f72d3e": {
+      "subject": [
+        "Akuntansi",
+        "Accounting"
+      ]
+    },
+    "0a22d0ec0cbb8d07b9588a499c9c3810": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "3410e63f6129ccb086b9de9daf0f352b": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "4208dafba940f3693f274e386c2cfe66": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "c2f140190890d52bac8182b613673fe5": {
+      "title": [
+        "OpenStax \u00b7 Fisika I",
+        "OpenStax \u00b7 Physics I"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "60a73205b850207fd645f392474512a4": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "7e1c99b6bcd38d145aef7c43e3f1e73c": {
+      "title": [
+        "Soal kekuatan bahan",
+        "Mechanics of Materials \u00b7 Problems"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "eaa70b44b015a0de129c43293ccc257a": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "eec4798d5cf89329e9c29d53162cb146": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "84eb9970adfba42764ca7b20bf3fa3f8": {
+      "title": [
+        "QGIS \u00b7 Manual latihan",
+        "QGIS \u00b7 Training Manual"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "c46ed0aa1953bd6bc250f3f2e7a9137f": {
+      "title": [
+        "FreeCAD \u00b7 Dokumentasi",
+        "FreeCAD \u00b7 Documentation"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "7fc9dc550a09956ba6362256af4a349d": {
+      "title": [
+        "Udoeyo \u00b7 Analisis struktur",
+        "Udoeyo \u00b7 Structural Analysis"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "eadce6d8b3b908a0ffeae2b5f8681d3e": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "e35edf7b7ea1c39ead8491a8ec65bf62": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "cce278ca54a2e943780418bbdc2fccf7": {
+      "title": [
+        "MIT \u00b7 Beton",
+        "MIT \u00b7 Concrete Structures"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "a4c56690dfe0b225684507f01b3d7c5b": {
+      "title": [
+        "NPTEL \u00b7 Beton bertulang",
+        "NPTEL \u00b7 Reinforced Concrete"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "9e65fcd91c58b0acfd173806eea11b88": {
+      "title": [
+        "IIT \u00b7 Pengantar beton",
+        "IIT \u00b7 Introduction to Concrete"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "18c1751be1ab690b62b5cdb22d859132": {
+      "title": [
+        "NPTEL \u00b7 Baja",
+        "NPTEL \u00b7 Steel Structures"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "8787dc3c7f820e4503e4df527d0aa7fe": {
+      "title": [
+        "NPTEL \u00b7 Sambungan",
+        "NPTEL \u00b7 Connections"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "3aea47410df02ac6e840175d9dccbaa3": {
+      "title": [
+        "NPTEL \u00b7 Silabus baja",
+        "NPTEL \u00b7 Steel Structures Syllabus"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "a704fabc3b79da34d31869788720a416": {
+      "title": [
+        "LibreTexts \u00b7 Fondasi",
+        "LibreTexts \u00b7 Foundation Engineering"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "66c943f7a72302a50b02bc3fe9ed0689": {
+      "title": [
+        "MIT \u00b7 Mekanika tanah",
+        "MIT \u00b7 Soil Mechanics"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "b765b1f73e8d5afbf271c9850480eb49": {
+      "title": [
+        "MIT \u00b7 Catatan tanah",
+        "MIT \u00b7 Soil Mechanics Notes"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "f854ced01b4fe62802714775f09e8a19": {
+      "title": [
+        "MIT \u00b7 Mekanika fluida",
+        "MIT \u00b7 Fluid Mechanics"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "090befeaaecd9467ea3a8831c6c5d9b1": {
+      "title": [
+        "MIT \u00b7 Air tanah",
+        "MIT \u00b7 Groundwater Hydrology"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "c8e8215b2dca0abeebb0da659da07742": {
+      "title": [
+        "MIT \u00b7 Sistem air",
+        "MIT \u00b7 Water Resource Systems"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "709d138535d9ee81ec229a9607d2cebc": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "9bc1718554e4b52d122dc2295207de70": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "f0ab98bc1c3336b3efcd9b1d1a5b719b": {
+      "title": [
+        "IIT Bombay \u00b7 Transportasi",
+        "IIT Bombay \u00b7 Transportation"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "333d6ecdeeffc5dda4e5605721b2bef8": {
+      "title": [
+        "CMU \u00b7 Manajemen proyek",
+        "CMU \u00b7 Construction Project Management"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "02716984c74867ae9bae38c3b363e42f": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "4cfbd3f0e01ecd0506c09ea37ba45225": {
+      "title": [
+        "MIT \u00b7 Elemen hingga",
+        "MIT \u00b7 Finite Element Analysis"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "9f7abb525a5815d5af0622d938c90647": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "10b661d943af87d4517aa3f0cf2faf0f": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "88a678fbe9ad2be1972f513d5d6c2c83": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "d524b0358c5c5831fe51f6a4f9e216d5": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "64157c56916c82abb2cdade77ed1173a": {
+      "title": [
+        "MIT \u00b7 Soal mekanika",
+        "MIT \u00b7 Mechanics Problem Sets"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "c0406b655d0abca89ebb56b0fadd8939": {
+      "title": [
+        "Statika \u00b7 Diagram interaktif",
+        "Statics \u00b7 Interactive Diagrams"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "a8b0eed7447caa431a04913544fb750d": {
+      "title": [
+        "MIT \u00b7 Ujian bahan",
+        "MIT \u00b7 Mechanics of Materials Exams"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "49d71703f7eabd8546f4f7109a93887d": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "6bd7e4a1b937bdf1c5f65d1312a4ee9f": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "3a3fb811810d42e399aba2f3664fd4fa": {
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "f8e13d5e15d6558724729ecc34176b9e": {
+      "title": [
+        "MIT \u00b7 Tugas beton",
+        "MIT \u00b7 Concrete Assignments"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "78d0d3ecf9e686afc29d897930526e52": {
+      "title": [
+        "MIT \u00b7 Ujian air tanah",
+        "MIT \u00b7 Groundwater Exams"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "36667ca17c96a61f119cf33cd254281e": {
+      "title": [
+        "MIT \u00b7 Ujian transportasi",
+        "MIT \u00b7 Transportation Exams"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "cb1870f712527c25a41e44800a489b27": {
+      "title": [
+        "MIT \u00b7 Ujian elemen hingga",
+        "MIT \u00b7 Finite Element Exams"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "b8f63c2bb3ce38bed82dae701056667c": {
+      "title": [
+        "NTU \u00b7 Kurikulum Sipil",
+        "NTU \u00b7 Civil Engineering Curriculum"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    },
+    "2881050a5994d8548587ca2b29b3cefa": {
+      "title": [
+        "ABET \u00b7 Sipil, hlm. 23",
+        "ABET \u00b7 Civil Engineering, Page 23"
+      ],
+      "subject": [
+        "Teknik Sipil",
+        "Civil Engineering"
+      ]
+    }
+  },
+  "assessments": {
+    "S0Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Kalkulus",
+        "Chapter Quiz \u00b7 Calculus"
+      ],
+      "instructions": [
+        "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+        "Study functions, limits, derivatives, integrals, Taylor series, partial derivatives, multiple integrals, and constrained optimization using Lagrange multipliers."
+      ]
+    },
+    "S0Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Kalkulus",
+        "Weekly Test \u00b7 Calculus"
+      ],
+      "instructions": [
+        "Selesaikan enam soal, termasuk satu optimasi dan satu integral untuk normalisasi densitas.",
+        "Solve six problems, including one optimization problem and one integral for density normalization."
+      ]
+    },
+    "S1Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Aljabar linear dan R",
+        "Chapter Quiz \u00b7 Linear Algebra and R"
+      ],
+      "instructions": [
+        "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+        "Work with vector spaces, inverses, rank, determinants, orthogonality, eigenvalues, singular value decomposition, and least squares. Import, clean, and visualize data."
+      ]
+    },
+    "S1Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Aljabar linear dan R",
+        "Weekly Test \u00b7 Linear Algebra and R"
+      ],
+      "instructions": [
+        "Reproduksi solusi kuadrat terkecil di R dan periksa residual. Buat grafik ringkasan.",
+        "Reproduce a least-squares solution in R and inspect residuals. Create summary plots."
+      ]
+    },
+    "S2Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Peluang dasar",
+        "Chapter Quiz \u00b7 Probability Fundamentals"
+      ],
+      "instructions": [
+        "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF.",
+        "Study sets, combinatorics, conditional probability, independence, Bayes' theorem, random variables, PMFs, PDFs, and CDFs."
+      ]
+    },
+    "S2Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Peluang dasar",
+        "Weekly Test \u00b7 Probability Fundamentals"
+      ],
+      "instructions": [
+        "Kerjakan kasus Bayes dan bangun CDF dari PMF. Pilih kuliah Harvard 1\u201317 sesuai topik.",
+        "Solve a Bayes' theorem problem and construct a CDF from a PMF. Select Harvard lectures 1\u201317 by topic."
+      ]
+    },
+    "S3Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Distribusi dan limit",
+        "Chapter Quiz \u00b7 Distributions and Limit Theorems"
+      ],
+      "instructions": [
+        "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama.",
+        "Compare Bernoulli, binomial, Poisson, normal, gamma, and beta distributions. Calculate expectations, variances, covariances, moment-generating functions, and joint distributions."
+      ]
+    },
+    "S3Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Distribusi dan limit",
+        "Weekly Test \u00b7 Distributions and Limit Theorems"
+      ],
+      "instructions": [
+        "Simulasikan 100.000 ulangan untuk LLN dan CLT. Jelaskan beda distribusi data dan rata-rata.",
+        "Simulate 100,000 repetitions to demonstrate the LLN and CLT. Explain the difference between the distribution of observations and the distribution of sample means."
+      ]
+    },
+    "S3Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Distribusi dan limit",
+        "Cumulative Exam \u00b7 Distributions and Limit Theorems"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "S4Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Estimasi titik",
+        "Chapter Quiz \u00b7 Point Estimation"
+      ],
+      "instructions": [
+        "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi.",
+        "Distinguish populations, samples, and sampling distributions. Derive method-of-moments and maximum likelihood estimators. Examine bias and consistency."
+      ]
+    },
+    "S4Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Estimasi titik",
+        "Weekly Test \u00b7 Point Estimation"
+      ],
+      "instructions": [
+        "Turunkan MLE Bernoulli, Poisson dan normal. Uji bias pada tiga ukuran sampel.",
+        "Derive MLEs for Bernoulli, Poisson, and normal distributions. Evaluate bias for three sample sizes."
+      ]
+    },
+    "S5Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Inferensi",
+        "Chapter Quiz \u00b7 Statistical Inference"
+      ],
+      "instructions": [
+        "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power.",
+        "Study efficiency, sufficiency, Fisher information, confidence intervals, bootstrap, null hypotheses, p-values, Type I and II errors, and statistical power."
+      ]
+    },
+    "S5Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Inferensi",
+        "Weekly Test \u00b7 Statistical Inference"
+      ],
+      "instructions": [
+        "Bandingkan cakupan interval teoritis dan bootstrap pada data simulasi.",
+        "Compare coverage of theoretical and bootstrap intervals using simulated data."
+      ]
+    },
+    "S6Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Pengujian dan sampling",
+        "Chapter Quiz \u00b7 Hypothesis Testing and Sampling"
+      ],
+      "instructions": [
+        "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster.",
+        "Select Z, t, chi-square, F, likelihood ratio, or nonparametric tests. Compare random, stratified, and cluster sampling."
+      ]
+    },
+    "S6Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Pengujian dan sampling",
+        "Weekly Test \u00b7 Hypothesis Testing and Sampling"
+      ],
+      "instructions": [
+        "Rancang survei, tentukan pembobotan dan jelaskan pilihan uji untuk tiga skenario.",
+        "Design a survey, determine weights, and justify the choice of test for three scenarios."
+      ]
+    },
+    "S7Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Regresi linear",
+        "Chapter Quiz \u00b7 Linear Regression"
+      ],
+      "instructions": [
+        "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi.",
+        "Derive simple and multiple OLS. Examine Gauss-Markov assumptions, residuals, interactions, VIF, heteroskedasticity, and autocorrelation."
+      ]
+    },
+    "S7Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Regresi linear",
+        "Weekly Test \u00b7 Linear Regression"
+      ],
+      "instructions": [
+        "Laporkan koefisien beserta interval, diagnosis dan satu perbaikan. Hindari klaim kausal tanpa desain yang sesuai.",
+        "Report coefficients, intervals, diagnostics, and one improvement. Avoid causal claims without an appropriate design."
+      ]
+    },
+    "S7Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Regresi linear",
+        "Cumulative Exam \u00b7 Linear Regression"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "S8Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Model linear umum",
+        "Chapter Quiz \u00b7 Generalized Linear Models"
+      ],
+      "instructions": [
+        "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi.",
+        "Connect link functions, likelihood, logistic regression, Poisson regression, and model selection. Recognize overdispersion."
+      ]
+    },
+    "S8Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Model linear umum",
+        "Weekly Test \u00b7 Generalized Linear Models"
+      ],
+      "instructions": [
+        "Modelkan kejadian biner dan data hitung. Interpretasikan odds ratio dan rasio laju.",
+        "Model binary outcomes and count data. Interpret odds ratios and rate ratios."
+      ]
+    },
+    "S9Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Eksperimen",
+        "Chapter Quiz \u00b7 Experimental Design"
+      ],
+      "instructions": [
+        "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok.",
+        "Study randomization, blocking, factorial designs, ANOVA, ANCOVA, interactions, and group comparisons."
+      ]
+    },
+    "S9Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Eksperimen",
+        "Weekly Test \u00b7 Experimental Design"
+      ],
+      "instructions": [
+        "Rancang eksperimen dua faktor. Tetapkan unit eksperimen dan jelaskan hasil interaksi.",
+        "Design a two-factor experiment. Identify the experimental unit and explain the interaction effects."
+      ]
+    },
+    "S10Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Multivariat",
+        "Chapter Quiz \u00b7 Multivariate Statistics"
+      ],
+      "instructions": [
+        "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering.",
+        "Study the multivariate normal distribution and MANOVA. Compare PCA, factor analysis, discriminant analysis, and clustering."
+      ]
+    },
+    "S10Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Multivariat",
+        "Weekly Test \u00b7 Multivariate Statistics"
+      ],
+      "instructions": [
+        "Terapkan PCA dan clustering pada data yang sama. Uji pengaruh standardisasi.",
+        "Apply PCA and clustering to the same data. Assess the effect of standardization."
+      ]
+    },
+    "S11Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Deret waktu",
+        "Chapter Quiz \u00b7 Time Series Analysis"
+      ],
+      "instructions": [
+        "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman.",
+        "Examine stationarity, ACF, PACF, white noise, random walks, AR, MA, ARMA, ARIMA, and seasonality."
+      ]
+    },
+    "S11Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Deret waktu",
+        "Weekly Test \u00b7 Time Series Analysis"
+      ],
+      "instructions": [
+        "Bandingkan ARIMA dan ramalan naif pada periode uji. Periksa autokorelasi residual.",
+        "Compare ARIMA and naive forecasts on a test period. Check residual autocorrelation."
+      ]
+    },
+    "S11Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Deret waktu",
+        "Cumulative Exam \u00b7 Time Series Analysis"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "S12Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Peramalan dan Bayes",
+        "Chapter Quiz \u00b7 Forecasting and Bayesian Inference"
+      ],
+      "instructions": [
+        "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior.",
+        "Apply exponential smoothing, dynamic regression, and rolling validation. Connect conjugate priors, likelihoods, and posteriors."
+      ]
+    },
+    "S12Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Peramalan dan Bayes",
+        "Weekly Test \u00b7 Forecasting and Bayesian Inference"
+      ],
+      "instructions": [
+        "Catat galat setiap jendela dan tunjukkan perubahan posterior setelah data baru masuk.",
+        "Record errors for each validation window and demonstrate how the posterior changes with new data."
+      ]
+    },
+    "S13Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Bayes dan pembelajaran mesin",
+        "Chapter Quiz \u00b7 Bayesian Modeling and Machine Learning"
+      ],
+      "instructions": [
+        "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+        "Study MCMC, hierarchical models, bias-variance tradeoffs, cross-validation, ridge, LASSO, trees, random forests, boosting, and SVMs."
+      ]
+    },
+    "S13Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Bayes dan pembelajaran mesin",
+        "Weekly Test \u00b7 Bayesian Modeling and Machine Learning"
+      ],
+      "instructions": [
+        "Bandingkan tiga model dengan lipatan identik. Cek diagnostik rantai pada satu model Bayesian.",
+        "Compare three models using identical folds. Check chain diagnostics for a Bayesian model."
+      ]
+    },
+    "S14Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Spesialisasi dan desain riset",
+        "Chapter Quiz \u00b7 Specialization and Research Design"
+      ],
+      "instructions": [
+        "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+        "Choose one specialization: Markov and Poisson processes, survival analysis, causal inference, Monte Carlo, or high-dimensional regularization."
+      ]
+    },
+    "S14Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Spesialisasi dan desain riset",
+        "Weekly Test \u00b7 Specialization and Research Design"
+      ],
+      "instructions": [
+        "Rumuskan pertanyaan dan hipotesis, tinjau literatur, pilih data, kunci periode uji dan rencana analisis.",
+        "Formulate a research question and hypotheses, review literature, select data, and lock the test period and analysis plan."
+      ]
+    },
+    "S15Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Riset dan ujian akhir",
+        "Chapter Quiz \u00b7 Research Project and Final Examination"
+      ],
+      "instructions": [
+        "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+        "Clean and explore data, engineer features, estimate models, check assumptions, perform out-of-sample validation, and test robustness."
+      ]
+    },
+    "S15Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Riset dan ujian akhir",
+        "Weekly Test \u00b7 Research Project and Final Examination"
+      ],
+      "instructions": [
+        "Serahkan artikel ringkas dan kode yang dapat dijalankan ulang. Pertahankan interpretasi dan batas generalisasi.",
+        "Submit a short paper and reproducible code. Defend the interpretation and limits of generalization."
+      ]
+    },
+    "S15Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Riset dan ujian akhir",
+        "Cumulative Exam \u00b7 Research Project and Final Examination"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "A0Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Akun dan persamaan",
+        "Chapter Quiz \u00b7 Accounts and Accounting Equation"
+      ],
+      "instructions": [
+        "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo.",
+        "Distinguish assets, liabilities, and equity. Record debits and credits, post journal entries to the ledger, and check balances."
+      ]
+    },
+    "A0Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Akun dan persamaan",
+        "Weekly Test \u00b7 Accounts and Accounting Equation"
+      ],
+      "instructions": [
+        "Susun jurnal 20 transaksi dan telusuri satu selisih ke bukti asal.",
+        "Journalize 20 transactions and trace one discrepancy to its original evidence."
+      ]
+    },
+    "A1Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Penutupan periode",
+        "Chapter Quiz \u00b7 Period Closing"
+      ],
+      "instructions": [
+        "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+        "Apply accrual accounting, adjustments, trial balances, closing entries, and statements of changes in equity."
+      ]
+    },
+    "A1Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Penutupan periode",
+        "Weekly Test \u00b7 Period Closing"
+      ],
+      "instructions": [
+        "Lengkapi siklus 50 transaksi termasuk beban terutang dan pendapatan diterima di muka.",
+        "Complete a 50-transaction accounting cycle, including accrued expenses and deferred revenue."
+      ]
+    },
+    "A2Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Kas dan persediaan",
+        "Chapter Quiz \u00b7 Cash and Inventory"
+      ],
+      "instructions": [
+        "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba.",
+        "Reconcile bank accounts, estimate uncollectible receivables, and apply FIFO and weighted-average costing. Explain effects on profit."
+      ]
+    },
+    "A2Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Kas dan persediaan",
+        "Weekly Test \u00b7 Cash and Inventory"
+      ],
+      "instructions": [
+        "Cocokkan saldo kas dan hitung HPP dengan dua metode dari data yang sama.",
+        "Reconcile cash balances and calculate cost of goods sold using two methods on the same data."
+      ]
+    },
+    "A3Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Aset dan laporan",
+        "Chapter Quiz \u00b7 Assets and Financial Statements"
+      ],
+      "instructions": [
+        "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas.",
+        "Calculate depreciation and carrying amounts. Connect liabilities, equity, income, financial position, and cash flows."
+      ]
+    },
+    "A3Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Aset dan laporan",
+        "Weekly Test \u00b7 Assets and Financial Statements"
+      ],
+      "instructions": [
+        "Serahkan empat laporan yang konsisten dan rekonsiliasi kas akhir.",
+        "Submit four consistent financial statements and reconcile ending cash."
+      ]
+    },
+    "A3Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Aset dan laporan",
+        "Cumulative Exam \u00b7 Assets and Financial Statements"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "A4Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Biaya produksi",
+        "Chapter Quiz \u00b7 Production Costs"
+      ],
+      "instructions": [
+        "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing.",
+        "Separate direct costs and overhead. Compare job costing, process costing, ABC, absorption costing, and variable costing."
+      ]
+    },
+    "A4Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Biaya produksi",
+        "Weekly Test \u00b7 Production Costs"
+      ],
+      "instructions": [
+        "Hitung biaya per unit dua produk dan jelaskan perbedaan alokasi.",
+        "Calculate unit costs for two products and explain allocation differences."
+      ]
+    },
+    "A5Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Anggaran dan keputusan",
+        "Chapter Quiz \u00b7 Budgeting and Decision-Making"
+      ],
+      "instructions": [
+        "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer.",
+        "Apply CVP, break-even analysis, master and flexible budgets, standard costs, variances, relevant costs, and transfer pricing."
+      ]
+    },
+    "A5Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Anggaran dan keputusan",
+        "Weekly Test \u00b7 Budgeting and Decision-Making"
+      ],
+      "instructions": [
+        "Buat anggaran tahunan dan memo produksi sendiri atau beli berdasarkan biaya relevan.",
+        "Prepare an annual budget and a make-or-buy memo based on relevant costs."
+      ]
+    },
+    "A6Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Pengakuan dan pengukuran",
+        "Chapter Quiz \u00b7 Recognition and Measurement"
+      ],
+      "instructions": [
+        "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai.",
+        "Apply the IFRS framework to revenue, inventory, property, plant and equipment, and intangible assets. Test impairment."
+      ]
+    },
+    "A6Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Pengakuan dan pengukuran",
+        "Weekly Test \u00b7 Recognition and Measurement"
+      ],
+      "instructions": [
+        "Susun jurnal dan memo kebijakan untuk kontrak penjualan dan satu aset yang turun nilai.",
+        "Prepare journal entries and a policy memo for a sales contract and an impaired asset."
+      ]
+    },
+    "A7Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Pelaporan keuangan",
+        "Chapter Quiz \u00b7 Financial Reporting"
+      ],
+      "instructions": [
+        "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan.",
+        "Examine changes in estimates, fair value, provisions, and contingencies. Distinguish recognition from disclosure."
+      ]
+    },
+    "A7Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Pelaporan keuangan",
+        "Weekly Test \u00b7 Financial Reporting"
+      ],
+      "instructions": [
+        "Koreksi laporan kasus baru dan jelaskan pengaruh setiap koreksi pada laba.",
+        "Correct a new financial statement case and explain the impact of each correction on profit."
+      ]
+    },
+    "A7Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Pelaporan keuangan",
+        "Cumulative Exam \u00b7 Financial Reporting"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "A8Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Keuangan perusahaan",
+        "Chapter Quiz \u00b7 Corporate Finance"
+      ],
+      "instructions": [
+        "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+        "Calculate time value of money, NPV, IRR, WACC, and working capital needs. Compare capital structures and ratios."
+      ]
+    },
+    "A8Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Keuangan perusahaan",
+        "Weekly Test \u00b7 Corporate Finance"
+      ],
+      "instructions": [
+        "Bandingkan dua proyek, uji sensitivitas arus kas dan pertahankan pilihan investasi.",
+        "Compare two projects, test cash flow sensitivity, and defend the investment decision."
+      ]
+    },
+    "A9Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Pajak Indonesia",
+        "Chapter Quiz \u00b7 Indonesian Taxation"
+      ],
+      "instructions": [
+        "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi.",
+        "Map PPh 21, 22, 23, 25, 29, corporate income tax, and VAT. Record the applicable tax period for the simulated case."
+      ]
+    },
+    "A9Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Pajak Indonesia",
+        "Weekly Test \u00b7 Indonesian Taxation"
+      ],
+      "instructions": [
+        "Buat rekonsiliasi fiskal dan cocokkan pajak terutang dengan kredit pajak.",
+        "Prepare a fiscal reconciliation and reconcile tax payable with tax credits."
+      ]
+    },
+    "A10Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Audit dan sistem informasi",
+        "Chapter Quiz \u00b7 Audit and Information Systems"
+      ],
+      "instructions": [
+        "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini.",
+        "Map transaction cycles, internal controls, fraud risk, materiality, sampling, evidence, substantive tests, ethics, and audit opinions."
+      ]
+    },
+    "A10Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Audit dan sistem informasi",
+        "Weekly Test \u00b7 Audit and Information Systems"
+      ],
+      "instructions": [
+        "Buat kertas kerja audit piutang dengan risiko, sampel, prosedur dan kesimpulan.",
+        "Prepare an accounts receivable audit working paper with risks, samples, procedures, and conclusions."
+      ]
+    },
+    "A11Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Sektor publik dan grup",
+        "Chapter Quiz \u00b7 Public Sector and Group Accounting"
+      ],
+      "instructions": [
+        "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi.",
+        "Read Indonesian government accounting standards (SAP). In a separate case, calculate acquisitions, goodwill, non-controlling interests, and eliminations."
+      ]
+    },
+    "A11Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Sektor publik dan grup",
+        "Weekly Test \u00b7 Public Sector and Group Accounting"
+      ],
+      "instructions": [
+        "Serahkan ringkasan SAP serta lembar konsolidasi induk dan anak.",
+        "Submit an SAP summary and a parent-subsidiary consolidation worksheet."
+      ]
+    },
+    "A11Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Sektor publik dan grup",
+        "Cumulative Exam \u00b7 Public Sector and Group Accounting"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "A12Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Konsolidasi lanjutan",
+        "Chapter Quiz \u00b7 Advanced Consolidation"
+      ],
+      "instructions": [
+        "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup.",
+        "Combine group cash flows, associates, joint arrangements, and foreign currency translation. Check intragroup profit."
+      ]
+    },
+    "A12Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Konsolidasi lanjutan",
+        "Weekly Test \u00b7 Advanced Consolidation"
+      ],
+      "instructions": [
+        "Rekonsiliasi arus kas grup dan jelaskan asal setiap eliminasi.",
+        "Reconcile group cash flows and explain each elimination."
+      ]
+    },
+    "A13Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Pelaporan kompleks",
+        "Chapter Quiz \u00b7 Complex Financial Reporting"
+      ],
+      "instructions": [
+        "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen.",
+        "Analyze financial instruments, expected credit losses, deferred tax, leases, employee benefits, EPS, and segment reporting."
+      ]
+    },
+    "A13Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Pelaporan kompleks",
+        "Weekly Test \u00b7 Complex Financial Reporting"
+      ],
+      "instructions": [
+        "Buat memo perlakuan dua transaksi kompleks serta hitung EPS setelah koreksi.",
+        "Write a memo on two complex transactions and calculate EPS after corrections."
+      ]
+    },
+    "A14Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Kinerja dan valuasi",
+        "Chapter Quiz \u00b7 Performance and Valuation"
+      ],
+      "instructions": [
+        "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+        "Connect EVA, balanced scorecards, audit risk, and valuation. Obtain five years of reports from a listed company and assess earnings quality."
+      ]
+    },
+    "A14Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Kinerja dan valuasi",
+        "Weekly Test \u00b7 Performance and Valuation"
+      ],
+      "instructions": [
+        "Bangun model historis tiga laporan. Catat sumber setiap angka dan tiga risiko utama.",
+        "Build a historical three-statement model. Record the source of each figure and three major risks."
+      ]
+    },
+    "A15Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Proyek dan ujian akhir",
+        "Chapter Quiz \u00b7 Capstone Project and Final Examination"
+      ],
+      "instructions": [
+        "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+        "Produce a five-year projection, test scenarios and valuation, and defend assumptions. Select a new SBR case."
+      ]
+    },
+    "A15Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Proyek dan ujian akhir",
+        "Weekly Test \u00b7 Capstone Project and Final Examination"
+      ],
+      "instructions": [
+        "Kumpulkan model, memo investasi, ringkasan audit dan presentasi lima slide.",
+        "Submit the model, an investment memo, an audit summary, and a five-slide presentation."
+      ]
+    },
+    "A15Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Proyek dan ujian akhir",
+        "Cumulative Exam \u00b7 Capstone Project and Final Examination"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "C0Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Matematika rekayasa",
+        "Chapter Quiz \u00b7 Engineering Mathematics"
+      ],
+      "instructions": [
+        "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+        "Review algebra, trigonometry, limits, derivatives, and integrals. Use matrices for linear systems and become familiar with differential equations."
+      ]
+    },
+    "C0Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Matematika rekayasa",
+        "Weekly Test \u00b7 Engineering Mathematics"
+      ],
+      "instructions": [
+        "Selesaikan enam soal kalkulus dan dua sistem persamaan. Periksa dengan substitusi.",
+        "Solve six calculus problems and two systems of equations. Check solutions by substitution."
+      ]
+    },
+    "C1Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Fisika dan vektor",
+        "Chapter Quiz \u00b7 Physics and Vectors"
+      ],
+      "instructions": [
+        "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+        "Resolve forces using Newton's laws, resultants, moments, and couples. Define axes, units, and signs before calculations."
+      ]
+    },
+    "C1Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Fisika dan vektor",
+        "Weekly Test \u00b7 Physics and Vectors"
+      ],
+      "instructions": [
+        "Gambar delapan diagram benda bebas dan periksa arah serta satuan setiap gaya.",
+        "Draw eight free-body diagrams and check the direction and units of each force."
+      ]
+    },
+    "C2Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Statika",
+        "Chapter Quiz \u00b7 Statics"
+      ],
+      "instructions": [
+        "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas.",
+        "Calculate support reactions, distributed loads, trusses, frames, centroids, and second moments of area."
+      ]
+    },
+    "C2Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Statika",
+        "Weekly Test \u00b7 Statics"
+      ],
+      "instructions": [
+        "Selesaikan 20 soal keseimbangan termasuk dua rangka. Uji jumlah gaya dan momen.",
+        "Solve 20 equilibrium problems, including two trusses. Check force and moment sums."
+      ]
+    },
+    "C3Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Kekuatan bahan",
+        "Chapter Quiz \u00b7 Mechanics of Materials"
+      ],
+      "instructions": [
+        "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+        "Connect stress, strain, elasticity, axial deformation, torsion, bending, shear, deflection, Mohr's circle, and buckling."
+      ]
+    },
+    "C3Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Kekuatan bahan",
+        "Weekly Test \u00b7 Mechanics of Materials"
+      ],
+      "instructions": [
+        "Lengkapi 20 soal mekanika tambahan dan bandingkan dua diagram gaya dalam.",
+        "Solve 20 additional mechanics problems and compare two internal force diagrams."
+      ]
+    },
+    "C3Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Kekuatan bahan",
+        "Cumulative Exam \u00b7 Mechanics of Materials"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "C4Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Pengukuran dan gambar",
+        "Chapter Quiz \u00b7 Surveying and Engineering Drawing"
+      ],
+      "instructions": [
+        "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+        "Process elevations, leveling, traverses, coordinates, and contours. Draw cross sections and calculate cut-and-fill volumes."
+      ]
+    },
+    "C4Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Pengukuran dan gambar",
+        "Weekly Test \u00b7 Surveying and Engineering Drawing"
+      ],
+      "instructions": [
+        "Serahkan peta, profil memanjang dan tabel volume dari titik simulasi. Laporkan galat penutup.",
+        "Submit a map, longitudinal profile, and volume table from simulated survey points. Report closure error."
+      ]
+    },
+    "C5Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Analisis struktur dasar",
+        "Chapter Quiz \u00b7 Fundamental Structural Analysis"
+      ],
+      "instructions": [
+        "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen.",
+        "Distinguish statically determinate and indeterminate structures. Calculate trusses, influence lines, shear and moment diagrams."
+      ]
+    },
+    "C5Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Analisis struktur dasar",
+        "Weekly Test \u00b7 Fundamental Structural Analysis"
+      ],
+      "instructions": [
+        "Analisis dua balok dengan beban berbeda dan cek diagram terhadap reaksi.",
+        "Analyze two beams under different loads and check diagrams against reactions."
+      ]
+    },
+    "C6Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Analisis struktur lanjut",
+        "Chapter Quiz \u00b7 Advanced Structural Analysis"
+      ],
+      "instructions": [
+        "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+        "Apply virtual work, slope-deflection, moment distribution, and stiffness matrices to a simple frame."
+      ]
+    },
+    "C6Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Analisis struktur lanjut",
+        "Weekly Test \u00b7 Advanced Structural Analysis"
+      ],
+      "instructions": [
+        "Bandingkan perpindahan dari dua metode. Jelaskan pengaruh kondisi batas.",
+        "Compare displacements from two methods. Explain the effect of boundary conditions."
+      ]
+    },
+    "C7Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Material dan beton",
+        "Chapter Quiz \u00b7 Construction Materials and Concrete"
+      ],
+      "instructions": [
+        "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat.",
+        "Study cement, aggregates, reinforcing steel, and concrete behavior. Examine bending, shear, cracking, and deflection in beams and slabs."
+      ]
+    },
+    "C7Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Material dan beton",
+        "Weekly Test \u00b7 Construction Materials and Concrete"
+      ],
+      "instructions": [
+        "Kerjakan kasus akademik balok dan pelat. Cantumkan asumsi bahan dan cek hasil numerik.",
+        "Solve academic beam and slab cases. State material assumptions and check numerical results."
+      ]
+    },
+    "C7Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Material dan beton",
+        "Cumulative Exam \u00b7 Construction Materials and Concrete"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "C8Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Struktur baja",
+        "Chapter Quiz \u00b7 Steel Structures"
+      ],
+      "instructions": [
+        "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las.",
+        "Study tension and compression members, local and lateral buckling, beams, columns, frames, and bolted and welded connections."
+      ]
+    },
+    "C8Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Struktur baja",
+        "Weekly Test \u00b7 Steel Structures"
+      ],
+      "instructions": [
+        "Bandingkan dua mode kegagalan pada soal kuliah dan tunjukkan pengaruh panjang efektif.",
+        "Compare two failure modes from lecture problems and show the effect of effective length."
+      ]
+    },
+    "C9Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Mekanika tanah",
+        "Chapter Quiz \u00b7 Soil Mechanics"
+      ],
+      "instructions": [
+        "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser.",
+        "Study soil classification, compaction, permeability, effective stress, consolidation, and shear strength."
+      ]
+    },
+    "C9Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Mekanika tanah",
+        "Weekly Test \u00b7 Soil Mechanics"
+      ],
+      "instructions": [
+        "Baca data uji contoh, gambar profil tegangan dan periksa pengaruh perubahan muka air.",
+        "Interpret sample test data, plot a stress profile, and examine the effect of changing groundwater levels."
+      ]
+    },
+    "C10Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Fondasi dan lereng",
+        "Chapter Quiz \u00b7 Foundations and Slopes"
+      ],
+      "instructions": [
+        "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam.",
+        "Examine bearing capacity, settlement, slope stability, and the behavior of shallow and deep foundations."
+      ]
+    },
+    "C10Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Fondasi dan lereng",
+        "Weekly Test \u00b7 Foundations and Slopes"
+      ],
+      "instructions": [
+        "Bandingkan dua alternatif fondasi pada data sintetis dan laporkan sensitivitas parameter.",
+        "Compare two foundation alternatives on synthetic data and report parameter sensitivity."
+      ]
+    },
+    "C11Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Hidraulika dan hidrologi",
+        "Chapter Quiz \u00b7 Hydraulics and Hydrology"
+      ],
+      "instructions": [
+        "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+        "Apply hydrostatics, continuity, Bernoulli's equation, and pipe and channel flow. Connect rainfall, runoff, groundwater, drainage, and flooding."
+      ]
+    },
+    "C11Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Hidraulika dan hidrologi",
+        "Weekly Test \u00b7 Hydraulics and Hydrology"
+      ],
+      "instructions": [
+        "Buat hidrograf dan profil aliran simulasi. Uji neraca air dan perubahan debit puncak.",
+        "Generate a simulated hydrograph and flow profile. Check the water balance and changes in peak discharge."
+      ]
+    },
+    "C11Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Hidraulika dan hidrologi",
+        "Cumulative Exam \u00b7 Hydraulics and Hydrology"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    },
+    "C12Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Transportasi",
+        "Chapter Quiz \u00b7 Transportation Engineering"
+      ],
+      "instructions": [
+        "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan.",
+        "Study horizontal and vertical alignment, traffic flow, capacity, pavement, and network planning."
+      ]
+    },
+    "C12Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Transportasi",
+        "Weekly Test \u00b7 Transportation Engineering"
+      ],
+      "instructions": [
+        "Bandingkan dua skenario volume lalu lintas. Jelaskan pengaruhnya terhadap tingkat pelayanan.",
+        "Compare two traffic volume scenarios. Explain effects on level of service."
+      ]
+    },
+    "C13Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Manajemen konstruksi",
+        "Chapter Quiz \u00b7 Construction Management"
+      ],
+      "instructions": [
+        "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan.",
+        "Calculate quantities, cost estimates, activity dependencies, critical paths, and earned value. Integrate site study data."
+      ]
+    },
+    "C13Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Manajemen konstruksi",
+        "Weekly Test \u00b7 Construction Management"
+      ],
+      "instructions": [
+        "Susun RAB dan jadwal. Simulasikan satu keterlambatan, lalu hitung dampak waktunya.",
+        "Prepare a cost estimate and schedule. Simulate one delay and calculate its schedule impact."
+      ]
+    },
+    "C14Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Elemen hingga",
+        "Chapter Quiz \u00b7 Finite Element Analysis"
+      ],
+      "instructions": [
+        "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+        "Develop discretization, shape functions, element matrices, and boundary conditions. Examine linear solutions, mesh convergence, dynamics, and nonlinearity."
+      ]
+    },
+    "C14Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Elemen hingga",
+        "Weekly Test \u00b7 Finite Element Analysis"
+      ],
+      "instructions": [
+        "Bandingkan tiga ukuran mesh dengan kasus analitik dan laporkan galat relatif.",
+        "Compare three mesh sizes with an analytical case and report relative errors."
+      ]
+    },
+    "C15Kuis bab": {
+      "title": [
+        "Kuis bab \u00b7 Proyek kawasan",
+        "Chapter Quiz \u00b7 Infrastructure Capstone Project"
+      ],
+      "instructions": [
+        "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+        "Combine maps, engineering drawings, structural and soil analysis, drainage modeling, quantities, costs, schedules, and finite element results."
+      ]
+    },
+    "C15Tes mingguan": {
+      "title": [
+        "Tes mingguan \u00b7 Proyek kawasan",
+        "Weekly Test \u00b7 Infrastructure Capstone Project"
+      ],
+      "instructions": [
+        "Serahkan laporan akademik beserta model, keterbatasan data dan catatan pemeriksaan silang.",
+        "Submit an academic report with models, data limitations, and cross-checking notes."
+      ]
+    },
+    "C15Ujian kumulatif": {
+      "title": [
+        "Ujian kumulatif \u00b7 Proyek kawasan",
+        "Cumulative Exam \u00b7 Infrastructure Capstone Project"
+      ],
+      "instructions": [
+        "Kerjakan paket baru untuk empat minggu terakhir.",
+        "Complete a new exam set covering the previous four weeks."
+      ]
+    }
+  }
+}

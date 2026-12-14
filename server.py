@@ -1,11 +1,13 @@
 import os, json, sqlite3, secrets, time, uuid, base64, hashlib
 from pathlib import Path
 from contextlib import contextmanager
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs, parse_qsl, urlencode
+import re
 from fastapi import FastAPI, Request, HTTPException, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import JSONResponse
 from metadata import metadata
+from migrations.upgrade import upgrade_records, upgrade_enrollments, meaningful
 
 ROOT = Path(__file__).parent.resolve()
 HOME = Path(os.getenv("HUB_DATA", ROOT / "data")).resolve()
@@ -51,13 +53,23 @@ def db(write=False):
         conn.execute("PRAGMA foreign_keys=ON")
         if not conn.execute("PRAGMA user_version").fetchone()[0]:
             conn.executescript(
-                "BEGIN IMMEDIATE;" + (ROOT / "migrations/001.sql").read_text()
+                "BEGIN IMMEDIATE;" + (ROOT / "migrations/001.sql").read_text(encoding="utf-8")
             )
             conn.execute(
                 "INSERT INTO settings VALUES(1,0,?,?)",
                 ("{}", secrets.token_urlsafe(32)),
             )
-            replace(conn, json.loads((ROOT / "templates/demo.json").read_text()))
+            replace(conn, json.loads((ROOT / "templates/demo.json").read_text(encoding="utf-8")))
+            conn.commit()
+        if conn.execute("PRAGMA user_version").fetchone()[0] < 2:
+            conn.execute("BEGIN IMMEDIATE")
+            if conn.execute("PRAGMA user_version").fetchone()[0] < 2:
+                saved = read(conn)
+                upgrade_records(saved)
+                upgrade_enrollments(saved, force=True)
+                saved["prefs"]["font"] = 18
+                replace(conn, saved)
+                conn.execute("PRAGMA user_version=2")
             conn.commit()
         conn.execute("BEGIN IMMEDIATE" if write else "BEGIN")
         yield conn
@@ -152,6 +164,7 @@ def validate(table, r, conn):
         )
     if table == "courses":
         check(isinstance(r.get("requires", []), list), "Invalid prerequisites")
+        check(isinstance(r.get("enrolled", False), bool), "Invalid enrollment")
     if table == "bookmarks":
         check(
             isinstance(r.get("tags", []), list)
@@ -201,6 +214,8 @@ def validate(table, r, conn):
 
 def insert(conn, table, r):
     validate(table, r, conn)
+    if table == "courses":
+        r.setdefault("enrolled", False)
     fields = schema[table]
     extra = {k: v for k, v in r.items() if k not in ["id", "requires", "tags", *fields]}
     values = [r["id"], *[r.get(k) or None for k in fields], json.dumps(extra)]
@@ -209,6 +224,9 @@ def insert(conn, table, r):
 
 def replace(conn, state):
     check(all(isinstance(state.get(t), list) for t in schema), "Incomplete backup")
+    if any(isinstance(c, dict) and "enrolled" not in c for c in state["courses"]):
+        upgrade_records(state)
+        upgrade_enrollments(state)
     prefs = state.get("prefs", {})
     check(isinstance(prefs, dict), "Invalid settings")
     check(
@@ -217,7 +235,7 @@ def replace(conn, state):
         "Invalid appearance",
     )
     number(prefs.get("threshold", 95), 1, 100)
-    number(prefs.get("font", 16), 14, 22)
+    number(prefs.get("font", 18), 14, 22)
     for table in ["tags", "prerequisites", *reversed(schema)]:
         conn.execute("DELETE FROM " + table)
     for table in schema:
@@ -303,6 +321,8 @@ async def protect(req: Request, call_next):
         RecursionError,
     ) as e:
         return JSONResponse({"detail": "Invalid data: " + str(e)}, 422)
+    if res.headers.get("content-type") == "application/json":
+        res.headers["Content-Type"] = "application/json; charset=utf-8"
     res.headers["X-Frame-Options"] = "DENY"
     res.headers["Cache-Control"] = "no-store"
     return res
@@ -354,10 +374,118 @@ def lookup(payload: dict):
         raise HTTPException(422, "Metadata unavailable. Enter details manually.")
 
 
+def resource_courses(conn, rid):
+    return [
+        {"id": course_id, "title": title, "enrolled": bool(enrolled)}
+        for course_id, title, enrolled in conn.execute(
+            """SELECT DISTINCT c.id, json_extract(c.data,'$.title'),
+                         json_extract(c.data,'$.enrolled')
+               FROM links x JOIN lessons l ON l.id=x.lesson
+               JOIN modules m ON m.id=l.module JOIN courses c ON m.course=c.id
+               WHERE x.resource=?""", (rid,)
+        )
+    ]
+
+
+def get_progress(conn, rid):
+    saved = conn.execute("SELECT data FROM progress WHERE id=?", (rid,)).fetchone()
+    return json.loads(saved[0]) if saved else {"percent": 0}
+
+
+def save_progress(conn, rid, changes, threshold):
+    """Apply a real learning action without touching unrelated state."""
+    check(isinstance(changes, dict) and changes and set(changes) <= {
+        "position", "seconds", "page", "pages", "percent", "started"
+    }, "Invalid progress update")
+    p = get_progress(conn, rid)
+    for key, value in changes.items():
+        if key == "started":
+            check(isinstance(value, bool), "Invalid start action")
+        elif key == "percent":
+            number(value, 0, 100)
+        else:
+            number(value)
+    if "seconds" in changes:
+        check("position" in changes and changes["seconds"] > 0, "Invalid playback")
+        changes = {**changes, "position": min(changes["position"], changes["seconds"])}
+        reached = max(p["percent"], int(100 * changes["position"] / changes["seconds"]))
+        changes["percent"] = 100 if reached >= threshold else reached
+    if "page" in changes:
+        check("pages" in changes and 1 <= changes["page"] <= changes["pages"], "Invalid PDF page")
+    p.update(changes)
+    if meaningful(p):
+        p["started"] = True
+    elif not meaningful(changes):
+        return p, False
+    p["last"] = int(time.time() * 1000)
+    conn.execute("INSERT OR REPLACE INTO progress VALUES(?,?)", (rid, json.dumps(p)))
+    return p, True
+
+
+@app.post("/api/progress")
+def update_progress(payload: dict):
+    with db(True) as conn:
+        rid, lesson_id = payload.get("resource"), payload.get("lesson")
+        changes = payload["changes"]
+        settings = json.loads(conn.execute("SELECT prefs FROM settings").fetchone()[0])
+        lesson = None
+        if lesson_id:
+            row = conn.execute(
+                """SELECT l.data, json_extract(c.data,'$.enrolled')
+                   FROM lessons l JOIN modules m ON m.id=l.module
+                   JOIN courses c ON c.id=m.course WHERE l.id=?""", (lesson_id,)
+            ).fetchone()
+            check(row is not None, "Lesson missing")
+            check(row[1], "Enroll in this course to save progress")
+            lesson = json.loads(row[0])
+            if rid:
+                check(conn.execute("SELECT 1 FROM links WHERE resource=? AND lesson=?", (rid, lesson_id)).fetchone(), "Resource is not linked to this lesson")
+        changed = False
+        if rid:
+            check(conn.execute("SELECT 1 FROM resources WHERE id=?", (rid,)).fetchone(), "Resource missing")
+            courses = resource_courses(conn, rid)
+            check(not courses or any(c["enrolled"] for c in courses), "Enroll in an associated course first")
+            p, changed = save_progress(conn, rid, changes, settings.get("threshold", 95))
+        else:
+            check(lesson is not None, "Missing resource or lesson")
+            check(not conn.execute("SELECT 1 FROM links WHERE lesson=?", (lesson_id,)).fetchone(), "Select a resource")
+            check(changes.get("started") is True or changes.get("percent") in (0, 100), "Invalid lesson progress")
+            lesson["started"] = True
+            if "percent" in changes:
+                lesson["done"] = changes["percent"] == 100
+            changed = True
+        if lesson_id and changed:
+            lesson["started"] = True
+            settings["lastLesson"] = lesson_id
+            conn.execute("UPDATE lessons SET data=? WHERE id=?", (json.dumps(lesson), lesson_id))
+            conn.execute("UPDATE settings SET prefs=? WHERE id=1", (json.dumps(settings),))
+        if changed:
+            conn.execute("UPDATE settings SET version=version+1")
+        return read(conn)
+
+
+def url_identity(url):
+    """Recognize links to the same YouTube video and ignore common referral parameters."""
+    parsed = urlsplit(url)
+    host = parsed.hostname or ""
+    video = None
+    if host == "youtu.be":
+        video = parsed.path.strip("/")
+    elif host in ("youtube.com", "www.youtube.com", "m.youtube.com", "www.youtube-nocookie.com"):
+        video = parse_qs(parsed.query).get("v", [""])[0] if parsed.path == "/watch" else None
+        match = re.fullmatch(r"/(?:shorts|embed|live)/([^/]+)/?", parsed.path)
+        if match:
+            video = match[1]
+    if video and re.fullmatch(r"[A-Za-z0-9_-]{11}", video):
+        return ("youtube", video)
+    params = [(k,v) for k,v in parse_qsl(parsed.query, keep_blank_values=True) if not k.lower().startswith("utm_")]
+    return (parsed.scheme, parsed.netloc.lower(), parsed.path or "/", urlencode(params), parsed.fragment)
+
+
 @app.post("/api/extension")
 def extension(req: Request, payload: dict):
     with db(True) as conn:
-        version, prefs, token = conn.execute(
+        _, prefs, token = conn.execute(
             "SELECT version,prefs,token FROM settings"
         ).fetchone()
         prefs = json.loads(prefs)
@@ -370,16 +498,26 @@ def extension(req: Request, payload: dict):
         row = conn.execute(
             "SELECT id,data FROM resources WHERE url=?", (url,)
         ).fetchone()
+        if not row:
+            identity = url_identity(url)
+            candidates = [
+                (rid, data) for rid, original, data in conn.execute("SELECT id,url,data FROM resources WHERE url NOT LIKE 'pdf:%'")
+                if url_identity(original) == identity
+            ]
+            check(len(candidates) <= 1, "Several library resources match this URL. Open the exact saved URL.")
+            row = candidates[0] if candidates else None
         action = payload.get("action")
+        check(action in ("lookup", "add", "save", "complete", "start", "manual"), "Invalid extension action")
         changed = False
         if not row and action == "add":
             rid = str(uuid.uuid4())
+            identity = url_identity(url)
             item = dict(
                 id=rid,
                 title=payload.get("title") or url,
                 institution=urlsplit(url).hostname,
-                url=url,
-                type="Video lecture" if payload.get("seconds") else "Article",
+                url="https://www.youtube.com/watch?v=" + identity[1] if identity[0] == "youtube" else url,
+                type="Video lecture" if identity[0] == "youtube" or payload.get("seconds") else "Article",
             )
             insert(conn, "resources", item)
             row = (rid, json.dumps(item))
@@ -387,30 +525,26 @@ def extension(req: Request, payload: dict):
         if not row:
             return {}
         rid, data = row
-        saved = conn.execute("SELECT data FROM progress WHERE id=?", (rid,)).fetchone()
-        p = json.loads(saved[0]) if saved else {"percent": 0}
-        if action in ("save", "complete"):
-            seconds = payload.get("seconds", 0)
-            position = payload.get("position", 0)
-            number(seconds)
-            number(position)
-            if seconds:
-                p.update(seconds=seconds, position=min(position, seconds))
-                p["percent"] = max(p["percent"], int(100 * p["position"] / seconds))
-            if action == "complete" or p["percent"] >= prefs.get("threshold", 95):
-                p["percent"] = 100
-            p["last"] = int(time.time() * 1000)
-            conn.execute(
-                "INSERT OR REPLACE INTO progress VALUES(?,?)", (rid, json.dumps(p))
-            )
-            changed = True
+        courses = resource_courses(conn, rid)
+        allowed = not courses or any(c["enrolled"] for c in courses)
+        p = get_progress(conn, rid)
+        if action in ("save", "complete", "start", "manual"):
+            check(allowed, "Enroll in an associated course in Learning Hub first")
+            changes = {}
+            if action == "save":
+                check(payload.get("seconds", 0) > 0, "No accessible video. Use Start learning or Mark as completed.")
+                changes = dict(position=payload.get("position", 0), seconds=payload["seconds"])
+            elif action == "start":
+                changes = {"started": True}
+            elif action == "complete":
+                changes = {"percent": 100}
+            elif action == "manual":
+                changes = {"percent": payload["percent"]}
+            p, changed = save_progress(conn, rid, changes, prefs.get("threshold", 95))
         if changed:
             conn.execute("UPDATE settings SET version=version+1")
-        names = conn.execute(
-            "SELECT DISTINCT json_extract(c.data,'$.title') FROM links x JOIN lessons l ON l.id=x.lesson JOIN modules m ON l.module=m.id JOIN courses c ON m.course=c.id WHERE x.resource=?",
-            (rid,),
-        )
-        return dict(title=json.loads(data)["title"], courses=[r[0] for r in names], **p)
+        return dict(id=rid, title=json.loads(data)["title"], courses=[c["title"] for c in courses],
+                    tracking_allowed=allowed, **p)
 
 
 app.mount("/", StaticFiles(directory=ROOT / "dist", html=True, check_dir=False))

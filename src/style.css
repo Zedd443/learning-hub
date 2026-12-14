@@ -582,3 +582,37 @@ dialog {
     min-height: 44px;
   }
 }
+
+:root {
+  font-size: 18px;
+}
+.brand {
+  font-size: 1.14rem;
+  gap: 8px;
+  padding: 8px;
+  white-space: nowrap;
+}
+.tracking-note {
+  font-size: 0.9rem;
+  color: var(--sub);
+  margin: 16px 0;
+}
+.setup-steps {
+  padding-inline-start: 1.2rem;
+  margin: 0;
+}
+.setup-steps li {
+  margin: 8px 0;
+}
+@media (min-width: 821px) {
+  aside {
+    width: 270px;
+  }
+}
+
+/* Keep routine controls at the selected reading size. */
+button,
+.button,
+label {
+  font-size: 1rem;
+}

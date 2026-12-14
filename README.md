@@ -1,6 +1,6 @@
 # Learning Hub
 
-A single-user local learning workspace for external courses, reading and assessments. The demo uses Indonesian curricula with English interface labels. No subscription, API key or cloud account is needed to run it.
+A single-user local learning workspace for external courses, reading and assessments. The interface and all bundled curricula are in English, with a default 18 px reading size. No subscription, API key or cloud account is needed to run it.
 
 ## Install
 
@@ -29,7 +29,7 @@ Open **http://127.0.0.1:8765**. On future launches run only the last command. Re
 ## First session
 
 - First startup loads three demo programs, each arranged as four 4-week blocks with a course per week. Demo progress starts empty. The catalog includes original public links, including alternative resources and external tests. Provider availability, permissions and sign-in requirements vary. Institution fields in demo courses identify reference providers, not accreditation.
-- In My Curriculum open a program, expand a semester and use Add Course. Drag a summary to reorder siblings or use Move up/down. Edit an item to change its parent. Prerequisites are advisory and cycles are rejected.
+- In My Curriculum open a program and expand a semester. Preview any course or lesson without changing progress. Choose Enroll explicitly, then select Start learning, play a compatible video, turn a PDF page, or save manual progress. Unenroll hides the course from active learning without deleting its progress. Use Add Course to create a course. Drag a summary to reorder siblings or use Move up/down. Edit an item to change its parent. Prerequisites are advisory and cycles are rejected.
 - Add Resource accepts a URL or local PDF. Metadata uses public HTML tags and YouTube oEmbed. It may fail on dynamic, protected or offline pages. Fill remaining fields manually. Edit the existing resource to associate multiple lessons or change supplementary status. Lessons also offer Attach from library.
 - A lesson with required resources completes when all are complete. Other lessons have a manual toggle. Course/module percentages count completed required lessons. Program/semester percentages also exclude electives. A shared resource has one progress record. Program deletes remove subtrees and dependent assessments/attempts. Library resources remain until explicitly deleted.
 - Continue learning resumes a recent incomplete resource. PDF.js saves page changes, and HTML5 or supported YouTube players save compatible playback. The threshold applies to video position. Other websites open in a new tab. Cross-origin PDF restrictions can prevent embedded previews. Use Open original or import a legally accessible local copy.
@@ -47,13 +47,20 @@ Templates:
 - `templates/resources.csv` and `templates/resources.json` — bulk resource examples. Use an exported lesson ID in the optional lesson column. HTTP(S) URLs are required. Existing URLs reuse the saved item.
 - `templates/questions.json` — two-question bank and parent records. Assign unique IDs for new rows and retain reference IDs.
 
-## Optional Chromium companion
+## Updating an existing installation
+
+Stop the server, back up your data from Settings, run `git pull` and `npm run build`, then restart the server. The schema v2 migration repairs incorrectly decoded UTF-8 and translates untouched starter fields, sets the default reading size to 18 px, and removes zero-progress browsing artifacts. It preserves resource IDs, URLs, user-edited titles, saved progress, bookmarks and assessment attempts. Since old versions did not record enrollment, existing courses are enrolled only where recorded study activity indicates work. Review enrollment in My Curriculum. There is no need to delete the database.
+
+If the browser extension was already installed, reload it from the browser's extensions page and refresh any open learning pages.
+
+## Optional Chromium companion (v1.1)
 
 1. In Settings enable local pairing and copy the key. Open chrome://extensions or edge://extensions, enable Developer mode and Load unpacked from `extension/`.
-2. Open a learning site, paste the key in the popup and pair. Use Add to library or open an exact registered URL. Attach the resource to a lesson in the app.
-3. Enable auto-resume separately on each trusted site. The extension requests that host and checks the top document's first accessible HTML5 video. It saves changes about every five seconds or on pause. Manual completion works for registered pages. Revoke site access from the browser and rotate the key in Settings as needed.
+2. Open a learning site, paste the key in the popup and pair. Open a registered resource or use Add to library to register the current page without starting progress. The same YouTube video is recognized across watch, short and share URLs. Attach it to a lesson if needed. A linked resource requires at least one associated course to be enrolled; unassigned library items can be tracked separately.
+3. Choose Enable auto-resume on this site separately on each trusted site. Allow the requested site permission. The extension checks the top document's accessible HTML5 video, resumes the saved position when appropriate and saves during playback about every five seconds or on pause/end. Opening a paused page alone does not start progress. YouTube ads are ignored.
+4. For articles, external course pages and unsupported video players, use Start learning, Save percentage, or Mark as completed in the popup. Save video position is available on accessible video pages. The app refreshes saved progress every five seconds while visible and on return to the tab. Keep the local Python server running. Revoke site access from the browser and rotate the key in Settings as needed.
 
-The extension talks only to the loopback endpoint. Site permission allows URL lookups on that site. No unregistered URL history is stored. Protected players, cross-origin frames, dynamic URL variants and ads can affect recognition. Use the built-in YouTube player for individual video links where embedding is allowed. No attempt is made to bypass provider controls.
+The extension talks only to the loopback endpoint. Site permission allows URL lookups on that site. No unregistered URL history is stored. Protected players, cross-origin frames, dynamic URL variants and ads can affect recognition. Register individual lesson or video pages rather than expecting a whole course homepage to track all subpages. This does not import external provider accounts, watch history or quiz grades. Use the built-in YouTube player for individual video links where embedding is allowed. No attempt is made to bypass provider controls.
 
 ## Architecture and tests
 
@@ -61,6 +68,6 @@ React with Vite, local Inter fonts, Lucide, Papa Parse and PDF.js. The frontend 
 
 - GET /api/state reads the local snapshot and private pairing configuration. PUT /api/state validates and commits the edited snapshot.
 - POST /api/metadata looks up a public URL. GET /api/pdf/{hash} returns a saved document.
-- POST /api/extension accepts a paired bearer key with lookup, add, save and complete actions. All writes require X-Hub: 1. Keep the service on loopback.
+- POST /api/progress applies individual learning actions atomically. POST /api/extension accepts a paired bearer key with lookup, add, save, start, manual and complete actions. All writes require X-Hub: 1. Keep the service on loopback.
 
 Run `npm test` and `python -m unittest discover -s tests` using the installed environment. The Python suite uses temporary databases. Run `npm run build` to check the production bundle.
