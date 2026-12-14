@@ -97,6 +97,7 @@
         video !== player() ||
         !data?.title ||
         !data.tracking_allowed ||
+        data.inherited ||
         advertising()
       )
         return;

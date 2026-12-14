@@ -616,3 +616,31 @@ button,
 label {
   font-size: 1rem;
 }
+
+.path-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 14px;
+  row-gap: 6px;
+  padding: 14px 2px;
+}
+.path-line + .path-line {
+  border-top: 1px solid var(--edge);
+}
+.path-line > span:first-child {
+  flex: 1 1 240px;
+}
+.path-line small {
+  display: block;
+  margin-top: 3px;
+}
+.path-line:hover {
+  background: var(--active);
+}
+.study-week h3 {
+  flex: 1 1 280px;
+}
+.study-week .row {
+  margin-bottom: 8px;
+}

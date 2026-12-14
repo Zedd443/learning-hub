@@ -57,6 +57,8 @@ import {
   remove,
   grade,
   answerResult,
+  courseStep,
+  courseTests,
   download,
   merge,
   parseImport,
@@ -132,6 +134,7 @@ function Hub() {
     [expanded, expand] = useState(false),
     [view, display] = useState(""),
     [semester, choose] = useState(""),
+    [manage, setManage] = useState(false),
     [hidden, hide] = useState(false),
     [question, index] = useState(0),
     [loading, wait] = useState(false);
@@ -192,6 +195,7 @@ function Hub() {
       search("");
       filter({});
       choose("");
+      setManage(false);
       index(0);
       edit(null);
       scrollTo(0, 0);
@@ -219,7 +223,18 @@ function Hub() {
       ? target
       : lesson &&
         (materials(d, id).find((r) => r.id === rid) || materials(d, id)[0]);
-  const record = (resource && find(d, "progress", resource.id)) || {};
+  const savedRecord = (resource && find(d, "progress", resource.id)) || {};
+  const scoped = !!resource && lesson?.scopedResource === resource.id;
+  const record = scoped
+    ? {
+        ...savedRecord,
+        percent: lesson.sectionPercent || 0,
+        started: lesson.started,
+        page: undefined,
+        position: undefined,
+        seconds: undefined,
+      }
+    : savedRecord;
   const trackingAllowed =
     d &&
     (lesson
@@ -335,16 +350,35 @@ function Hub() {
     return (
       <button
         className={primary && !c.enrolled ? "primary" : "button"}
-        onClick={() =>
+        onClick={() => {
+          const joining = !c.enrolled;
           commit((n) => {
-            const course = find(n, "courses", c.id);
-            course.enrolled = !course.enrolled;
+            find(n, "courses", c.id).enrolled = joining;
           })
-        }
+            .then(() => {
+              if (joining)
+                location.hash = nextAction(
+                  current.current,
+                  find(current.current, "courses", c.id),
+                ).url;
+            })
+            .catch(() => {});
+        }}
       >
         {c.enrolled ? "Unenroll" : "Enroll"}
       </button>
     );
+  }
+  function nextAction(data, c) {
+    const step = courseStep(data, c);
+    return {
+      ...step,
+      url: href(
+        step.table,
+        step.item.id,
+        ...(step.objective ? ["objective"] : []),
+      ),
+    };
   }
   function resume(c) {
     const list = lessons(d, "courses", c);
@@ -389,8 +423,11 @@ function Hub() {
         )}
         <div className="inner">
           <small>
-            {!exam && x.demo && "Demo · "}
-            {[x.institution || p.programs?.title, !exam && x.type, x.duration]
+            {[
+              course ? p.programs?.title : x.institution || p.programs?.title,
+              !exam && x.type,
+              x.duration,
+            ]
               .filter(Boolean)
               .join(" · ")}
           </small>
@@ -399,7 +436,7 @@ function Hub() {
           </h3>
           {course && (
             <small>
-              {p.programs.title} · {next.l?.title || "No lessons yet"}
+              {next.l?.focus || next.l?.title || "Open course plan"}
             </small>
           )}
           {res && ids.length > 0 && (
@@ -417,14 +454,12 @@ function Hub() {
             {course && !x.enrolled && enrollmentButton(x, true)}
             <a
               className="button"
-              href={course && x.enrolled ? next.url : href(t, x.id)}
+              href={course && x.enrolled ? nextAction(d, x).url : href(t, x.id)}
             >
               {course
                 ? !x.enrolled
                   ? "Preview"
-                  : percent(d, t, x) === 100
-                    ? "Review"
-                    : "Continue learning"
+                  : nextAction(d, x).label
                 : exam
                   ? status(d, t, x) === "In progress"
                     ? "Resume"
@@ -622,12 +657,156 @@ function Hub() {
       </div>
     );
   }
+  function examLinks(items) {
+    return items.map((a) => (
+      <a key={a.id} className="path-line" href={href("assessments", a.id)}>
+        <span>{a.title}</span>
+        {badge("assessments", a)}
+        <ChevronRight />
+      </a>
+    ));
+  }
+  function week(c) {
+    const step = nextAction(d, c);
+    const mod = d.modules.find((m) => m.course === c.id);
+    return (
+      <section key={c.id} className="panel study-week">
+        <div className="row between">
+          <h3>
+            <a href={href("courses", c.id)}>
+              {mod?.title?.endsWith(" · " + c.title) ? mod.title : c.title}
+            </a>
+          </h3>
+          {c.enrolled ? (
+            <a className="button primary" href={step.url}>
+              {step.label} <ArrowRight />
+            </a>
+          ) : (
+            enrollmentButton(c, true)
+          )}
+        </div>
+        <a className="path-line" href={href("courses", c.id)}>
+          <span>
+            Materials ·{" "}
+            {lessons(d, "courses", c).filter((l) => !l.optional).length}{" "}
+            required
+          </span>
+          {badge("courses", c)}
+          <ChevronRight />
+        </a>
+        {examLinks(courseTests(d, c))}
+        {c.objectives && (
+          <a className="path-line" href={href("courses", c.id, "objective")}>
+            <span>Review objective</span>
+            {c.reviewed && <CircleCheck />}
+            <ChevronRight />
+          </a>
+        )}
+      </section>
+    );
+  }
+  function term(s) {
+    return (
+      <section key={s.id}>
+        {page === "programs" && (
+          <h2>
+            <a href={href("semesters", s.id)}>
+              {s.title} <ArrowRight />
+            </a>
+          </h2>
+        )}
+        {d.courses.filter((c) => c.semester === s.id).map(week)}
+        {examLinks(d.assessments.filter((a) => a.semester === s.id))}
+      </section>
+    );
+  }
+  function objective(c) {
+    const cs = d.courses.filter(
+      (v) =>
+        path(d, "courses", v).programs.id === path(d, "courses", c).programs.id,
+    );
+    const after = cs[cs.indexOf(c) + 1];
+    const step = nextAction(d, c);
+    return (
+      <section className="panel">
+        <h2>Review objective</h2>
+        <p>{c.objectives || c.description}</p>
+        {step.objective ? (
+          <div className="row">
+            {c.enrolled && (
+              <button
+                className="primary"
+                onClick={() =>
+                  commit((n) => {
+                    find(n, "courses", c.id).reviewed = !c.reviewed;
+                  })
+                }
+              >
+                {c.reviewed ? "Reopen objective" : "Mark objective reviewed"}
+              </button>
+            )}
+            {after && (
+              <a className="button" href={href("courses", after.id)}>
+                Next course · {after.title}
+                <ArrowRight />
+              </a>
+            )}
+          </div>
+        ) : (
+          <p>
+            <a className="button" href={step.url}>
+              {step.label} <ArrowRight />
+            </a>
+          </p>
+        )}
+        <a href={href("semesters", c.semester)}>Back to semester</a>
+      </section>
+    );
+  }
+  function study(c, ls, tests) {
+    const core = ls.filter((l) => !l.optional),
+      extra = ls.filter((l) => l.optional);
+    const row = (l) => (
+      <a key={l.id} className="path-line" href={href("lessons", l.id)}>
+        <span>
+          {l.focus || l.title}
+          {l.focus && <small>{l.title}</small>}
+        </span>
+        {badge("lessons", l)}
+        <ChevronRight />
+      </a>
+    );
+    return (
+      <>
+        {!!core.length && (
+          <>
+            <h2>Study</h2>
+            <div className="panel">{core.map(row)}</div>
+          </>
+        )}
+        {!!tests.length && (
+          <>
+            <h2>Practice and assessments</h2>
+            <div className="panel">{examLinks(tests)}</div>
+          </>
+        )}
+        {c && (c.objectives || c.description) && objective(c)}
+        {!!extra.length && (
+          <>
+            <h2>Optional resources</h2>
+            <div className="panel">{extra.map(row)}</div>
+          </>
+        )}
+      </>
+    );
+  }
   function detail() {
     const x = target,
       p = path(d, page, x),
       next = hierarchy[hierarchy.indexOf(page) + 1];
     const ls = lessons(d, page, x);
-    const activeLessons = ls.filter((l) => enrolled(d, "lessons", l));
+    const course = page === "courses" ? x : null;
+    const step = course && nextAction(d, course);
     const assessments = d.assessments.filter(
       (a) => path(d, "assessments", a)[page]?.id === id,
     );
@@ -636,10 +815,9 @@ function Hub() {
         {crumbs(page, x)}
         {header(x.title, controls(page, x))}
         <div className="panel">
-          {x.demo && <small>Demo curriculum</small>}
           <p>
             {[
-              x.institution,
+              course && x.demo ? null : x.institution,
               x.instructor,
               x.duration,
               page === "courses" ? (x.optional ? "Elective" : "Required") : "",
@@ -648,7 +826,7 @@ function Hub() {
               .join(" · ")}
           </p>
           <p>{x.description}</p>
-          {x.objectives && (
+          {x.objectives && !course && (
             <p>
               <b>Learning objectives</b> · {x.objectives}
             </p>
@@ -664,76 +842,62 @@ function Hub() {
             </p>
           )}
           {x.requirements && <p>{x.requirements}</p>}
+          {course && <small>Required materials</small>}
           {progress(page, x)}
-          {page === "courses" && (
+          {course && (
             <div className="row">
               {badge("courses", x)}
+              {course.enrolled && (
+                <a className="button primary" href={step.url}>
+                  {step.label}
+                  <ArrowRight />
+                </a>
+              )}
               {enrollmentButton(x, true)}
             </div>
           )}
-          {activeLessons.length > 0 && (
-            <a
-              className="button primary"
-              href={
-                page === "courses"
-                  ? resume(x).url
-                  : href(
-                      "lessons",
-                      (
-                        activeLessons.find(
-                          (l) => percent(d, "lessons", l) < 100,
-                        ) || activeLessons[0]
-                      ).id,
-                    )
-              }
-            >
-              Continue learning <ArrowRight />
-            </a>
-          )}
         </div>
-        <h2>Syllabus</h2>
-        {page === "programs" && (
-          <select
-            aria-label="Semester"
-            value={semester}
-            onChange={(e) => choose(e.target.value)}
-          >
-            <option value="">All semesters</option>
-            {d.semesters
-              .filter((s) => s.program === id)
-              .map((s) => (
-                <option key={s.id} value={s.id}>
-                  {s.title}
-                </option>
-              ))}
-          </select>
-        )}
-        {semester && page === "programs"
-          ? tree("courses", find(d, "semesters", semester))
-          : tree(next, x)}
-        {["modules", "courses"].includes(page) && (
+        {course && rid === "objective" && objective(course)}
+        <div className="row between">
+          <h2>{course ? "Learning path" : "Syllabus"}</h2>
+          <button onClick={() => setManage(!manage)}>
+            {manage ? "Done editing" : "Manage syllabus"}
+          </button>
+        </div>
+        {manage ? (
           <>
-            <h2>Learning resources</h2>
-            {ls.map((l) => (
-              <div key={l.id}>
-                <b>{l.title}</b>
-                {d.links
-                  .filter((a) => a.lesson === l.id)
-                  .map((a) => (
-                    <p key={a.id}>
-                      <a href={href("lessons", l.id, a.resource)}>
-                        {find(d, "resources", a.resource).title}
-                      </a>{" "}
-                      · {a.optional ? "Supplementary" : "Required"}
-                    </p>
-                  ))}
-              </div>
-            ))}
+            {tree(next, x)}
+            {page !== "programs" &&
+              btn("assessments", { [singular(page)]: id })}
+            {grid("assessments", assessments, true)}
           </>
+        ) : page === "programs" ? (
+          <>
+            <div className="row">
+              {d.semesters
+                .filter((v) => v.program === id)
+                .map((v, i) => (
+                  <button
+                    className={
+                      (semester ? semester === v.id : i === 0) ? "active" : ""
+                    }
+                    key={v.id}
+                    onClick={() => choose(v.id)}
+                  >
+                    {v.title}
+                  </button>
+                ))}
+            </div>
+            {d.semesters
+              .filter((v) => v.program === id)
+              .filter((v, i) => (semester ? v.id === semester : i === 0))
+              .map(term)}
+          </>
+        ) : page === "semesters" ? (
+          term(x)
+        ) : (
+          study(rid === "objective" ? null : course, ls, assessments)
         )}
-        <h2>Assessments</h2>
-        {page !== "programs" && btn("assessments", { [singular(page)]: id })}
-        {grid("assessments", assessments, true)}
       </>
     );
   }
@@ -741,11 +905,20 @@ function Hub() {
     const r = resource,
       l = lesson;
     const course = l && path(d, page, l).courses;
-    const list = l ? lessons(d, "courses", course) : [];
+    const list = l
+      ? lessons(d, "courses", course).filter(
+          (v) => !v.optional || v.id === l.id,
+        )
+      : [];
     const pos = list.indexOf(l);
-    const url = r?.url.startsWith("pdf:")
-      ? "/api/pdf/" + r.url.slice(4)
-      : r?.url;
+    const url =
+      l?.focus &&
+      r?.url === "https://tutorial.math.lamar.edu/" &&
+      course?.id === "S0"
+        ? "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx"
+        : r?.url.startsWith("pdf:")
+          ? "/api/pdf/" + r.url.slice(4)
+          : r?.url;
     return (
       <>
         {crumbs(page, target)}
@@ -774,7 +947,7 @@ function Hub() {
                   key={x.id}
                   href={href("lessons", x.id)}
                 >
-                  {x.title}
+                  {x.focus || x.title}
                   {badge("lessons", x)}
                 </a>
               ))}
@@ -783,38 +956,47 @@ function Hub() {
           <div className="content">
             {l && (
               <>
-                <p>{l.description}</p>
-                <div className="row">
-                  {materials(d, l.id).map((x) => (
-                    <a
-                      key={x.id}
-                      className={"button " + (r === x ? "active" : "")}
-                      href={href("lessons", l.id, x.id)}
-                    >
-                      {x.title}
-                    </a>
-                  ))}
-                </div>
-                <select
-                  aria-label="Attach material"
-                  value=""
-                  onChange={(e) => {
-                    const resource = e.target.value;
-                    if (resource)
-                      commit((n) =>
-                        n.links.push({ id: uid(), lesson: l.id, resource }),
-                      );
-                  }}
-                >
-                  <option value="">Attach from library…</option>
-                  {d.resources
-                    .filter((x) => !materials(d, l.id).includes(x))
-                    .map((x) => (
-                      <option key={x.id} value={x.id}>
+                <p>{l.focus || l.description}</p>
+                {materials(d, l.id).length > 1 && (
+                  <div className="row">
+                    {materials(d, l.id).map((x) => (
+                      <a
+                        key={x.id}
+                        className={"button " + (r === x ? "active" : "")}
+                        href={href("lessons", l.id, x.id)}
+                      >
                         {x.title}
-                      </option>
+                      </a>
                     ))}
-                </select>
+                  </div>
+                )}
+                {!manage && (
+                  <button onClick={() => setManage(true)}>
+                    Attach material
+                  </button>
+                )}
+                {manage && (
+                  <select
+                    aria-label="Attach material"
+                    value=""
+                    onChange={(e) => {
+                      const resource = e.target.value;
+                      if (resource)
+                        commit((n) =>
+                          n.links.push({ id: uid(), lesson: l.id, resource }),
+                        );
+                    }}
+                  >
+                    <option value="">Attach from library…</option>
+                    {d.resources
+                      .filter((x) => !materials(d, l.id).includes(x))
+                      .map((x) => (
+                        <option key={x.id} value={x.id}>
+                          {x.title}
+                        </option>
+                      ))}
+                  </select>
+                )}
               </>
             )}
             {r && (
@@ -868,7 +1050,17 @@ function Hub() {
                     <a href="#settings">Browser extension setup</a>
                   </p>
                 )}
-                {progress("resources", r)}
+                {scoped ? (
+                  <>
+                    <p>
+                      Mark this section here. Extension updates apply to the
+                      whole resource.
+                    </p>
+                    {progress("lessons", l)}
+                  </>
+                ) : (
+                  progress("resources", r)
+                )}
                 {record.seconds > 0 && (
                   <small>
                     {Math.floor(record.position)} / {Math.floor(record.seconds)}{" "}
@@ -934,6 +1126,27 @@ function Hub() {
                 </a>
               )}
             </div>
+            {course && (
+              <div className="panel">
+                {course.enrolled &&
+                  (l.optional || pos === list.length - 1) &&
+                  nextAction(d, course).item.id !== l.id && (
+                    <a
+                      href={nextAction(d, course).url}
+                      className="button primary"
+                    >
+                      {nextAction(d, course).label} <ArrowRight />
+                    </a>
+                  )}
+                {examLinks(courseTests(d, course))}
+                <a
+                  className="path-line"
+                  href={href("courses", course.id, "objective")}
+                >
+                  Review objective <ChevronRight />
+                </a>
+              </div>
+            )}
           </div>
         </div>
       </>
@@ -948,6 +1161,9 @@ function Hub() {
       ? last.snapshot
       : d.questions.filter((q) => q.assessment === id);
     const q = qs[question];
+    const parent = path(d, "assessments", a).courses;
+    const tests = parent ? courseTests(d, parent) : [];
+    const following = tests[tests.findIndex((v) => v.id === a.id) + 1];
     const saveAnswer = (v) =>
       commit(
         (n) => (find(n, "attempts", last.id).answers[q?.id || "work"] = v),
@@ -1073,6 +1289,28 @@ function Hub() {
             </>
           )}
         </div>
+        {parent && last && !running && (
+          <div className="panel">
+            {following ? (
+              <a
+                className="button primary"
+                href={href("assessments", following.id)}
+              >
+                Next · {following.title} <ArrowRight />
+              </a>
+            ) : (
+              <a
+                className="button primary"
+                href={href("courses", parent.id, "objective")}
+              >
+                Review objective <ArrowRight />
+              </a>
+            )}
+            <p>
+              <a href={href("semesters", parent.semester)}>Back to semester</a>
+            </p>
+          </div>
+        )}
         <h2>Attempt history</h2>
         {attempts
           .slice()

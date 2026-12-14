@@ -94,7 +94,11 @@ export function percent(d, t, x) {
     if (!links.length) return x.done ? 100 : 0;
     return Math.floor(
       links.reduce(
-        (n, a) => n + (find(d, "progress", a.resource)?.percent || 0),
+        (n, a) =>
+          n +
+          (x.scopedResource === a.resource
+            ? x.sectionPercent || 0
+            : find(d, "progress", a.resource)?.percent || 0),
         0,
       ) / links.length,
     );
@@ -130,8 +134,10 @@ export function status(d, t, x) {
           (l) =>
             enrolled(d, "lessons", l) &&
             (l.started ||
-              materials(d, l.id).some((r) =>
-                meaningfulProgress(find(d, "progress", r.id)),
+              materials(d, l.id).some(
+                (r) =>
+                  r.id !== l.scopedResource &&
+                  meaningfulProgress(find(d, "progress", r.id)),
               )),
         );
   return started || p > 0 ? "In progress" : "Not started";
@@ -321,7 +327,11 @@ export function merge(d, input) {
       if (old) {
         if (k === "progress") Object.assign(old, x);
         if (input.scope === "progress" && k === "lessons")
-          Object.assign(old, { started: x.started, done: x.done });
+          Object.assign(old, {
+            started: x.started,
+            done: x.done,
+            sectionPercent: x.sectionPercent,
+          });
         continue;
       }
       if (
@@ -334,4 +344,47 @@ export function merge(d, input) {
 }
 export function normalizeSafe(url) {
   return url.startsWith("pdf:") ? url : normalize(url);
+}
+
+export function courseTests(d, course) {
+  return d.assessments.filter(
+    (a) =>
+      a.course === course.id ||
+      (a.module && find(d, "modules", a.module)?.course === course.id),
+  );
+}
+
+export function courseStep(d, c) {
+  const pending = lessons(d, "courses", c).filter(
+    (l) => !l.optional && percent(d, "lessons", l) < 100,
+  );
+  const lesson =
+    pending.find((l) => l.id === d.prefs?.lastLesson) || pending[0];
+  if (lesson)
+    return {
+      table: "lessons",
+      item: lesson,
+      label:
+        status(d, "lessons", lesson) === "In progress"
+          ? "Resume lesson"
+          : "Open lesson",
+    };
+  const test = courseTests(d, c).find(
+    (a) => !["Passed", "Submitted"].includes(status(d, "assessments", a)),
+  );
+  if (test)
+    return {
+      table: "assessments",
+      item: test,
+      label:
+        status(d, "assessments", test) === "In progress"
+          ? "Resume assessment"
+          : "Open assessment",
+    };
+  return {
+    table: "courses",
+    item: c,
+    label: "Review objective",
+    objective: true,
+  };
 }

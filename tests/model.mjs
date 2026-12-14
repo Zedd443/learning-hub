@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   grade,
+  courseStep,
+  courseTests,
   bundle,
   merge,
   remove,
@@ -106,4 +108,22 @@ test("all keyed starter assessments grade from their own answer bank", () => {
     );
     assert.equal(grade(qs, {}, a.pass).score, 0);
   }
+});
+
+test("the next action skips optional material, then leads through attempts to the objective", () => {
+  const d = demo(),
+    c = d.courses[0];
+  c.enrolled = true;
+  d.lessons[2].optional = d.lessons[3].optional = true;
+  assert.equal(courseStep(d, c).item.id, d.lessons[0].id);
+  for (const l of d.links.slice(0, 2))
+    d.progress.push({ id: l.resource, percent: 100 });
+  for (const a of courseTests(d, c)) {
+    assert.equal(courseStep(d, c).item.id, a.id);
+    d.attempts.push({ assessment: a.id, status: "Submitted" });
+  }
+  assert.equal(courseStep(d, c).objective, true);
+  const other = d.courses[1];
+  d.lessons = d.lessons.filter((l) => l.module !== "S1m");
+  assert.equal(courseStep(d, other).table, "assessments");
 });

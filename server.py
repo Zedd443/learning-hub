@@ -8,7 +8,8 @@ from fastapi import FastAPI, Request, HTTPException, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import JSONResponse
 from metadata import metadata
-from migrations.upgrade import upgrade_records, upgrade_enrollments, upgrade_assessments, meaningful
+
+from migrations.upgrade import upgrade_records, upgrade_enrollments, upgrade_assessments, upgrade_focus, meaningful
 
 ROOT = Path(__file__).parent.resolve()
 HOME = Path(os.getenv("HUB_DATA", ROOT / "data")).resolve()
@@ -79,6 +80,14 @@ def db(write=False):
                 upgrade_assessments(saved)
                 replace(conn, saved)
                 conn.execute("PRAGMA user_version=3")
+            conn.commit()
+        if conn.execute("PRAGMA user_version").fetchone()[0] < 4:
+            conn.execute("BEGIN IMMEDIATE")
+            if conn.execute("PRAGMA user_version").fetchone()[0] < 4:
+                saved = read(conn)
+                upgrade_focus(saved)
+                replace(conn, saved)
+                conn.execute("PRAGMA user_version=4")
             conn.commit()
         conn.execute("BEGIN IMMEDIATE" if write else "BEGIN")
         yield conn
@@ -159,6 +168,11 @@ def validate(table, r, conn):
                 ).fetchone(),
                 "Local PDF missing. Import a full backup.",
             )
+    if table == "lessons":
+        if "sectionPercent" in r:
+            number(r["sectionPercent"], 0, 100)
+        if "focus" in r:
+            check(isinstance(r["focus"], str), "Invalid study focus")
     if table == "progress":
         number(r.get("percent"), 0, 100)
         for k in ["position", "seconds", "page", "pages", "last"]:
@@ -371,6 +385,9 @@ def save(payload: dict):
                 "Invalid PDF",
             )
             conn.execute("INSERT OR IGNORE INTO documents VALUES(?,?)", (key, body))
+        if payload.get("rotate") or not conn.execute("SELECT 1 FROM courses LIMIT 1").fetchone():
+            if payload.get("lessons") and not any(l.get("focus") for l in payload["lessons"]):
+                upgrade_focus(payload)
         replace(conn, payload)
         if payload.get("rotate"):
             conn.execute("UPDATE settings SET token=?", (secrets.token_urlsafe(32),))
@@ -476,6 +493,8 @@ def update_progress(payload: dict):
             changed = True
         if lesson_id and changed:
             lesson["started"] = True
+            if rid and lesson.get("scopedResource") == rid and "percent" in changes:
+                lesson["sectionPercent"] = changes["percent"]
             settings["lastLesson"] = lesson_id
             conn.execute("UPDATE lessons SET data=? WHERE id=?", (json.dumps(lesson), lesson_id))
             conn.execute("UPDATE settings SET prefs=? WHERE id=1", (json.dumps(settings),))
@@ -526,6 +545,26 @@ def extension(req: Request, payload: dict):
             ]
             check(len(candidates) <= 1, "Several library resources match this URL. Open the exact saved URL.")
             row = candidates[0] if candidates else None
+        inherited = False
+        # Exact URLs and aliases always win. Only inherit explicitly scoped paths.
+        if not row:
+            request_url = urlsplit(url)
+            for rid, original, data in conn.execute("SELECT id,url,data FROM resources WHERE url NOT LIKE 'pdf:%'"):
+                root = urlsplit(original)
+                if request_url.netloc.lower() != root.netloc.lower() or request_url.scheme != root.scheme:
+                    continue
+                host = root.hostname
+                path = request_url.path
+                if (host == "tutorial.math.lamar.edu" and root.path in ("", "/")
+                    and path.lower().startswith(("/classes/calci/", "/problems/calci/", "/practice/calci/"))):
+                    row = (rid, data)
+                    inherited = True
+                    break
+                if (host == "ocw.mit.edu" and re.fullmatch(r"/courses/[^/]+/", root.path)
+                    and path.startswith(root.path) and not path.endswith(".pdf")):
+                    row = (rid, data)
+                    inherited = True
+                    break
         action = payload.get("action")
         check(action in ("lookup", "add", "save", "complete", "start", "manual"), "Invalid extension action")
         changed = False
@@ -552,6 +591,7 @@ def extension(req: Request, payload: dict):
             check(allowed, "Enroll in an associated course in Learning Hub first")
             changes = {}
             if action == "save":
+                check(not inherited, "Save course progress manually for a linked subpage")
                 check(payload.get("seconds", 0) > 0, "No accessible video. Use Start learning or Mark as completed.")
                 changes = dict(position=payload.get("position", 0), seconds=payload["seconds"])
             elif action == "start":
@@ -564,7 +604,7 @@ def extension(req: Request, payload: dict):
         if changed:
             conn.execute("UPDATE settings SET version=version+1")
         return dict(id=rid, title=json.loads(data)["title"], courses=[c["title"] for c in courses],
-                    tracking_allowed=allowed, **p)
+                    tracking_allowed=allowed, inherited=inherited, **p)
 
 
 app.mount("/", StaticFiles(directory=ROOT / "dist", html=True, check_dir=False))

@@ -182,3 +182,32 @@ class TestHub(unittest.TestCase):
         self.assertEqual(actual["attempts"][0]["snapshot"], [])
         self.assertEqual(actual["attempts"][0]["answers"]["work"], "My existing answer")
         self.assertEqual(self.client.get("/api/state").json()["questions"], actual["questions"])
+
+    def test_scoped_reading_and_extension_subpages(self):
+        self.state["prefs"]["extension"] = True
+        for c in self.state["courses"]:
+            c["enrolled"] = c["id"] in ("S0", "S11", "S12")
+        self.assertEqual(self.save().status_code, 200)
+        headers = {"Authorization": "Bearer " + self.state["token"]}
+        def visit(url, action="lookup"):
+            return self.client.post("/api/extension", json=dict(url=url, action=action), headers=headers)
+        root = "https://tutorial.math.lamar.edu/"
+        sub = root + "Classes/CalcI/CalcI.aspx"
+        self.assertEqual(visit(sub).json()["id"], visit(root).json()["id"])
+        self.assertTrue(visit(sub).json()["inherited"])
+        self.assertTrue(visit(sub).json()["tracking_allowed"])
+        self.assertEqual(visit(root + "Classes/CalcII/CalcII.aspx").json(), {})
+        self.assertEqual(visit(sub,"save").status_code, 422)
+        self.assertEqual(server.state()["progress"], [])
+        self.assertEqual(visit(sub,"complete").json()["percent"],100)
+        self.assertEqual(visit(root).json()["percent"],100)
+        lessons = {l["id"]:l for l in self.state["lessons"]}
+        self.assertTrue(all(l.get("focus") for l in lessons.values()))
+        self.assertTrue(lessons["S0m2"]["optional"])
+        self.assertFalse(lessons["S0m1"].get("optional",False))
+        shared = lessons["S11m0"]["scopedResource"]
+        self.assertEqual(lessons["S12m0"]["scopedResource"],shared)
+        result = self.client.post("/api/progress", json=dict(lesson="S11m0",resource=shared,changes={"percent":100})).json()
+        updated = {l["id"]:l for l in result["lessons"]}
+        self.assertEqual(updated["S11m0"]["sectionPercent"],100)
+        self.assertFalse(updated["S12m0"].get("sectionPercent"))

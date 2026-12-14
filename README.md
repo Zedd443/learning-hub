@@ -80,3 +80,9 @@ Eight starter assessments use 26 numbered checkpoints, with at least one pack in
 Open the linked source and use the question numbers shown by the app. The original exam documents and question text are not bundled. Grading covers only the selected answers; it does not award credit for working, interpret symbolic equations, or grade the entire source document. Numeric inputs accept decimal values, simple fractions, and scientific notation. Official solutions, where available, are linked in the attempt after submission. The remaining assessments retain their existing external links and manual grading.
 
 Schema migration v3 updates only unedited starter entries without a user question bank. Existing submissions and in-progress attempts are preserved. An earlier attempt with no question snapshot can be submitted as notes; choose New attempt to load the new checkpoints.
+
+## Guided learning path
+
+Choose a semester tab to see weeks, materials, quizzes, weekly tests and cumulative assessments together. Enroll opens the first pending required lesson, or an assessment if no required lesson remains. Opening a page does not start an attempt. A submitted manual task can advance to objective review without being marked passed. Objective review is a learner confirmation, not a calculated grade. Use Manage syllabus for the hierarchy editor.
+
+The v4 upgrade maps a study focus to the original lessons and retains alternate explanations as optional references. Optional resources do not count toward required-material percentages. When a book serves multiple weeks within one program, mark the assigned section in the lesson itself. The extension tracks the shared resource, not the individual section. Exact URL matches take precedence over inherited matches for supported Paul’s Calculus I and MIT course pages. Subpage tracking is manual to avoid completing a whole course by playing one video. Reload the extension and refresh existing tabs after updating.

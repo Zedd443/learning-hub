@@ -263,6 +263,7 @@ export default function Editor({ d, t, item, close, commit }) {
           </>
         )}
         {t !== "bookmarks" && field("title", "Title", null, true)}
+        {t === "lessons" && field("focus", "Study focus")}
         {prev && field(singular(prev), fields[prev], choices(prev), true)}
         {hierarchy.includes(t) &&
           field("description", "Overview", null, false, "area")}

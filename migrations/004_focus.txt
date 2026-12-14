@@ -1,0 +1,48 @@
+S0|Limits, derivatives, integrals and Taylor series|Partial derivatives, multiple integrals and Lagrange multipliers|?Extra derivative and integral drills|?Visual intuition for limits
+S1|Matrix operations, rank, eigenvalues and least squares|?Visualize basis changes|Import and transform data in R|?Sample data for plots
+S2|Counting, conditional probability and Bayes’ rule|PMFs, PDFs and cumulative probability|?Extra conditional probability problems
+S3|?Intuition for expectation|Distribution families, moments and covariance|Simulate the law of large numbers and the CLT
+S4|Sampling distributions and estimator bias|Derive moment and likelihood estimators|?Visual check for maximum likelihood
+S5|Confidence intervals and error rates|Fisher information, efficiency and sufficiency|Bootstrap intervals
+S6|Choose a sampling design|Select a test and check its assumptions|?Interpret a p-value in context
+S7|OLS assumptions and residual diagnostics|Fit a model and check interactions in R|?Visualize residual patterns
+S8|Links, Poisson counts and overdispersion|Fit and compare classifiers|?Bayesian logistic extension
+S9|Blocking, factorial designs and ANOVA|?Randomization examples
+S10|MANOVA and factor analysis|PCA and clustering lab|?Visualize principal components
+S11|Seasonality and decomposition|Stationarity, ACF, PACF and ARIMA|?Python implementation
+S12|Exponential smoothing, dynamic regression and rolling validation|Conjugate priors and posterior updates|?Reproduce the posterior computationally
+S13|Regularization, trees, cross-validation and SVMs|?Visualize the bias–variance tradeoff|Fit and diagnose a hierarchical model|?Alternative Python estimators|MCMC and partial pooling
+S14|?Track: high-dimensional regression|?Track: stochastic processes|Design a study and identify assumptions for a causal claim|?Implement the causal design in Python|?Monte Carlo programming
+S15|Choose a dataset and document its provenance|?Alternative international data|?Alternative economic time series|?Alternative machine learning data|Build a reproducible analysis and report
+A0|?Visual accounting equation example|Accounting equation, journal entries and ledger balances|Practice classifying transactions
+A1|Adjusting entries, trial balance and closing|?Recap accruals|?Worked closing example|Reproduce the closing cycle in software
+A2|Cash reconciliation, receivables and inventory costing|?Worked inventory example
+A3|Depreciation, liabilities, equity and cash flow statements|?Visual statement walkthrough
+A4|Job, process and activity-based costing|?Offline costing reference|Practice overhead allocation
+A5|CVP and master budgets|Variance analysis and transfer pricing|?Additional budget problems
+A6|Revenue recognition and asset measurement|?Reference for measurement rules|?Impairment examples
+A7|?Reporting framework refresher|Provisions, estimates, fair value and disclosures|?Worked disclosure cases
+A8|Discounting, capital structure and cost of capital|Working capital decisions|?Extra NPV problems|?Valuation sensitivity examples
+A9|Identify tax types and applicable periods|Map the filing workflow for a simulated case|?Interface walkthrough
+A10|Transaction cycles and information controls|Materiality, evidence, testing and opinions|?Audit revision problems
+A11|Public sector reporting under SAP|Acquisition accounting, goodwill and NCI|?Consolidation reference
+A12|Associates, joint arrangements and intragroup profit|?Currency translation reference|Reconcile consolidated cash flows
+A13|Instruments, leases, tax, benefits and EPS|?Apply disclosures to a reporting case|Evaluate audit risks from estimates
+A14|Collect five years of company reports|Choose valuation assumptions|?Spreadsheet setup|Assess performance metrics|?Alternative valuation methods
+A15|?Refresh the case dataset|?Check terminal assumptions|Build and stress-test a five-year projection|Defend a new reporting case
+C0|Derivatives and integrals for engineering applications|?Extension: multivariable methods|Solve linear systems and verify by substitution|?Visualize rates of change|?Algebra and trigonometry refresher
+C1|Resolve forces, moments and couples|?Worked vector exercise|?Visualize force directions|Newton’s laws, units and signs
+C2|Support reactions, distributed loads and trusses|?Extra frame problems|?Visualize a free-body diagram
+C3|Stress, strain, torsion, bending and buckling|Practice deformation calculations|?Worked beam example|?Explore section properties
+C4|Leveling and traverse calculations|?GPS coordinate reference|Generate contours and profiles|Draft a section for quantity takeoff|?Alternative 2D drafting tool
+C5|Determinacy, influence lines and force diagrams|?Worked truss example|?Interactive equilibrium check
+C6|Virtual work, slope-deflection and stiffness matrices|Verify frame response computationally|?Python setup|?Alternative matrix solver
+C7|Flexure, shear and serviceability|?Additional reinforcement examples|Concrete constituents and material behavior
+C8|Member behavior and buckling|Bolted and welded connections|?Topic checklist
+C9|?Classification reference|Compaction, permeability and effective stress|Consolidation and shear strength exercises
+C10|Bearing capacity, foundations and settlement|Slope stability and shear failure
+C11|Hydrostatics, continuity and Bernoulli balance|Groundwater flow|?Water systems planning|Channel flow modeling|Rainfall–runoff modeling
+C12|Alignment, traffic, pavement and network capacity|Map a route and compare alternatives
+C13|Quantities, costs and earned value|Create dependencies and find the critical path|?Cost spreadsheet
+C14|Element formulation and convergence|?Alternative solver|Run a finite element case|Generate and refine a mesh|?Python solver interface
+C15|Prepare the site map|Produce project drawings|Model drainage scenarios|Integrate cost and schedule|?Coordinate the BIM model

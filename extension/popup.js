@@ -45,9 +45,14 @@ async function refresh(action) {
       : {}),
   });
   if (data.error) throw Error(data.error);
+  hasVideo = hasVideo && !data.inherited;
+  el("save").hidden = !hasVideo;
   el("info").textContent = data.title
     ? [
         data.title,
+        ...(data.inherited
+          ? ["Linked subpage · Changes apply to the saved resource."]
+          : []),
         data.courses.join(", ") || "Unassigned",
         !data.tracking_allowed
           ? "Enroll in an associated course in Learning Hub first."
@@ -60,7 +65,7 @@ async function refresh(action) {
           ? "Saved position: " + Math.floor(data.position || 0) + " s"
           : "Manual tracking available",
       ].join("\n")
-    : tab.title + " · Not registered";
+    : tab.title + " · Add this page to your library to track it.";
   el("add").hidden = !!data.title;
   el("add").disabled = Boolean(data.title);
   for (const id of ["complete", "start", "manualSave"])

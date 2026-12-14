@@ -84,3 +84,41 @@ def upgrade_assessments(state):
         for k, (_, after) in fields.items():
             assessment[k] = after
         state["questions"].extend(pack["questions"])
+
+
+def upgrade_focus(state):
+    """Keep original links and IDs, but distinguish core work from optional review."""
+    guide = Path(__file__).with_name("004_focus.txt").read_text(encoding="utf-8")
+    seed = json.loads((Path(__file__).parents[1] / "templates/demo.json").read_text(encoding="utf-8"))
+    originals = {l["id"]: l for l in seed["lessons"]}
+    courses = {c["id"] for c in state["courses"] if c.get("demo")}
+    lessons = {l["id"]: l for l in state["lessons"]}
+    links = {(l["lesson"], l["resource"]) for l in state["links"]}
+    for line in guide.splitlines():
+        course, *steps = line.split("|")
+        if course not in courses:
+            continue
+        for i, focus in enumerate(steps):
+            key = f"{course}m{i}"
+            row, original = lessons.get(key), originals.get(key)
+            if not row or not original or not all(row.get(k) == original.get(k) for k in ("module","title","description")):
+                continue
+            if not any(l["lesson"] == key and (key,l["resource"]) in links for l in seed["links"]):
+                continue
+            row["focus"] = focus.lstrip("?")
+            if focus.startswith("?"):
+                row.setdefault("optional", True)
+    # Different weekly assignments in the same book need separate completion.
+    by_source = {}
+    for link in state["links"]:
+        l = lessons[link["lesson"]]
+        if l.get("focus") and not l.get("optional"):
+            by_source.setdefault((l["id"][0], link["resource"]), []).append(l)
+    progress = {p["id"]:p for p in state["progress"]}
+    for (_, rid), group in by_source.items():
+        if len(group) < 2:
+            continue
+        for l in group:
+            l["scopedResource"] = rid
+            if l.get("started") or state.get("prefs",{}).get("lastLesson")==l["id"]:
+                l["sectionPercent"] = progress.get(rid,{}).get("percent",0)
