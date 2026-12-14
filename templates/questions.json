@@ -1,0 +1,69 @@
+{
+  "programs": [
+    {
+      "id": "S",
+      "title": "Statistika",
+      "duration": "16 weeks \u00b7 384 h",
+      "description": "Kurikulum mandiri dari dasar sampai proyek akhir.",
+      "demo": true
+    }
+  ],
+  "semesters": [
+    {
+      "id": "Ss0",
+      "program": "S",
+      "title": "Semester 1",
+      "duration": "4 weeks"
+    }
+  ],
+  "courses": [
+    {
+      "id": "S0",
+      "semester": "Ss0",
+      "title": "Kalkulus",
+      "description": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+      "objectives": "Selesaikan enam soal, termasuk satu optimasi dan satu integral untuk normalisasi densitas.",
+      "institution": "Harvard \u00b7 Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [],
+      "demo": true
+    }
+  ],
+  "modules": [],
+  "lessons": [],
+  "links": [],
+  "progress": [],
+  "assessments": [
+    {
+      "id": "exam01",
+      "course": "S0",
+      "title": "Derivative check",
+      "type": "Short answer",
+      "duration": "5 min",
+      "pass": 80
+    }
+  ],
+  "attempts": [],
+  "resources": [],
+  "questions": [
+    {
+      "id": "q1",
+      "assessment": "exam01",
+      "type": "Short answer",
+      "title": "Derivative of x at x = 5?",
+      "answer": "1"
+    },
+    {
+      "id": "q2",
+      "assessment": "exam01",
+      "type": "True / false",
+      "title": "A constant has zero derivative.",
+      "options": ["True", "False"],
+      "answer": "True"
+    }
+  ],
+  "bookmarks": [],
+  "format": "hub-1",
+  "scope": "assessments"
+}

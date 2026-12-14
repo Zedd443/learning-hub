@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="UTF-8" /><title>Learning Hub</title>
+  <style>
+    body {
+      width: 290px;
+      font: 15px system-ui;
+      color: #18181b;
+      padding: 12px;
+    }
+    button,
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      font: inherit;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: white;
+      margin: 4px 0;
+    }
+    button {
+      cursor: pointer;
+    }
+    button:hover {
+      background: #edf4ff;
+    }
+    #save {
+      background: #205ccc;
+      color: white;
+    }
+    p {
+      white-space: pre-line;
+      overflow-wrap: anywhere;
+    }
+  </style>
+  <h2>Learning Hub</h2>
+  <p id="info">Connecting…</p>
+  <button id="save">Save progress</button
+  ><button id="complete">Mark as completed</button
+  ><button id="add">Add to library</button
+  ><button id="allow">Enable auto-resume on this site</button>
+  <label>Local pairing key<input type="password" id="key" /></label
+  ><button id="pair">Pair</button>
+  <script src="popup.js"></script>
+</html>

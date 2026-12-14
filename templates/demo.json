@@ -1,0 +1,5667 @@
+{
+  "format":"hub-1", "scope":"programs",
+  "programs": [
+    {
+      "id": "S",
+      "title": "Statistika",
+      "duration": "16 weeks · 384 h",
+      "description": "Kurikulum mandiri dari dasar sampai proyek akhir.",
+      "demo": true
+    },
+    {
+      "id": "A",
+      "title": "Akuntansi",
+      "duration": "16 weeks · 384 h",
+      "description": "Kurikulum mandiri dari dasar sampai proyek akhir.",
+      "demo": true
+    },
+    {
+      "id": "C",
+      "title": "Teknik Sipil",
+      "duration": "16 weeks · 384 h",
+      "description": "Kurikulum mandiri dari dasar sampai proyek akhir.",
+      "demo": true
+    }
+  ],
+  "semesters": [
+    {
+      "id": "Ss0",
+      "program": "S",
+      "title": "Semester 1",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "Ss1",
+      "program": "S",
+      "title": "Semester 2",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "Ss2",
+      "program": "S",
+      "title": "Semester 3",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "Ss3",
+      "program": "S",
+      "title": "Semester 4",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "As0",
+      "program": "A",
+      "title": "Semester 1",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "As1",
+      "program": "A",
+      "title": "Semester 2",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "As2",
+      "program": "A",
+      "title": "Semester 3",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "As3",
+      "program": "A",
+      "title": "Semester 4",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "Cs0",
+      "program": "C",
+      "title": "Semester 1",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "Cs1",
+      "program": "C",
+      "title": "Semester 2",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "Cs2",
+      "program": "C",
+      "title": "Semester 3",
+      "duration": "4 weeks"
+    },
+    {
+      "id": "Cs3",
+      "program": "C",
+      "title": "Semester 4",
+      "duration": "4 weeks"
+    }
+  ],
+  "courses": [
+    {
+      "id": "S0",
+      "semester": "Ss0",
+      "title": "Kalkulus",
+      "description": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+      "objectives": "Selesaikan enam soal, termasuk satu optimasi dan satu integral untuk normalisasi densitas.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [],
+      "demo": true
+    },
+    {
+      "id": "S1",
+      "semester": "Ss0",
+      "title": "Aljabar linear dan R",
+      "description": "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+      "objectives": "Reproduksi solusi kuadrat terkecil di R dan periksa residual. Buat grafik ringkasan.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S0"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S2",
+      "semester": "Ss0",
+      "title": "Peluang dasar",
+      "description": "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF.",
+      "objectives": "Kerjakan kasus Bayes dan bangun CDF dari PMF. Pilih kuliah Harvard 1–17 sesuai topik.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S1"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S3",
+      "semester": "Ss0",
+      "title": "Distribusi dan limit",
+      "description": "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama.",
+      "objectives": "Simulasikan 100.000 ulangan untuk LLN dan CLT. Jelaskan beda distribusi data dan rata-rata.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S2"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S4",
+      "semester": "Ss1",
+      "title": "Estimasi titik",
+      "description": "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi.",
+      "objectives": "Turunkan MLE Bernoulli, Poisson dan normal. Uji bias pada tiga ukuran sampel.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S3"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S5",
+      "semester": "Ss1",
+      "title": "Inferensi",
+      "description": "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power.",
+      "objectives": "Bandingkan cakupan interval teoritis dan bootstrap pada data simulasi.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S4"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S6",
+      "semester": "Ss1",
+      "title": "Pengujian dan sampling",
+      "description": "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster.",
+      "objectives": "Rancang survei, tentukan pembobotan dan jelaskan pilihan uji untuk tiga skenario.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S5"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S7",
+      "semester": "Ss1",
+      "title": "Regresi linear",
+      "description": "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi.",
+      "objectives": "Laporkan koefisien beserta interval, diagnosis dan satu perbaikan. Hindari klaim kausal tanpa desain yang sesuai.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S6"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S8",
+      "semester": "Ss2",
+      "title": "Model linear umum",
+      "description": "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi.",
+      "objectives": "Modelkan kejadian biner dan data hitung. Interpretasikan odds ratio dan rasio laju.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S7"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S9",
+      "semester": "Ss2",
+      "title": "Eksperimen",
+      "description": "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok.",
+      "objectives": "Rancang eksperimen dua faktor. Tetapkan unit eksperimen dan jelaskan hasil interaksi.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S8"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S10",
+      "semester": "Ss2",
+      "title": "Multivariat",
+      "description": "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering.",
+      "objectives": "Terapkan PCA dan clustering pada data yang sama. Uji pengaruh standardisasi.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S9"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S11",
+      "semester": "Ss2",
+      "title": "Deret waktu",
+      "description": "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman.",
+      "objectives": "Bandingkan ARIMA dan ramalan naif pada periode uji. Periksa autokorelasi residual.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S10"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S12",
+      "semester": "Ss3",
+      "title": "Peramalan dan Bayes",
+      "description": "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior.",
+      "objectives": "Catat galat setiap jendela dan tunjukkan perubahan posterior setelah data baru masuk.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S11"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S13",
+      "semester": "Ss3",
+      "title": "Bayes dan pembelajaran mesin",
+      "description": "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+      "objectives": "Bandingkan tiga model dengan lipatan identik. Cek diagnostik rantai pada satu model Bayesian.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S12"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S14",
+      "semester": "Ss3",
+      "title": "Spesialisasi dan desain riset",
+      "description": "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+      "objectives": "Rumuskan pertanyaan dan hipotesis, tinjau literatur, pilih data, kunci periode uji dan rencana analisis.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S13"
+      ],
+      "demo": true
+    },
+    {
+      "id": "S15",
+      "semester": "Ss3",
+      "title": "Riset dan ujian akhir",
+      "description": "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+      "objectives": "Serahkan artikel ringkas dan kode yang dapat dijalankan ulang. Pertahankan interpretasi dan batas generalisasi.",
+      "institution": "Harvard · Penn State",
+      "subject": "Statistika",
+      "duration": "24 h",
+      "requires": [
+        "S14"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A0",
+      "semester": "As0",
+      "title": "Akun dan persamaan",
+      "description": "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo.",
+      "objectives": "Susun jurnal 20 transaksi dan telusuri satu selisih ke bukti asal.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [],
+      "demo": true
+    },
+    {
+      "id": "A1",
+      "semester": "As0",
+      "title": "Penutupan periode",
+      "description": "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+      "objectives": "Lengkapi siklus 50 transaksi termasuk beban terutang dan pendapatan diterima di muka.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A0"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A2",
+      "semester": "As0",
+      "title": "Kas dan persediaan",
+      "description": "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba.",
+      "objectives": "Cocokkan saldo kas dan hitung HPP dengan dua metode dari data yang sama.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A1"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A3",
+      "semester": "As0",
+      "title": "Aset dan laporan",
+      "description": "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas.",
+      "objectives": "Serahkan empat laporan yang konsisten dan rekonsiliasi kas akhir.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A2"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A4",
+      "semester": "As1",
+      "title": "Biaya produksi",
+      "description": "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing.",
+      "objectives": "Hitung biaya per unit dua produk dan jelaskan perbedaan alokasi.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A3"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A5",
+      "semester": "As1",
+      "title": "Anggaran dan keputusan",
+      "description": "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer.",
+      "objectives": "Buat anggaran tahunan dan memo produksi sendiri atau beli berdasarkan biaya relevan.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A4"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A6",
+      "semester": "As1",
+      "title": "Pengakuan dan pengukuran",
+      "description": "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai.",
+      "objectives": "Susun jurnal dan memo kebijakan untuk kontrak penjualan dan satu aset yang turun nilai.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A5"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A7",
+      "semester": "As1",
+      "title": "Pelaporan keuangan",
+      "description": "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan.",
+      "objectives": "Koreksi laporan kasus baru dan jelaskan pengaruh setiap koreksi pada laba.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A6"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A8",
+      "semester": "As2",
+      "title": "Keuangan perusahaan",
+      "description": "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+      "objectives": "Bandingkan dua proyek, uji sensitivitas arus kas dan pertahankan pilihan investasi.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A7"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A9",
+      "semester": "As2",
+      "title": "Pajak Indonesia",
+      "description": "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi.",
+      "objectives": "Buat rekonsiliasi fiskal dan cocokkan pajak terutang dengan kredit pajak.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A8"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A10",
+      "semester": "As2",
+      "title": "Audit dan sistem informasi",
+      "description": "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini.",
+      "objectives": "Buat kertas kerja audit piutang dengan risiko, sampel, prosedur dan kesimpulan.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A9"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A11",
+      "semester": "As2",
+      "title": "Sektor publik dan grup",
+      "description": "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi.",
+      "objectives": "Serahkan ringkasan SAP serta lembar konsolidasi induk dan anak.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A10"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A12",
+      "semester": "As3",
+      "title": "Konsolidasi lanjutan",
+      "description": "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup.",
+      "objectives": "Rekonsiliasi arus kas grup dan jelaskan asal setiap eliminasi.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A11"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A13",
+      "semester": "As3",
+      "title": "Pelaporan kompleks",
+      "description": "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen.",
+      "objectives": "Buat memo perlakuan dua transaksi kompleks serta hitung EPS setelah koreksi.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A12"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A14",
+      "semester": "As3",
+      "title": "Kinerja dan valuasi",
+      "description": "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+      "objectives": "Bangun model historis tiga laporan. Catat sumber setiap angka dan tiga risiko utama.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A13"
+      ],
+      "demo": true
+    },
+    {
+      "id": "A15",
+      "semester": "As3",
+      "title": "Proyek dan ujian akhir",
+      "description": "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+      "objectives": "Kumpulkan model, memo investasi, ringkasan audit dan presentasi lima slide.",
+      "institution": "OpenStax · OpenTuition",
+      "subject": "Akuntansi",
+      "duration": "24 h",
+      "requires": [
+        "A14"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C0",
+      "semester": "Cs0",
+      "title": "Matematika rekayasa",
+      "description": "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+      "objectives": "Selesaikan enam soal kalkulus dan dua sistem persamaan. Periksa dengan substitusi.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [],
+      "demo": true
+    },
+    {
+      "id": "C1",
+      "semester": "Cs0",
+      "title": "Fisika dan vektor",
+      "description": "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+      "objectives": "Gambar delapan diagram benda bebas dan periksa arah serta satuan setiap gaya.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C0"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C2",
+      "semester": "Cs0",
+      "title": "Statika",
+      "description": "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas.",
+      "objectives": "Selesaikan 20 soal keseimbangan termasuk dua rangka. Uji jumlah gaya dan momen.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C1"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C3",
+      "semester": "Cs0",
+      "title": "Kekuatan bahan",
+      "description": "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+      "objectives": "Lengkapi 20 soal mekanika tambahan dan bandingkan dua diagram gaya dalam.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C2"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C4",
+      "semester": "Cs1",
+      "title": "Pengukuran dan gambar",
+      "description": "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+      "objectives": "Serahkan peta, profil memanjang dan tabel volume dari titik simulasi. Laporkan galat penutup.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C3"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C5",
+      "semester": "Cs1",
+      "title": "Analisis struktur dasar",
+      "description": "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen.",
+      "objectives": "Analisis dua balok dengan beban berbeda dan cek diagram terhadap reaksi.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C4"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C6",
+      "semester": "Cs1",
+      "title": "Analisis struktur lanjut",
+      "description": "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+      "objectives": "Bandingkan perpindahan dari dua metode. Jelaskan pengaruh kondisi batas.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C5"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C7",
+      "semester": "Cs1",
+      "title": "Material dan beton",
+      "description": "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat.",
+      "objectives": "Kerjakan kasus akademik balok dan pelat. Cantumkan asumsi bahan dan cek hasil numerik.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C6"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C8",
+      "semester": "Cs2",
+      "title": "Struktur baja",
+      "description": "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las.",
+      "objectives": "Bandingkan dua mode kegagalan pada soal kuliah dan tunjukkan pengaruh panjang efektif.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C7"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C9",
+      "semester": "Cs2",
+      "title": "Mekanika tanah",
+      "description": "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser.",
+      "objectives": "Baca data uji contoh, gambar profil tegangan dan periksa pengaruh perubahan muka air.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C8"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C10",
+      "semester": "Cs2",
+      "title": "Fondasi dan lereng",
+      "description": "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam.",
+      "objectives": "Bandingkan dua alternatif fondasi pada data sintetis dan laporkan sensitivitas parameter.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C9"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C11",
+      "semester": "Cs2",
+      "title": "Hidraulika dan hidrologi",
+      "description": "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+      "objectives": "Buat hidrograf dan profil aliran simulasi. Uji neraca air dan perubahan debit puncak.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C10"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C12",
+      "semester": "Cs3",
+      "title": "Transportasi",
+      "description": "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan.",
+      "objectives": "Bandingkan dua skenario volume lalu lintas. Jelaskan pengaruhnya terhadap tingkat pelayanan.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C11"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C13",
+      "semester": "Cs3",
+      "title": "Manajemen konstruksi",
+      "description": "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan.",
+      "objectives": "Susun RAB dan jadwal. Simulasikan satu keterlambatan, lalu hitung dampak waktunya.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C12"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C14",
+      "semester": "Cs3",
+      "title": "Elemen hingga",
+      "description": "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+      "objectives": "Bandingkan tiga ukuran mesh dengan kasus analitik dan laporkan galat relatif.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C13"
+      ],
+      "demo": true
+    },
+    {
+      "id": "C15",
+      "semester": "Cs3",
+      "title": "Proyek kawasan",
+      "description": "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+      "objectives": "Serahkan laporan akademik beserta model, keterbatasan data dan catatan pemeriksaan silang.",
+      "institution": "MIT OpenCourseWare · IIT",
+      "subject": "Teknik Sipil",
+      "duration": "24 h",
+      "requires": [
+        "C14"
+      ],
+      "demo": true
+    }
+  ],
+  "modules": [
+    {
+      "id": "S0m",
+      "course": "S0",
+      "title": "Minggu 1 · Kalkulus"
+    },
+    {
+      "id": "S1m",
+      "course": "S1",
+      "title": "Minggu 2 · Aljabar linear dan R"
+    },
+    {
+      "id": "S2m",
+      "course": "S2",
+      "title": "Minggu 3 · Peluang dasar"
+    },
+    {
+      "id": "S3m",
+      "course": "S3",
+      "title": "Minggu 4 · Distribusi dan limit"
+    },
+    {
+      "id": "S4m",
+      "course": "S4",
+      "title": "Minggu 5 · Estimasi titik"
+    },
+    {
+      "id": "S5m",
+      "course": "S5",
+      "title": "Minggu 6 · Inferensi"
+    },
+    {
+      "id": "S6m",
+      "course": "S6",
+      "title": "Minggu 7 · Pengujian dan sampling"
+    },
+    {
+      "id": "S7m",
+      "course": "S7",
+      "title": "Minggu 8 · Regresi linear"
+    },
+    {
+      "id": "S8m",
+      "course": "S8",
+      "title": "Minggu 9 · Model linear umum"
+    },
+    {
+      "id": "S9m",
+      "course": "S9",
+      "title": "Minggu 10 · Eksperimen"
+    },
+    {
+      "id": "S10m",
+      "course": "S10",
+      "title": "Minggu 11 · Multivariat"
+    },
+    {
+      "id": "S11m",
+      "course": "S11",
+      "title": "Minggu 12 · Deret waktu"
+    },
+    {
+      "id": "S12m",
+      "course": "S12",
+      "title": "Minggu 13 · Peramalan dan Bayes"
+    },
+    {
+      "id": "S13m",
+      "course": "S13",
+      "title": "Minggu 14 · Bayes dan pembelajaran mesin"
+    },
+    {
+      "id": "S14m",
+      "course": "S14",
+      "title": "Minggu 15 · Spesialisasi dan desain riset"
+    },
+    {
+      "id": "S15m",
+      "course": "S15",
+      "title": "Minggu 16 · Riset dan ujian akhir"
+    },
+    {
+      "id": "A0m",
+      "course": "A0",
+      "title": "Minggu 1 · Akun dan persamaan"
+    },
+    {
+      "id": "A1m",
+      "course": "A1",
+      "title": "Minggu 2 · Penutupan periode"
+    },
+    {
+      "id": "A2m",
+      "course": "A2",
+      "title": "Minggu 3 · Kas dan persediaan"
+    },
+    {
+      "id": "A3m",
+      "course": "A3",
+      "title": "Minggu 4 · Aset dan laporan"
+    },
+    {
+      "id": "A4m",
+      "course": "A4",
+      "title": "Minggu 5 · Biaya produksi"
+    },
+    {
+      "id": "A5m",
+      "course": "A5",
+      "title": "Minggu 6 · Anggaran dan keputusan"
+    },
+    {
+      "id": "A6m",
+      "course": "A6",
+      "title": "Minggu 7 · Pengakuan dan pengukuran"
+    },
+    {
+      "id": "A7m",
+      "course": "A7",
+      "title": "Minggu 8 · Pelaporan keuangan"
+    },
+    {
+      "id": "A8m",
+      "course": "A8",
+      "title": "Minggu 9 · Keuangan perusahaan"
+    },
+    {
+      "id": "A9m",
+      "course": "A9",
+      "title": "Minggu 10 · Pajak Indonesia"
+    },
+    {
+      "id": "A10m",
+      "course": "A10",
+      "title": "Minggu 11 · Audit dan sistem informasi"
+    },
+    {
+      "id": "A11m",
+      "course": "A11",
+      "title": "Minggu 12 · Sektor publik dan grup"
+    },
+    {
+      "id": "A12m",
+      "course": "A12",
+      "title": "Minggu 13 · Konsolidasi lanjutan"
+    },
+    {
+      "id": "A13m",
+      "course": "A13",
+      "title": "Minggu 14 · Pelaporan kompleks"
+    },
+    {
+      "id": "A14m",
+      "course": "A14",
+      "title": "Minggu 15 · Kinerja dan valuasi"
+    },
+    {
+      "id": "A15m",
+      "course": "A15",
+      "title": "Minggu 16 · Proyek dan ujian akhir"
+    },
+    {
+      "id": "C0m",
+      "course": "C0",
+      "title": "Minggu 1 · Matematika rekayasa"
+    },
+    {
+      "id": "C1m",
+      "course": "C1",
+      "title": "Minggu 2 · Fisika dan vektor"
+    },
+    {
+      "id": "C2m",
+      "course": "C2",
+      "title": "Minggu 3 · Statika"
+    },
+    {
+      "id": "C3m",
+      "course": "C3",
+      "title": "Minggu 4 · Kekuatan bahan"
+    },
+    {
+      "id": "C4m",
+      "course": "C4",
+      "title": "Minggu 5 · Pengukuran dan gambar"
+    },
+    {
+      "id": "C5m",
+      "course": "C5",
+      "title": "Minggu 6 · Analisis struktur dasar"
+    },
+    {
+      "id": "C6m",
+      "course": "C6",
+      "title": "Minggu 7 · Analisis struktur lanjut"
+    },
+    {
+      "id": "C7m",
+      "course": "C7",
+      "title": "Minggu 8 · Material dan beton"
+    },
+    {
+      "id": "C8m",
+      "course": "C8",
+      "title": "Minggu 9 · Struktur baja"
+    },
+    {
+      "id": "C9m",
+      "course": "C9",
+      "title": "Minggu 10 · Mekanika tanah"
+    },
+    {
+      "id": "C10m",
+      "course": "C10",
+      "title": "Minggu 11 · Fondasi dan lereng"
+    },
+    {
+      "id": "C11m",
+      "course": "C11",
+      "title": "Minggu 12 · Hidraulika dan hidrologi"
+    },
+    {
+      "id": "C12m",
+      "course": "C12",
+      "title": "Minggu 13 · Transportasi"
+    },
+    {
+      "id": "C13m",
+      "course": "C13",
+      "title": "Minggu 14 · Manajemen konstruksi"
+    },
+    {
+      "id": "C14m",
+      "course": "C14",
+      "title": "Minggu 15 · Elemen hingga"
+    },
+    {
+      "id": "C15m",
+      "course": "C15",
+      "title": "Minggu 16 · Proyek kawasan"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "S0m0",
+      "module": "S0m",
+      "title": "MIT · Kalkulus I",
+      "description": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange."
+    },
+    {
+      "id": "S0m1",
+      "module": "S0m",
+      "title": "MIT · Multivariabel",
+      "description": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange."
+    },
+    {
+      "id": "S0m2",
+      "module": "S0m",
+      "title": "Paul’s Math Notes",
+      "description": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange."
+    },
+    {
+      "id": "S0m3",
+      "module": "S0m",
+      "title": "3Blue1Brown · Kalkulus",
+      "description": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange."
+    },
+    {
+      "id": "S1m0",
+      "module": "S1m",
+      "title": "MIT · Gilbert Strang",
+      "description": "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data."
+    },
+    {
+      "id": "S1m1",
+      "module": "S1m",
+      "title": "3Blue1Brown · Matriks",
+      "description": "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data."
+    },
+    {
+      "id": "S1m2",
+      "module": "S1m",
+      "title": "R for Data Science 2e",
+      "description": "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data."
+    },
+    {
+      "id": "S1m3",
+      "module": "S1m",
+      "title": "OpenIntro · IMS",
+      "description": "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data."
+    },
+    {
+      "id": "S2m0",
+      "module": "S2m",
+      "title": "Harvard 110 · Video",
+      "description": "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF."
+    },
+    {
+      "id": "S2m1",
+      "module": "S2m",
+      "title": "Penn State · STAT 414",
+      "description": "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF."
+    },
+    {
+      "id": "S2m2",
+      "module": "S2m",
+      "title": "MIT · Probability",
+      "description": "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF."
+    },
+    {
+      "id": "S3m0",
+      "module": "S3m",
+      "title": "Harvard 110 · Video",
+      "description": "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama."
+    },
+    {
+      "id": "S3m1",
+      "module": "S3m",
+      "title": "Penn State · STAT 414",
+      "description": "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama."
+    },
+    {
+      "id": "S3m2",
+      "module": "S3m",
+      "title": "Random Services",
+      "description": "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama."
+    },
+    {
+      "id": "S4m0",
+      "module": "S4m",
+      "title": "Penn State · STAT 415",
+      "description": "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi."
+    },
+    {
+      "id": "S4m1",
+      "module": "S4m",
+      "title": "MIT · 18.650",
+      "description": "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi."
+    },
+    {
+      "id": "S4m2",
+      "module": "S4m",
+      "title": "StatQuest",
+      "description": "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi."
+    },
+    {
+      "id": "S5m0",
+      "module": "S5m",
+      "title": "Penn State · STAT 415",
+      "description": "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power."
+    },
+    {
+      "id": "S5m1",
+      "module": "S5m",
+      "title": "MIT · 18.650",
+      "description": "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power."
+    },
+    {
+      "id": "S5m2",
+      "module": "S5m",
+      "title": "OpenIntro · IMS",
+      "description": "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power."
+    },
+    {
+      "id": "S6m0",
+      "module": "S6m",
+      "title": "Penn State · STAT 506",
+      "description": "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster."
+    },
+    {
+      "id": "S6m1",
+      "module": "S6m",
+      "title": "Penn State · STAT 415",
+      "description": "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster."
+    },
+    {
+      "id": "S6m2",
+      "module": "S6m",
+      "title": "OpenIntro · IMS",
+      "description": "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster."
+    },
+    {
+      "id": "S7m0",
+      "module": "S7m",
+      "title": "Penn State · STAT 501",
+      "description": "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi."
+    },
+    {
+      "id": "S7m1",
+      "module": "S7m",
+      "title": "ISL · Buku dan lab R/Python",
+      "description": "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi."
+    },
+    {
+      "id": "S7m2",
+      "module": "S7m",
+      "title": "StatQuest",
+      "description": "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi."
+    },
+    {
+      "id": "S8m0",
+      "module": "S8m",
+      "title": "Penn State · STAT 504",
+      "description": "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi."
+    },
+    {
+      "id": "S8m1",
+      "module": "S8m",
+      "title": "ISL · Buku dan lab R/Python",
+      "description": "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi."
+    },
+    {
+      "id": "S8m2",
+      "module": "S8m",
+      "title": "Bayes Rules · Logistik",
+      "description": "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi."
+    },
+    {
+      "id": "S9m0",
+      "module": "S9m",
+      "title": "Penn State · STAT 503",
+      "description": "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok."
+    },
+    {
+      "id": "S9m1",
+      "module": "S9m",
+      "title": "OpenIntro · IMS",
+      "description": "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok."
+    },
+    {
+      "id": "S10m0",
+      "module": "S10m",
+      "title": "Penn State · STAT 505",
+      "description": "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering."
+    },
+    {
+      "id": "S10m1",
+      "module": "S10m",
+      "title": "ISL · Buku dan lab R/Python",
+      "description": "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering."
+    },
+    {
+      "id": "S10m2",
+      "module": "S10m",
+      "title": "ISL · Video kuliah",
+      "description": "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering."
+    },
+    {
+      "id": "S11m0",
+      "module": "S11m",
+      "title": "FPP3 · Bab 1–10",
+      "description": "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman."
+    },
+    {
+      "id": "S11m1",
+      "module": "S11m",
+      "title": "Penn State · STAT 510",
+      "description": "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman."
+    },
+    {
+      "id": "S11m2",
+      "module": "S11m",
+      "title": "Statsmodels · Deret waktu",
+      "description": "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman."
+    },
+    {
+      "id": "S12m0",
+      "module": "S12m",
+      "title": "FPP3 · Bab 1–10",
+      "description": "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior."
+    },
+    {
+      "id": "S12m1",
+      "module": "S12m",
+      "title": "Bayes Rules · Latihan",
+      "description": "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior."
+    },
+    {
+      "id": "S12m2",
+      "module": "S12m",
+      "title": "PyMC · Studi kasus",
+      "description": "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior."
+    },
+    {
+      "id": "S13m0",
+      "module": "S13m",
+      "title": "ISL · Buku dan lab R/Python",
+      "description": "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM."
+    },
+    {
+      "id": "S13m1",
+      "module": "S13m",
+      "title": "ISL · Video kuliah",
+      "description": "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM."
+    },
+    {
+      "id": "S13m2",
+      "module": "S13m",
+      "title": "PyMC · Studi kasus",
+      "description": "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM."
+    },
+    {
+      "id": "S13m3",
+      "module": "S13m",
+      "title": "Scikit-learn · Panduan",
+      "description": "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM."
+    },
+    {
+      "id": "S13m4",
+      "module": "S13m",
+      "title": "Statistical Rethinking",
+      "description": "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM."
+    },
+    {
+      "id": "S14m0",
+      "module": "S14m",
+      "title": "Elements of Statistical Learning",
+      "description": "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi."
+    },
+    {
+      "id": "S14m1",
+      "module": "S14m",
+      "title": "MIT · Proses stokastik",
+      "description": "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi."
+    },
+    {
+      "id": "S14m2",
+      "module": "S14m",
+      "title": "Causal Inference · Mixtape",
+      "description": "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi."
+    },
+    {
+      "id": "S14m3",
+      "module": "S14m",
+      "title": "Causal Inference · Python",
+      "description": "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi."
+    },
+    {
+      "id": "S14m4",
+      "module": "S14m",
+      "title": "Advanced R",
+      "description": "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi."
+    },
+    {
+      "id": "S15m0",
+      "module": "S15m",
+      "title": "BPS",
+      "description": "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan."
+    },
+    {
+      "id": "S15m1",
+      "module": "S15m",
+      "title": "World Bank",
+      "description": "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan."
+    },
+    {
+      "id": "S15m2",
+      "module": "S15m",
+      "title": "FRED",
+      "description": "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan."
+    },
+    {
+      "id": "S15m3",
+      "module": "S15m",
+      "title": "UCI Repository",
+      "description": "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan."
+    },
+    {
+      "id": "S15m4",
+      "module": "S15m",
+      "title": "R for Data Science 2e",
+      "description": "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan."
+    },
+    {
+      "id": "A0m0",
+      "module": "A0m",
+      "title": "Accounting Stuff · Dasar",
+      "description": "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo."
+    },
+    {
+      "id": "A0m1",
+      "module": "A0m",
+      "title": "OpenStax · Keuangan bab 1–5",
+      "description": "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo."
+    },
+    {
+      "id": "A0m2",
+      "module": "A0m",
+      "title": "ACCA FA · Latihan",
+      "description": "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo."
+    },
+    {
+      "id": "A1m0",
+      "module": "A1m",
+      "title": "OpenStax · Keuangan bab 1–5",
+      "description": "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas."
+    },
+    {
+      "id": "A1m1",
+      "module": "A1m",
+      "title": "Accounting Stuff · Kanal",
+      "description": "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas."
+    },
+    {
+      "id": "A1m2",
+      "module": "A1m",
+      "title": "Tony Bell · Kuliah",
+      "description": "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas."
+    },
+    {
+      "id": "A1m3",
+      "module": "A1m",
+      "title": "GnuCash",
+      "description": "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas."
+    },
+    {
+      "id": "A2m0",
+      "module": "A2m",
+      "title": "OpenStax · Bab 6–16",
+      "description": "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba."
+    },
+    {
+      "id": "A2m1",
+      "module": "A2m",
+      "title": "Tony Bell · Kuliah",
+      "description": "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba."
+    },
+    {
+      "id": "A3m0",
+      "module": "A3m",
+      "title": "OpenStax · Bab 6–16",
+      "description": "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas."
+    },
+    {
+      "id": "A3m1",
+      "module": "A3m",
+      "title": "Accounting Stuff · Kanal",
+      "description": "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas."
+    },
+    {
+      "id": "A4m0",
+      "module": "A4m",
+      "title": "OpenStax · Manajerial",
+      "description": "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing."
+    },
+    {
+      "id": "A4m1",
+      "module": "A4m",
+      "title": "Manajerial · PDF",
+      "description": "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing."
+    },
+    {
+      "id": "A4m2",
+      "module": "A4m",
+      "title": "ACCA MA · Biaya",
+      "description": "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing."
+    },
+    {
+      "id": "A5m0",
+      "module": "A5m",
+      "title": "OpenStax · Manajerial",
+      "description": "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer."
+    },
+    {
+      "id": "A5m1",
+      "module": "A5m",
+      "title": "ACCA PM · Kinerja",
+      "description": "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer."
+    },
+    {
+      "id": "A5m2",
+      "module": "A5m",
+      "title": "PM · Catatan dan soal",
+      "description": "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer."
+    },
+    {
+      "id": "A6m0",
+      "module": "A6m",
+      "title": "ACCA FR · Pelaporan",
+      "description": "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai."
+    },
+    {
+      "id": "A6m1",
+      "module": "A6m",
+      "title": "FR · Catatan dan soal",
+      "description": "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai."
+    },
+    {
+      "id": "A6m2",
+      "module": "A6m",
+      "title": "FR · Video revisi",
+      "description": "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai."
+    },
+    {
+      "id": "A7m0",
+      "module": "A7m",
+      "title": "ACCA FR · Pelaporan",
+      "description": "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan."
+    },
+    {
+      "id": "A7m1",
+      "module": "A7m",
+      "title": "FR · Catatan dan soal",
+      "description": "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan."
+    },
+    {
+      "id": "A7m2",
+      "module": "A7m",
+      "title": "FR · Video revisi",
+      "description": "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan."
+    },
+    {
+      "id": "A8m0",
+      "module": "A8m",
+      "title": "OpenStax · Finance",
+      "description": "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio."
+    },
+    {
+      "id": "A8m1",
+      "module": "A8m",
+      "title": "ACCA FM · Keuangan",
+      "description": "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio."
+    },
+    {
+      "id": "A8m2",
+      "module": "A8m",
+      "title": "FM · Catatan dan soal",
+      "description": "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio."
+    },
+    {
+      "id": "A8m3",
+      "module": "A8m",
+      "title": "Damodaran · Valuasi",
+      "description": "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio."
+    },
+    {
+      "id": "A9m0",
+      "module": "A9m",
+      "title": "DJP · Edukasi pajak",
+      "description": "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi."
+    },
+    {
+      "id": "A9m1",
+      "module": "A9m",
+      "title": "DJP · Panduan Coretax",
+      "description": "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi."
+    },
+    {
+      "id": "A9m2",
+      "module": "A9m",
+      "title": "DJP · Kanal video",
+      "description": "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi."
+    },
+    {
+      "id": "A10m0",
+      "module": "A10m",
+      "title": "OpenStax · Sistem informasi",
+      "description": "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini."
+    },
+    {
+      "id": "A10m1",
+      "module": "A10m",
+      "title": "ACCA AA · Audit",
+      "description": "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini."
+    },
+    {
+      "id": "A10m2",
+      "module": "A10m",
+      "title": "AA · Catatan dan soal",
+      "description": "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini."
+    },
+    {
+      "id": "A11m0",
+      "module": "A11m",
+      "title": "KSAP · SAP 2025 (PDF)",
+      "description": "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi."
+    },
+    {
+      "id": "A11m1",
+      "module": "A11m",
+      "title": "ACCA SBR · Kasus grup",
+      "description": "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi."
+    },
+    {
+      "id": "A11m2",
+      "module": "A11m",
+      "title": "SBR · Catatan dan soal",
+      "description": "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi."
+    },
+    {
+      "id": "A12m0",
+      "module": "A12m",
+      "title": "ACCA SBR · Kasus grup",
+      "description": "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup."
+    },
+    {
+      "id": "A12m1",
+      "module": "A12m",
+      "title": "SBR · Catatan dan soal",
+      "description": "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup."
+    },
+    {
+      "id": "A12m2",
+      "module": "A12m",
+      "title": "SBR · Arus kas grup",
+      "description": "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup."
+    },
+    {
+      "id": "A13m0",
+      "module": "A13m",
+      "title": "SBR · Catatan dan soal",
+      "description": "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen."
+    },
+    {
+      "id": "A13m1",
+      "module": "A13m",
+      "title": "ACCA SBR · Kasus grup",
+      "description": "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen."
+    },
+    {
+      "id": "A13m2",
+      "module": "A13m",
+      "title": "ACCA AAA · Audit lanjut",
+      "description": "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen."
+    },
+    {
+      "id": "A14m0",
+      "module": "A14m",
+      "title": "IDX · Laporan emiten",
+      "description": "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba."
+    },
+    {
+      "id": "A14m1",
+      "module": "A14m",
+      "title": "Damodaran · Valuasi",
+      "description": "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba."
+    },
+    {
+      "id": "A14m2",
+      "module": "A14m",
+      "title": "LibreOffice Calc",
+      "description": "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba."
+    },
+    {
+      "id": "A14m3",
+      "module": "A14m",
+      "title": "ACCA APM · Kinerja",
+      "description": "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba."
+    },
+    {
+      "id": "A14m4",
+      "module": "A14m",
+      "title": "ACCA AFM · Valuasi",
+      "description": "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba."
+    },
+    {
+      "id": "A15m0",
+      "module": "A15m",
+      "title": "IDX · Laporan emiten",
+      "description": "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru."
+    },
+    {
+      "id": "A15m1",
+      "module": "A15m",
+      "title": "Damodaran · Valuasi",
+      "description": "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru."
+    },
+    {
+      "id": "A15m2",
+      "module": "A15m",
+      "title": "LibreOffice Calc",
+      "description": "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru."
+    },
+    {
+      "id": "A15m3",
+      "module": "A15m",
+      "title": "ACCA SBR · Kasus grup",
+      "description": "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru."
+    },
+    {
+      "id": "C0m0",
+      "module": "C0m",
+      "title": "MIT · Kalkulus I",
+      "description": "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial."
+    },
+    {
+      "id": "C0m1",
+      "module": "C0m",
+      "title": "MIT · Multivariabel",
+      "description": "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial."
+    },
+    {
+      "id": "C0m2",
+      "module": "C0m",
+      "title": "MIT · Gilbert Strang",
+      "description": "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial."
+    },
+    {
+      "id": "C0m3",
+      "module": "C0m",
+      "title": "3Blue1Brown · Kalkulus",
+      "description": "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial."
+    },
+    {
+      "id": "C0m4",
+      "module": "C0m",
+      "title": "Paul’s Math Notes",
+      "description": "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial."
+    },
+    {
+      "id": "C1m0",
+      "module": "C1m",
+      "title": "Engineering Statics",
+      "description": "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung."
+    },
+    {
+      "id": "C1m1",
+      "module": "C1m",
+      "title": "Jeff Hanson",
+      "description": "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung."
+    },
+    {
+      "id": "C1m2",
+      "module": "C1m",
+      "title": "The Efficient Engineer",
+      "description": "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung."
+    },
+    {
+      "id": "C1m3",
+      "module": "C1m",
+      "title": "OpenStax · Fisika I",
+      "description": "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung."
+    },
+    {
+      "id": "C2m0",
+      "module": "C2m",
+      "title": "Engineering Statics",
+      "description": "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas."
+    },
+    {
+      "id": "C2m1",
+      "module": "C2m",
+      "title": "Jeff Hanson",
+      "description": "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas."
+    },
+    {
+      "id": "C2m2",
+      "module": "C2m",
+      "title": "The Efficient Engineer",
+      "description": "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas."
+    },
+    {
+      "id": "C3m0",
+      "module": "C3m",
+      "title": "Strength of Materials",
+      "description": "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk."
+    },
+    {
+      "id": "C3m1",
+      "module": "C3m",
+      "title": "Soal kekuatan bahan",
+      "description": "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk."
+    },
+    {
+      "id": "C3m2",
+      "module": "C3m",
+      "title": "Jeff Hanson",
+      "description": "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk."
+    },
+    {
+      "id": "C3m3",
+      "module": "C3m",
+      "title": "Statika · Diagram interaktif",
+      "description": "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk."
+    },
+    {
+      "id": "C4m0",
+      "module": "C4m",
+      "title": "NPTEL · Surveying",
+      "description": "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan."
+    },
+    {
+      "id": "C4m1",
+      "module": "C4m",
+      "title": "NPTEL · GPS",
+      "description": "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan."
+    },
+    {
+      "id": "C4m2",
+      "module": "C4m",
+      "title": "QGIS · Manual latihan",
+      "description": "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan."
+    },
+    {
+      "id": "C4m3",
+      "module": "C4m",
+      "title": "FreeCAD · Dokumentasi",
+      "description": "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan."
+    },
+    {
+      "id": "C4m4",
+      "module": "C4m",
+      "title": "LibreCAD",
+      "description": "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan."
+    },
+    {
+      "id": "C5m0",
+      "module": "C5m",
+      "title": "Udoeyo · Analisis struktur",
+      "description": "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen."
+    },
+    {
+      "id": "C5m1",
+      "module": "C5m",
+      "title": "StructureFree",
+      "description": "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen."
+    },
+    {
+      "id": "C5m2",
+      "module": "C5m",
+      "title": "Statika · Diagram interaktif",
+      "description": "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen."
+    },
+    {
+      "id": "C6m0",
+      "module": "C6m",
+      "title": "Udoeyo · Analisis struktur",
+      "description": "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana."
+    },
+    {
+      "id": "C6m1",
+      "module": "C6m",
+      "title": "OpenSeesPy",
+      "description": "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana."
+    },
+    {
+      "id": "C6m2",
+      "module": "C6m",
+      "title": "Python",
+      "description": "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana."
+    },
+    {
+      "id": "C6m3",
+      "module": "C6m",
+      "title": "GNU Octave",
+      "description": "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana."
+    },
+    {
+      "id": "C7m0",
+      "module": "C7m",
+      "title": "MIT · Beton",
+      "description": "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat."
+    },
+    {
+      "id": "C7m1",
+      "module": "C7m",
+      "title": "NPTEL · Beton bertulang",
+      "description": "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat."
+    },
+    {
+      "id": "C7m2",
+      "module": "C7m",
+      "title": "IIT · Pengantar beton",
+      "description": "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat."
+    },
+    {
+      "id": "C8m0",
+      "module": "C8m",
+      "title": "NPTEL · Baja",
+      "description": "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las."
+    },
+    {
+      "id": "C8m1",
+      "module": "C8m",
+      "title": "NPTEL · Sambungan",
+      "description": "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las."
+    },
+    {
+      "id": "C8m2",
+      "module": "C8m",
+      "title": "NPTEL · Silabus baja",
+      "description": "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las."
+    },
+    {
+      "id": "C9m0",
+      "module": "C9m",
+      "title": "LibreTexts · Fondasi",
+      "description": "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser."
+    },
+    {
+      "id": "C9m1",
+      "module": "C9m",
+      "title": "MIT · Mekanika tanah",
+      "description": "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser."
+    },
+    {
+      "id": "C9m2",
+      "module": "C9m",
+      "title": "MIT · Catatan tanah",
+      "description": "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser."
+    },
+    {
+      "id": "C10m0",
+      "module": "C10m",
+      "title": "LibreTexts · Fondasi",
+      "description": "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam."
+    },
+    {
+      "id": "C10m1",
+      "module": "C10m",
+      "title": "MIT · Catatan tanah",
+      "description": "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam."
+    },
+    {
+      "id": "C11m0",
+      "module": "C11m",
+      "title": "MIT · Mekanika fluida",
+      "description": "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir."
+    },
+    {
+      "id": "C11m1",
+      "module": "C11m",
+      "title": "MIT · Air tanah",
+      "description": "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir."
+    },
+    {
+      "id": "C11m2",
+      "module": "C11m",
+      "title": "MIT · Sistem air",
+      "description": "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir."
+    },
+    {
+      "id": "C11m3",
+      "module": "C11m",
+      "title": "HEC-RAS",
+      "description": "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir."
+    },
+    {
+      "id": "C11m4",
+      "module": "C11m",
+      "title": "HEC-HMS",
+      "description": "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir."
+    },
+    {
+      "id": "C12m0",
+      "module": "C12m",
+      "title": "IIT Bombay · Transportasi",
+      "description": "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan."
+    },
+    {
+      "id": "C12m1",
+      "module": "C12m",
+      "title": "QGIS · Manual latihan",
+      "description": "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan."
+    },
+    {
+      "id": "C13m0",
+      "module": "C13m",
+      "title": "CMU · Manajemen proyek",
+      "description": "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan."
+    },
+    {
+      "id": "C13m1",
+      "module": "C13m",
+      "title": "ProjectLibre",
+      "description": "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan."
+    },
+    {
+      "id": "C13m2",
+      "module": "C13m",
+      "title": "LibreOffice Calc",
+      "description": "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan."
+    },
+    {
+      "id": "C14m0",
+      "module": "C14m",
+      "title": "MIT · Elemen hingga",
+      "description": "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas."
+    },
+    {
+      "id": "C14m1",
+      "module": "C14m",
+      "title": "OpenSees",
+      "description": "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas."
+    },
+    {
+      "id": "C14m2",
+      "module": "C14m",
+      "title": "CalculiX",
+      "description": "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas."
+    },
+    {
+      "id": "C14m3",
+      "module": "C14m",
+      "title": "Gmsh",
+      "description": "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas."
+    },
+    {
+      "id": "C14m4",
+      "module": "C14m",
+      "title": "OpenSeesPy",
+      "description": "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas."
+    },
+    {
+      "id": "C15m0",
+      "module": "C15m",
+      "title": "QGIS · Manual latihan",
+      "description": "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga."
+    },
+    {
+      "id": "C15m1",
+      "module": "C15m",
+      "title": "FreeCAD · Dokumentasi",
+      "description": "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga."
+    },
+    {
+      "id": "C15m2",
+      "module": "C15m",
+      "title": "HEC-HMS",
+      "description": "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga."
+    },
+    {
+      "id": "C15m3",
+      "module": "C15m",
+      "title": "ProjectLibre",
+      "description": "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga."
+    },
+    {
+      "id": "C15m4",
+      "module": "C15m",
+      "title": "Bonsai · BIM",
+      "description": "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga."
+    }
+  ],
+  "links": [
+    {
+      "id": "S0m0r",
+      "resource": "fb403947bb61d9a55557437443866f90",
+      "lesson": "S0m0"
+    },
+    {
+      "id": "S0m1r",
+      "resource": "17faf7e4fa6652b4ed156022fcdbfa0a",
+      "lesson": "S0m1"
+    },
+    {
+      "id": "S0m2r",
+      "resource": "d2e052c2fff446320f43c9f339fad785",
+      "lesson": "S0m2"
+    },
+    {
+      "id": "S0m3r",
+      "resource": "04a8128e545a204bde5781ee344fc136",
+      "lesson": "S0m3"
+    },
+    {
+      "id": "S1m0r",
+      "resource": "1248ad7a2c3eb60fdaf3138ddb28f1c9",
+      "lesson": "S1m0"
+    },
+    {
+      "id": "S1m1r",
+      "resource": "7078e2f25983548e7be830ec4b873025",
+      "lesson": "S1m1"
+    },
+    {
+      "id": "S1m2r",
+      "resource": "6de93b1ced0b4d4edb8d38fc0948a7d6",
+      "lesson": "S1m2"
+    },
+    {
+      "id": "S1m3r",
+      "resource": "f8b535ecac1bed0cdcfedaf1e4aae17a",
+      "lesson": "S1m3"
+    },
+    {
+      "id": "S2m0r",
+      "resource": "049a7c8a4eb3662d8db118c4b351627a",
+      "lesson": "S2m0"
+    },
+    {
+      "id": "S2m1r",
+      "resource": "7e807fa82f7477963cd1602ece04c5a1",
+      "lesson": "S2m1"
+    },
+    {
+      "id": "S2m2r",
+      "resource": "bc6b3f8248da6904f71fa81030dd944a",
+      "lesson": "S2m2"
+    },
+    {
+      "id": "S3m0r",
+      "resource": "049a7c8a4eb3662d8db118c4b351627a",
+      "lesson": "S3m0"
+    },
+    {
+      "id": "S3m1r",
+      "resource": "7e807fa82f7477963cd1602ece04c5a1",
+      "lesson": "S3m1"
+    },
+    {
+      "id": "S3m2r",
+      "resource": "5326c4cdd02f7d99bcab194c75404a90",
+      "lesson": "S3m2"
+    },
+    {
+      "id": "S4m0r",
+      "resource": "bb39ce54b493af0bbe32b9cec0aa194e",
+      "lesson": "S4m0"
+    },
+    {
+      "id": "S4m1r",
+      "resource": "183200a5c43b580bbf0aa2e7df2375e7",
+      "lesson": "S4m1"
+    },
+    {
+      "id": "S4m2r",
+      "resource": "6979e637326761d4981d1fba2a179e91",
+      "lesson": "S4m2"
+    },
+    {
+      "id": "S5m0r",
+      "resource": "bb39ce54b493af0bbe32b9cec0aa194e",
+      "lesson": "S5m0"
+    },
+    {
+      "id": "S5m1r",
+      "resource": "183200a5c43b580bbf0aa2e7df2375e7",
+      "lesson": "S5m1"
+    },
+    {
+      "id": "S5m2r",
+      "resource": "f8b535ecac1bed0cdcfedaf1e4aae17a",
+      "lesson": "S5m2"
+    },
+    {
+      "id": "S6m0r",
+      "resource": "290cdc09938d7fc149d5cdbe14eed55c",
+      "lesson": "S6m0"
+    },
+    {
+      "id": "S6m1r",
+      "resource": "bb39ce54b493af0bbe32b9cec0aa194e",
+      "lesson": "S6m1"
+    },
+    {
+      "id": "S6m2r",
+      "resource": "f8b535ecac1bed0cdcfedaf1e4aae17a",
+      "lesson": "S6m2"
+    },
+    {
+      "id": "S7m0r",
+      "resource": "60b6cd0bdf3b8ed68a091a848347b1d3",
+      "lesson": "S7m0"
+    },
+    {
+      "id": "S7m1r",
+      "resource": "6a656b67585f5796bb2f8f7518311f67",
+      "lesson": "S7m1"
+    },
+    {
+      "id": "S7m2r",
+      "resource": "6979e637326761d4981d1fba2a179e91",
+      "lesson": "S7m2"
+    },
+    {
+      "id": "S8m0r",
+      "resource": "880e41595e6fb443b63afe9a05fa0a85",
+      "lesson": "S8m0"
+    },
+    {
+      "id": "S8m1r",
+      "resource": "6a656b67585f5796bb2f8f7518311f67",
+      "lesson": "S8m1"
+    },
+    {
+      "id": "S8m2r",
+      "resource": "5d7a25f04c0a34000f7446022483f545",
+      "lesson": "S8m2"
+    },
+    {
+      "id": "S9m0r",
+      "resource": "bb69fceb7efe878eae10e169f98cd6ff",
+      "lesson": "S9m0"
+    },
+    {
+      "id": "S9m1r",
+      "resource": "f8b535ecac1bed0cdcfedaf1e4aae17a",
+      "lesson": "S9m1"
+    },
+    {
+      "id": "S10m0r",
+      "resource": "6942d6118b296a3a329939246391cd18",
+      "lesson": "S10m0"
+    },
+    {
+      "id": "S10m1r",
+      "resource": "6a656b67585f5796bb2f8f7518311f67",
+      "lesson": "S10m1"
+    },
+    {
+      "id": "S10m2r",
+      "resource": "774f157b606ffa652da365660dbb810e",
+      "lesson": "S10m2"
+    },
+    {
+      "id": "S11m0r",
+      "resource": "7be10114272deffabce2640ef00538fd",
+      "lesson": "S11m0"
+    },
+    {
+      "id": "S11m1r",
+      "resource": "724f1fbc192de03e825172ba01143417",
+      "lesson": "S11m1"
+    },
+    {
+      "id": "S11m2r",
+      "resource": "5498d1edd6b58b1c87f4c69eb22b67c8",
+      "lesson": "S11m2"
+    },
+    {
+      "id": "S12m0r",
+      "resource": "7be10114272deffabce2640ef00538fd",
+      "lesson": "S12m0"
+    },
+    {
+      "id": "S12m1r",
+      "resource": "312bc30656edc11bef44722b90b95665",
+      "lesson": "S12m1"
+    },
+    {
+      "id": "S12m2r",
+      "resource": "f94fa51960159082fd522938b31fabad",
+      "lesson": "S12m2"
+    },
+    {
+      "id": "S13m0r",
+      "resource": "6a656b67585f5796bb2f8f7518311f67",
+      "lesson": "S13m0"
+    },
+    {
+      "id": "S13m1r",
+      "resource": "774f157b606ffa652da365660dbb810e",
+      "lesson": "S13m1"
+    },
+    {
+      "id": "S13m2r",
+      "resource": "f94fa51960159082fd522938b31fabad",
+      "lesson": "S13m2"
+    },
+    {
+      "id": "S13m3r",
+      "resource": "2024e0283891350f432ea6ae80a0bd42",
+      "lesson": "S13m3"
+    },
+    {
+      "id": "S13m4r",
+      "resource": "4c3dc1a18f940e96b4e24e6f0b7380d5",
+      "lesson": "S13m4"
+    },
+    {
+      "id": "S14m0r",
+      "resource": "6c3da2b96ebe4e7b50b408ed4fb63699",
+      "lesson": "S14m0"
+    },
+    {
+      "id": "S14m1r",
+      "resource": "40ae1731f4e81937ba54eea9ced78438",
+      "lesson": "S14m1"
+    },
+    {
+      "id": "S14m2r",
+      "resource": "e5813eec872920fa769ddbb4b75ddd0b",
+      "lesson": "S14m2"
+    },
+    {
+      "id": "S14m3r",
+      "resource": "a254a1d92281255dc197ff5dc2619ff0",
+      "lesson": "S14m3"
+    },
+    {
+      "id": "S14m4r",
+      "resource": "2da551545bbd608e497a5cb83e662314",
+      "lesson": "S14m4"
+    },
+    {
+      "id": "S15m0r",
+      "resource": "e5ea329214183a97a60032460b5ecab5",
+      "lesson": "S15m0"
+    },
+    {
+      "id": "S15m1r",
+      "resource": "d180b8a8092ddbfb09ed9aafc68a9560",
+      "lesson": "S15m1"
+    },
+    {
+      "id": "S15m2r",
+      "resource": "ef5a3ded45ac6e918c212bd590a1deff",
+      "lesson": "S15m2"
+    },
+    {
+      "id": "S15m3r",
+      "resource": "e2d113a293315aa5800a52bafca4d9c3",
+      "lesson": "S15m3"
+    },
+    {
+      "id": "S15m4r",
+      "resource": "6de93b1ced0b4d4edb8d38fc0948a7d6",
+      "lesson": "S15m4"
+    },
+    {
+      "id": "A0m0r",
+      "resource": "865c1a13a081b13c3d66f14007803035",
+      "lesson": "A0m0"
+    },
+    {
+      "id": "A0m1r",
+      "resource": "77e48ce4935a5d1c53487a8a4191c95d",
+      "lesson": "A0m1"
+    },
+    {
+      "id": "A0m2r",
+      "resource": "babae2cdc092c312873326fe4c1edbaa",
+      "lesson": "A0m2"
+    },
+    {
+      "id": "A1m0r",
+      "resource": "77e48ce4935a5d1c53487a8a4191c95d",
+      "lesson": "A1m0"
+    },
+    {
+      "id": "A1m1r",
+      "resource": "16ac8e33850b87b301df3420b646084d",
+      "lesson": "A1m1"
+    },
+    {
+      "id": "A1m2r",
+      "resource": "f6b384eb8c335b595316d5b98fd565a1",
+      "lesson": "A1m2"
+    },
+    {
+      "id": "A1m3r",
+      "resource": "367962458247f08f5a7efa7942811b1e",
+      "lesson": "A1m3"
+    },
+    {
+      "id": "A2m0r",
+      "resource": "a14a167b67fb450a8343d94fbf603ccb",
+      "lesson": "A2m0"
+    },
+    {
+      "id": "A2m1r",
+      "resource": "f6b384eb8c335b595316d5b98fd565a1",
+      "lesson": "A2m1"
+    },
+    {
+      "id": "A3m0r",
+      "resource": "a14a167b67fb450a8343d94fbf603ccb",
+      "lesson": "A3m0"
+    },
+    {
+      "id": "A3m1r",
+      "resource": "16ac8e33850b87b301df3420b646084d",
+      "lesson": "A3m1"
+    },
+    {
+      "id": "A4m0r",
+      "resource": "1102cea292a035bcb201eff47b9e5a58",
+      "lesson": "A4m0"
+    },
+    {
+      "id": "A4m1r",
+      "resource": "52a839f6cbc83c21b4d9eb7e57e1157e",
+      "lesson": "A4m1"
+    },
+    {
+      "id": "A4m2r",
+      "resource": "41fad4e9d34107561eb853fc64416ff6",
+      "lesson": "A4m2"
+    },
+    {
+      "id": "A5m0r",
+      "resource": "1102cea292a035bcb201eff47b9e5a58",
+      "lesson": "A5m0"
+    },
+    {
+      "id": "A5m1r",
+      "resource": "634e39b308c201ed36327978bcb6be6d",
+      "lesson": "A5m1"
+    },
+    {
+      "id": "A5m2r",
+      "resource": "10156080400910c5241d1139c1fef2ba",
+      "lesson": "A5m2"
+    },
+    {
+      "id": "A6m0r",
+      "resource": "5956971bc146f1b4445adeed86399e14",
+      "lesson": "A6m0"
+    },
+    {
+      "id": "A6m1r",
+      "resource": "1596a41da7db5a10d84507533c9d1e43",
+      "lesson": "A6m1"
+    },
+    {
+      "id": "A6m2r",
+      "resource": "cc898d5136abe382089b9b8d00b8d8e9",
+      "lesson": "A6m2"
+    },
+    {
+      "id": "A7m0r",
+      "resource": "5956971bc146f1b4445adeed86399e14",
+      "lesson": "A7m0"
+    },
+    {
+      "id": "A7m1r",
+      "resource": "1596a41da7db5a10d84507533c9d1e43",
+      "lesson": "A7m1"
+    },
+    {
+      "id": "A7m2r",
+      "resource": "cc898d5136abe382089b9b8d00b8d8e9",
+      "lesson": "A7m2"
+    },
+    {
+      "id": "A8m0r",
+      "resource": "7ef71f82bf698e49fe91f70461f019f8",
+      "lesson": "A8m0"
+    },
+    {
+      "id": "A8m1r",
+      "resource": "cb1066f00c21f4c3deffd426972a3e5d",
+      "lesson": "A8m1"
+    },
+    {
+      "id": "A8m2r",
+      "resource": "c519d165ff74b65fae2916be88bc928d",
+      "lesson": "A8m2"
+    },
+    {
+      "id": "A8m3r",
+      "resource": "bb798f62e9ae6aa6006a5cd1097cf221",
+      "lesson": "A8m3"
+    },
+    {
+      "id": "A9m0r",
+      "resource": "a5a05be7e0a151fe29a29f5856fbe001",
+      "lesson": "A9m0"
+    },
+    {
+      "id": "A9m1r",
+      "resource": "30b4827df015587b07b91114e2ec3ead",
+      "lesson": "A9m1"
+    },
+    {
+      "id": "A9m2r",
+      "resource": "9781c8c25a9dd95572d502e6ecb6274e",
+      "lesson": "A9m2"
+    },
+    {
+      "id": "A10m0r",
+      "resource": "8603448b5a25552b9f1716bd37911ca0",
+      "lesson": "A10m0"
+    },
+    {
+      "id": "A10m1r",
+      "resource": "e34de0a5df2c5242a597001b692bcd79",
+      "lesson": "A10m1"
+    },
+    {
+      "id": "A10m2r",
+      "resource": "0e7800376a641430645b00d61e5d311a",
+      "lesson": "A10m2"
+    },
+    {
+      "id": "A11m0r",
+      "resource": "ea64256f9edd2d869ffc5cdcf29fca65",
+      "lesson": "A11m0"
+    },
+    {
+      "id": "A11m1r",
+      "resource": "57c042d71ded5760bfb649e93af309f3",
+      "lesson": "A11m1"
+    },
+    {
+      "id": "A11m2r",
+      "resource": "90209308e01df2a59e7c1fe77399dde0",
+      "lesson": "A11m2"
+    },
+    {
+      "id": "A12m0r",
+      "resource": "57c042d71ded5760bfb649e93af309f3",
+      "lesson": "A12m0"
+    },
+    {
+      "id": "A12m1r",
+      "resource": "90209308e01df2a59e7c1fe77399dde0",
+      "lesson": "A12m1"
+    },
+    {
+      "id": "A12m2r",
+      "resource": "7fc9f2f421fef80fb46e330c2a37ae4e",
+      "lesson": "A12m2"
+    },
+    {
+      "id": "A13m0r",
+      "resource": "90209308e01df2a59e7c1fe77399dde0",
+      "lesson": "A13m0"
+    },
+    {
+      "id": "A13m1r",
+      "resource": "57c042d71ded5760bfb649e93af309f3",
+      "lesson": "A13m1"
+    },
+    {
+      "id": "A13m2r",
+      "resource": "ea55dfdbc89be65c4787c8ff8df05b54",
+      "lesson": "A13m2"
+    },
+    {
+      "id": "A14m0r",
+      "resource": "8503d4c7b9d180ac65c8ea3e90c600b1",
+      "lesson": "A14m0"
+    },
+    {
+      "id": "A14m1r",
+      "resource": "bb798f62e9ae6aa6006a5cd1097cf221",
+      "lesson": "A14m1"
+    },
+    {
+      "id": "A14m2r",
+      "resource": "209ccc20159ecb555929d53b0daeb267",
+      "lesson": "A14m2"
+    },
+    {
+      "id": "A14m3r",
+      "resource": "5cb8a933b839aed434d72b15ac844ac6",
+      "lesson": "A14m3"
+    },
+    {
+      "id": "A14m4r",
+      "resource": "ee552a9aaa0c778fd9a2f24b6ece5ef8",
+      "lesson": "A14m4"
+    },
+    {
+      "id": "A15m0r",
+      "resource": "8503d4c7b9d180ac65c8ea3e90c600b1",
+      "lesson": "A15m0"
+    },
+    {
+      "id": "A15m1r",
+      "resource": "bb798f62e9ae6aa6006a5cd1097cf221",
+      "lesson": "A15m1"
+    },
+    {
+      "id": "A15m2r",
+      "resource": "209ccc20159ecb555929d53b0daeb267",
+      "lesson": "A15m2"
+    },
+    {
+      "id": "A15m3r",
+      "resource": "57c042d71ded5760bfb649e93af309f3",
+      "lesson": "A15m3"
+    },
+    {
+      "id": "C0m0r",
+      "resource": "fb403947bb61d9a55557437443866f90",
+      "lesson": "C0m0"
+    },
+    {
+      "id": "C0m1r",
+      "resource": "17faf7e4fa6652b4ed156022fcdbfa0a",
+      "lesson": "C0m1"
+    },
+    {
+      "id": "C0m2r",
+      "resource": "1248ad7a2c3eb60fdaf3138ddb28f1c9",
+      "lesson": "C0m2"
+    },
+    {
+      "id": "C0m3r",
+      "resource": "04a8128e545a204bde5781ee344fc136",
+      "lesson": "C0m3"
+    },
+    {
+      "id": "C0m4r",
+      "resource": "d2e052c2fff446320f43c9f339fad785",
+      "lesson": "C0m4"
+    },
+    {
+      "id": "C1m0r",
+      "resource": "0a22d0ec0cbb8d07b9588a499c9c3810",
+      "lesson": "C1m0"
+    },
+    {
+      "id": "C1m1r",
+      "resource": "3410e63f6129ccb086b9de9daf0f352b",
+      "lesson": "C1m1"
+    },
+    {
+      "id": "C1m2r",
+      "resource": "4208dafba940f3693f274e386c2cfe66",
+      "lesson": "C1m2"
+    },
+    {
+      "id": "C1m3r",
+      "resource": "c2f140190890d52bac8182b613673fe5",
+      "lesson": "C1m3"
+    },
+    {
+      "id": "C2m0r",
+      "resource": "0a22d0ec0cbb8d07b9588a499c9c3810",
+      "lesson": "C2m0"
+    },
+    {
+      "id": "C2m1r",
+      "resource": "3410e63f6129ccb086b9de9daf0f352b",
+      "lesson": "C2m1"
+    },
+    {
+      "id": "C2m2r",
+      "resource": "4208dafba940f3693f274e386c2cfe66",
+      "lesson": "C2m2"
+    },
+    {
+      "id": "C3m0r",
+      "resource": "60a73205b850207fd645f392474512a4",
+      "lesson": "C3m0"
+    },
+    {
+      "id": "C3m1r",
+      "resource": "7e1c99b6bcd38d145aef7c43e3f1e73c",
+      "lesson": "C3m1"
+    },
+    {
+      "id": "C3m2r",
+      "resource": "3410e63f6129ccb086b9de9daf0f352b",
+      "lesson": "C3m2"
+    },
+    {
+      "id": "C3m3r",
+      "resource": "c0406b655d0abca89ebb56b0fadd8939",
+      "lesson": "C3m3"
+    },
+    {
+      "id": "C4m0r",
+      "resource": "eaa70b44b015a0de129c43293ccc257a",
+      "lesson": "C4m0"
+    },
+    {
+      "id": "C4m1r",
+      "resource": "eec4798d5cf89329e9c29d53162cb146",
+      "lesson": "C4m1"
+    },
+    {
+      "id": "C4m2r",
+      "resource": "84eb9970adfba42764ca7b20bf3fa3f8",
+      "lesson": "C4m2"
+    },
+    {
+      "id": "C4m3r",
+      "resource": "c46ed0aa1953bd6bc250f3f2e7a9137f",
+      "lesson": "C4m3"
+    },
+    {
+      "id": "C4m4r",
+      "resource": "49d71703f7eabd8546f4f7109a93887d",
+      "lesson": "C4m4"
+    },
+    {
+      "id": "C5m0r",
+      "resource": "7fc9dc550a09956ba6362256af4a349d",
+      "lesson": "C5m0"
+    },
+    {
+      "id": "C5m1r",
+      "resource": "eadce6d8b3b908a0ffeae2b5f8681d3e",
+      "lesson": "C5m1"
+    },
+    {
+      "id": "C5m2r",
+      "resource": "c0406b655d0abca89ebb56b0fadd8939",
+      "lesson": "C5m2"
+    },
+    {
+      "id": "C6m0r",
+      "resource": "7fc9dc550a09956ba6362256af4a349d",
+      "lesson": "C6m0"
+    },
+    {
+      "id": "C6m1r",
+      "resource": "e35edf7b7ea1c39ead8491a8ec65bf62",
+      "lesson": "C6m1"
+    },
+    {
+      "id": "C6m2r",
+      "resource": "6bd7e4a1b937bdf1c5f65d1312a4ee9f",
+      "lesson": "C6m2"
+    },
+    {
+      "id": "C6m3r",
+      "resource": "3a3fb811810d42e399aba2f3664fd4fa",
+      "lesson": "C6m3"
+    },
+    {
+      "id": "C7m0r",
+      "resource": "cce278ca54a2e943780418bbdc2fccf7",
+      "lesson": "C7m0"
+    },
+    {
+      "id": "C7m1r",
+      "resource": "a4c56690dfe0b225684507f01b3d7c5b",
+      "lesson": "C7m1"
+    },
+    {
+      "id": "C7m2r",
+      "resource": "9e65fcd91c58b0acfd173806eea11b88",
+      "lesson": "C7m2"
+    },
+    {
+      "id": "C8m0r",
+      "resource": "18c1751be1ab690b62b5cdb22d859132",
+      "lesson": "C8m0"
+    },
+    {
+      "id": "C8m1r",
+      "resource": "8787dc3c7f820e4503e4df527d0aa7fe",
+      "lesson": "C8m1"
+    },
+    {
+      "id": "C8m2r",
+      "resource": "3aea47410df02ac6e840175d9dccbaa3",
+      "lesson": "C8m2"
+    },
+    {
+      "id": "C9m0r",
+      "resource": "a704fabc3b79da34d31869788720a416",
+      "lesson": "C9m0"
+    },
+    {
+      "id": "C9m1r",
+      "resource": "66c943f7a72302a50b02bc3fe9ed0689",
+      "lesson": "C9m1"
+    },
+    {
+      "id": "C9m2r",
+      "resource": "b765b1f73e8d5afbf271c9850480eb49",
+      "lesson": "C9m2"
+    },
+    {
+      "id": "C10m0r",
+      "resource": "a704fabc3b79da34d31869788720a416",
+      "lesson": "C10m0"
+    },
+    {
+      "id": "C10m1r",
+      "resource": "b765b1f73e8d5afbf271c9850480eb49",
+      "lesson": "C10m1"
+    },
+    {
+      "id": "C11m0r",
+      "resource": "f854ced01b4fe62802714775f09e8a19",
+      "lesson": "C11m0"
+    },
+    {
+      "id": "C11m1r",
+      "resource": "090befeaaecd9467ea3a8831c6c5d9b1",
+      "lesson": "C11m1"
+    },
+    {
+      "id": "C11m2r",
+      "resource": "c8e8215b2dca0abeebb0da659da07742",
+      "lesson": "C11m2"
+    },
+    {
+      "id": "C11m3r",
+      "resource": "709d138535d9ee81ec229a9607d2cebc",
+      "lesson": "C11m3"
+    },
+    {
+      "id": "C11m4r",
+      "resource": "9bc1718554e4b52d122dc2295207de70",
+      "lesson": "C11m4"
+    },
+    {
+      "id": "C12m0r",
+      "resource": "f0ab98bc1c3336b3efcd9b1d1a5b719b",
+      "lesson": "C12m0"
+    },
+    {
+      "id": "C12m1r",
+      "resource": "84eb9970adfba42764ca7b20bf3fa3f8",
+      "lesson": "C12m1"
+    },
+    {
+      "id": "C13m0r",
+      "resource": "333d6ecdeeffc5dda4e5605721b2bef8",
+      "lesson": "C13m0"
+    },
+    {
+      "id": "C13m1r",
+      "resource": "02716984c74867ae9bae38c3b363e42f",
+      "lesson": "C13m1"
+    },
+    {
+      "id": "C13m2r",
+      "resource": "209ccc20159ecb555929d53b0daeb267",
+      "lesson": "C13m2"
+    },
+    {
+      "id": "C14m0r",
+      "resource": "4cfbd3f0e01ecd0506c09ea37ba45225",
+      "lesson": "C14m0"
+    },
+    {
+      "id": "C14m1r",
+      "resource": "9f7abb525a5815d5af0622d938c90647",
+      "lesson": "C14m1"
+    },
+    {
+      "id": "C14m2r",
+      "resource": "10b661d943af87d4517aa3f0cf2faf0f",
+      "lesson": "C14m2"
+    },
+    {
+      "id": "C14m3r",
+      "resource": "88a678fbe9ad2be1972f513d5d6c2c83",
+      "lesson": "C14m3"
+    },
+    {
+      "id": "C14m4r",
+      "resource": "e35edf7b7ea1c39ead8491a8ec65bf62",
+      "lesson": "C14m4"
+    },
+    {
+      "id": "C15m0r",
+      "resource": "84eb9970adfba42764ca7b20bf3fa3f8",
+      "lesson": "C15m0"
+    },
+    {
+      "id": "C15m1r",
+      "resource": "c46ed0aa1953bd6bc250f3f2e7a9137f",
+      "lesson": "C15m1"
+    },
+    {
+      "id": "C15m2r",
+      "resource": "9bc1718554e4b52d122dc2295207de70",
+      "lesson": "C15m2"
+    },
+    {
+      "id": "C15m3r",
+      "resource": "02716984c74867ae9bae38c3b363e42f",
+      "lesson": "C15m3"
+    },
+    {
+      "id": "C15m4r",
+      "resource": "d524b0358c5c5831fe51f6a4f9e216d5",
+      "lesson": "C15m4"
+    }
+  ],
+  "progress": [],
+  "assessments": [
+    {
+      "id": "S0Kuis bab",
+      "course": "S0",
+      "title": "Kuis bab · Kalkulus",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pelajari fungsi, limit, turunan, integral, deret Taylor, turunan parsial, integral lipat dan optimasi berkendala Lagrange.",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+      "sources": [],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S0Tes mingguan",
+      "course": "S0",
+      "title": "Tes mingguan · Kalkulus",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Selesaikan enam soal, termasuk satu optimasi dan satu integral untuk normalisasi densitas.",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+      "sources": [],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S1Kuis bab",
+      "course": "S1",
+      "title": "Kuis bab · Aljabar linear dan R",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Kerjakan ruang vektor, invers, rank, determinan, ortogonalitas, eigen, SVD dan kuadrat terkecil. Impor, bersihkan dan visualisasikan data.",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S1Tes mingguan",
+      "course": "S1",
+      "title": "Tes mingguan · Aljabar linear dan R",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Reproduksi solusi kuadrat terkecil di R dan periksa residual. Buat grafik ringkasan.",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S2Kuis bab",
+      "course": "S2",
+      "title": "Kuis bab · Peluang dasar",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pelajari himpunan, kombinatorika, peluang bersyarat, independensi, teorema Bayes, variabel acak, PMF, PDF dan CDF.",
+      "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+      "sources": [
+        "https://stat110.hsites.harvard.edu/handouts"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S2Tes mingguan",
+      "course": "S2",
+      "title": "Tes mingguan · Peluang dasar",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Kerjakan kasus Bayes dan bangun CDF dari PMF. Pilih kuliah Harvard 1–17 sesuai topik.",
+      "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+      "sources": [
+        "https://stat110.hsites.harvard.edu/handouts"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S3Kuis bab",
+      "course": "S3",
+      "title": "Kuis bab · Distribusi dan limit",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Bandingkan Bernoulli, binomial, Poisson, normal, gamma dan beta. Hitung ekspektasi, varians, kovarians, MGF dan distribusi bersama.",
+      "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S3Tes mingguan",
+      "course": "S3",
+      "title": "Tes mingguan · Distribusi dan limit",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Simulasikan 100.000 ulangan untuk LLN dan CLT. Jelaskan beda distribusi data dan rata-rata.",
+      "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S3Ujian kumulatif",
+      "course": "S3",
+      "title": "Ujian kumulatif · Distribusi dan limit",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S4Kuis bab",
+      "course": "S4",
+      "title": "Kuis bab · Estimasi titik",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Bedakan populasi, sampel dan distribusi sampling. Turunkan metode momen, likelihood dan MLE. Tinjau bias dan konsistensi.",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "sources": [
+        "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/pages/assignments/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S4Tes mingguan",
+      "course": "S4",
+      "title": "Tes mingguan · Estimasi titik",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Turunkan MLE Bernoulli, Poisson dan normal. Uji bias pada tiga ukuran sampel.",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "sources": [
+        "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/pages/assignments/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S5Kuis bab",
+      "course": "S5",
+      "title": "Kuis bab · Inferensi",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pelajari efisiensi, kecukupan, informasi Fisher, interval kepercayaan, bootstrap, hipotesis nol, nilai p, kesalahan tipe I/II dan power.",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S5Tes mingguan",
+      "course": "S5",
+      "title": "Tes mingguan · Inferensi",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan cakupan interval teoritis dan bootstrap pada data simulasi.",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S6Kuis bab",
+      "course": "S6",
+      "title": "Kuis bab · Pengujian dan sampling",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pilih uji Z, t, chi-kuadrat, F, rasio likelihood atau nonparametrik. Bandingkan sampel acak, berstrata dan klaster.",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "sources": [
+        "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S6Tes mingguan",
+      "course": "S6",
+      "title": "Tes mingguan · Pengujian dan sampling",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Rancang survei, tentukan pembobotan dan jelaskan pilihan uji untuk tiga skenario.",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "sources": [
+        "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S7Kuis bab",
+      "course": "S7",
+      "title": "Kuis bab · Regresi linear",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Turunkan OLS sederhana dan berganda. Periksa asumsi Gauss-Markov, residual, interaksi, VIF, heteroskedastisitas dan autokorelasi.",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S7Tes mingguan",
+      "course": "S7",
+      "title": "Tes mingguan · Regresi linear",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Laporkan koefisien beserta interval, diagnosis dan satu perbaikan. Hindari klaim kausal tanpa desain yang sesuai.",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S7Ujian kumulatif",
+      "course": "S7",
+      "title": "Ujian kumulatif · Regresi linear",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S8Kuis bab",
+      "course": "S8",
+      "title": "Kuis bab · Model linear umum",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Hubungkan fungsi taut, likelihood, regresi logistik, Poisson dan seleksi model. Kenali overdispersi.",
+      "url": "https://online.stat.psu.edu/stat504/index",
+      "sources": [
+        "https://www.bayesrulesbook.com/chapter-13"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S8Tes mingguan",
+      "course": "S8",
+      "title": "Tes mingguan · Model linear umum",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Modelkan kejadian biner dan data hitung. Interpretasikan odds ratio dan rasio laju.",
+      "url": "https://online.stat.psu.edu/stat504/index",
+      "sources": [
+        "https://www.bayesrulesbook.com/chapter-13"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S9Kuis bab",
+      "course": "S9",
+      "title": "Kuis bab · Eksperimen",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pelajari randomisasi, blok, desain faktorial, ANOVA, ANCOVA, interaksi dan perbandingan kelompok.",
+      "url": "https://online.stat.psu.edu/stat503/",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S9Tes mingguan",
+      "course": "S9",
+      "title": "Tes mingguan · Eksperimen",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Rancang eksperimen dua faktor. Tetapkan unit eksperimen dan jelaskan hasil interaksi.",
+      "url": "https://online.stat.psu.edu/stat503/",
+      "sources": [
+        "https://www.khanacademy.org/math/statistics-probability"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S10Kuis bab",
+      "course": "S10",
+      "title": "Kuis bab · Multivariat",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Kenali normal multivariat dan MANOVA. Bandingkan PCA, analisis faktor, diskriminan dan clustering.",
+      "url": "https://online.stat.psu.edu/stat505/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S10Tes mingguan",
+      "course": "S10",
+      "title": "Tes mingguan · Multivariat",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Terapkan PCA dan clustering pada data yang sama. Uji pengaruh standardisasi.",
+      "url": "https://online.stat.psu.edu/stat505/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S11Kuis bab",
+      "course": "S11",
+      "title": "Kuis bab · Deret waktu",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Periksa stasioneritas, ACF, PACF, white noise, random walk, AR, MA, ARMA, ARIMA dan pola musiman.",
+      "url": "https://otexts.com/fpp3/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S11Tes mingguan",
+      "course": "S11",
+      "title": "Tes mingguan · Deret waktu",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan ARIMA dan ramalan naif pada periode uji. Periksa autokorelasi residual.",
+      "url": "https://otexts.com/fpp3/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S11Ujian kumulatif",
+      "course": "S11",
+      "title": "Ujian kumulatif · Deret waktu",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://otexts.com/fpp3/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S12Kuis bab",
+      "course": "S12",
+      "title": "Kuis bab · Peramalan dan Bayes",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Gunakan pemulusan eksponensial, regresi dinamis dan validasi bergulir. Hubungkan prior konjugat, likelihood dan posterior.",
+      "url": "https://otexts.com/fpp3/",
+      "sources": [
+        "https://www.bayesrulesbook.com/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S12Tes mingguan",
+      "course": "S12",
+      "title": "Tes mingguan · Peramalan dan Bayes",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Catat galat setiap jendela dan tunjukkan perubahan posterior setelah data baru masuk.",
+      "url": "https://otexts.com/fpp3/",
+      "sources": [
+        "https://www.bayesrulesbook.com/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S13Kuis bab",
+      "course": "S13",
+      "title": "Kuis bab · Bayes dan pembelajaran mesin",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pelajari MCMC, model hierarkis, bias-varians, validasi silang, ridge, LASSO, pohon, random forest, boosting dan SVM.",
+      "url": "https://www.bayesrulesbook.com/",
+      "sources": [
+        "https://www.statlearning.com/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S13Tes mingguan",
+      "course": "S13",
+      "title": "Tes mingguan · Bayes dan pembelajaran mesin",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan tiga model dengan lipatan identik. Cek diagnostik rantai pada satu model Bayesian.",
+      "url": "https://www.bayesrulesbook.com/",
+      "sources": [
+        "https://www.statlearning.com/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S14Kuis bab",
+      "course": "S14",
+      "title": "Kuis bab · Spesialisasi dan desain riset",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pilih satu jalur untuk pendalaman. Opsi mencakup Markov dan Poisson, survival, inferensi kausal, Monte Carlo atau regularisasi dimensi tinggi.",
+      "url": "https://hastie.su.domains/ElemStatLearn/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S14Tes mingguan",
+      "course": "S14",
+      "title": "Tes mingguan · Spesialisasi dan desain riset",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Rumuskan pertanyaan dan hipotesis, tinjau literatur, pilih data, kunci periode uji dan rencana analisis.",
+      "url": "https://hastie.su.domains/ElemStatLearn/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "S15Kuis bab",
+      "course": "S15",
+      "title": "Kuis bab · Riset dan ujian akhir",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Bersihkan data, lakukan eksplorasi, bentuk fitur, estimasi model, periksa asumsi, validasi di luar sampel dan uji ketahanan.",
+      "url": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+      "sources": [
+        "https://gate2026.iitg.ac.in/question-paper-pattern.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "S15Tes mingguan",
+      "course": "S15",
+      "title": "Tes mingguan · Riset dan ujian akhir",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Serahkan artikel ringkas dan kode yang dapat dijalankan ulang. Pertahankan interpretasi dan batas generalisasi.",
+      "url": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+      "sources": [
+        "https://gate2026.iitg.ac.in/question-paper-pattern.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "S15Ujian kumulatif",
+      "course": "S15",
+      "title": "Ujian kumulatif · Riset dan ujian akhir",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+      "sources": [
+        "https://gate2026.iitg.ac.in/question-paper-pattern.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "A0Kuis bab",
+      "course": "A0",
+      "title": "Kuis bab · Akun dan persamaan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Bedakan aset, liabilitas dan ekuitas. Catat debit dan kredit, pindahkan jurnal ke buku besar dan periksa saldo.",
+      "url": "https://opentuition.com/acca/fa/",
+      "sources": [
+        "https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A0Tes mingguan",
+      "course": "A0",
+      "title": "Tes mingguan · Akun dan persamaan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Susun jurnal 20 transaksi dan telusuri satu selisih ke bukti asal.",
+      "url": "https://opentuition.com/acca/fa/",
+      "sources": [
+        "https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A1Kuis bab",
+      "course": "A1",
+      "title": "Kuis bab · Penutupan periode",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Kerjakan basis akrual, penyesuaian, neraca saldo, jurnal penutup dan laporan perubahan ekuitas.",
+      "url": "https://opentuition.com/acca/fa/",
+      "sources": [
+        "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A1Tes mingguan",
+      "course": "A1",
+      "title": "Tes mingguan · Penutupan periode",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Lengkapi siklus 50 transaksi termasuk beban terutang dan pendapatan diterima di muka.",
+      "url": "https://opentuition.com/acca/fa/",
+      "sources": [
+        "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A2Kuis bab",
+      "course": "A2",
+      "title": "Kuis bab · Kas dan persediaan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Rekonsiliasi bank, estimasi piutang tak tertagih, FIFO dan rata-rata tertimbang. Jelaskan dampaknya pada laba.",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-multiple-choice",
+      "sources": [
+        "https://opentuition.com/acca/fa/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A2Tes mingguan",
+      "course": "A2",
+      "title": "Tes mingguan · Kas dan persediaan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Cocokkan saldo kas dan hitung HPP dengan dua metode dari data yang sama.",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-multiple-choice",
+      "sources": [
+        "https://opentuition.com/acca/fa/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A3Kuis bab",
+      "course": "A3",
+      "title": "Kuis bab · Aset dan laporan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Hitung depresiasi dan nilai buku. Hubungkan kewajiban, ekuitas, laba rugi, posisi keuangan dan arus kas.",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-multiple-choice",
+      "sources": [
+        "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A3Tes mingguan",
+      "course": "A3",
+      "title": "Tes mingguan · Aset dan laporan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Serahkan empat laporan yang konsisten dan rekonsiliasi kas akhir.",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-multiple-choice",
+      "sources": [
+        "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A3Ujian kumulatif",
+      "course": "A3",
+      "title": "Ujian kumulatif · Aset dan laporan",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-multiple-choice",
+      "sources": [
+        "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A4Kuis bab",
+      "course": "A4",
+      "title": "Kuis bab · Biaya produksi",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pisahkan biaya langsung dan overhead. Bandingkan pesanan, proses, ABC, absorption dan variable costing.",
+      "url": "https://opentuition.com/acca/ma/",
+      "sources": [
+        "https://openstax.org/books/principles-managerial-accounting/pages/preface"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A4Tes mingguan",
+      "course": "A4",
+      "title": "Tes mingguan · Biaya produksi",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Hitung biaya per unit dua produk dan jelaskan perbedaan alokasi.",
+      "url": "https://opentuition.com/acca/ma/",
+      "sources": [
+        "https://openstax.org/books/principles-managerial-accounting/pages/preface"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A5Kuis bab",
+      "course": "A5",
+      "title": "Kuis bab · Anggaran dan keputusan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Gunakan CVP, titik impas, anggaran induk dan fleksibel, biaya standar, varians, biaya relevan dan harga transfer.",
+      "url": "https://opentuition.com/acca/pm/",
+      "sources": [
+        "https://opentuition.com/acca/pm/notes/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A5Tes mingguan",
+      "course": "A5",
+      "title": "Tes mingguan · Anggaran dan keputusan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Buat anggaran tahunan dan memo produksi sendiri atau beli berdasarkan biaya relevan.",
+      "url": "https://opentuition.com/acca/pm/",
+      "sources": [
+        "https://opentuition.com/acca/pm/notes/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A6Kuis bab",
+      "course": "A6",
+      "title": "Kuis bab · Pengakuan dan pengukuran",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Terapkan kerangka IFRS pada pendapatan, persediaan, aset tetap dan takberwujud. Uji penurunan nilai.",
+      "url": "https://opentuition.com/acca/fr/practice/section-c/",
+      "sources": [
+        "https://opentuition.com/acca/fr/notes/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A6Tes mingguan",
+      "course": "A6",
+      "title": "Tes mingguan · Pengakuan dan pengukuran",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Susun jurnal dan memo kebijakan untuk kontrak penjualan dan satu aset yang turun nilai.",
+      "url": "https://opentuition.com/acca/fr/practice/section-c/",
+      "sources": [
+        "https://opentuition.com/acca/fr/notes/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A7Kuis bab",
+      "course": "A7",
+      "title": "Kuis bab · Pelaporan keuangan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Telusuri perubahan estimasi, nilai wajar, provisi dan kontinjensi. Bedakan pengakuan dari pengungkapan.",
+      "url": "https://opentuition.com/acca/fr/mock/full/",
+      "sources": [],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A7Tes mingguan",
+      "course": "A7",
+      "title": "Tes mingguan · Pelaporan keuangan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Koreksi laporan kasus baru dan jelaskan pengaruh setiap koreksi pada laba.",
+      "url": "https://opentuition.com/acca/fr/mock/full/",
+      "sources": [],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A7Ujian kumulatif",
+      "course": "A7",
+      "title": "Ujian kumulatif · Pelaporan keuangan",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://opentuition.com/acca/fr/mock/full/",
+      "sources": [],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A8Kuis bab",
+      "course": "A8",
+      "title": "Kuis bab · Keuangan perusahaan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Hitung nilai waktu uang, NPV, IRR, WACC dan kebutuhan modal kerja. Bandingkan struktur modal dan rasio.",
+      "url": "https://opentuition.com/acca/fm/",
+      "sources": [
+        "https://opentuition.com/acca/fm/notes/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A8Tes mingguan",
+      "course": "A8",
+      "title": "Tes mingguan · Keuangan perusahaan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan dua proyek, uji sensitivitas arus kas dan pertahankan pilihan investasi.",
+      "url": "https://opentuition.com/acca/fm/",
+      "sources": [
+        "https://opentuition.com/acca/fm/notes/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A9Kuis bab",
+      "course": "A9",
+      "title": "Kuis bab · Pajak Indonesia",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Petakan PPh 21, 22, 23, 25, 29, PPh badan dan PPN. Catat periode aturan yang dipakai untuk kasus simulasi.",
+      "url": "https://www.pajak.go.id/id/coretaxpedia/buku-panduan-coretax-djp",
+      "sources": [
+        "https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/729-materi-edukasi"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A9Tes mingguan",
+      "course": "A9",
+      "title": "Tes mingguan · Pajak Indonesia",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Buat rekonsiliasi fiskal dan cocokkan pajak terutang dengan kredit pajak.",
+      "url": "https://www.pajak.go.id/id/coretaxpedia/buku-panduan-coretax-djp",
+      "sources": [
+        "https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/729-materi-edukasi"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A10Kuis bab",
+      "course": "A10",
+      "title": "Kuis bab · Audit dan sistem informasi",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Petakan siklus transaksi, kontrol internal, risiko fraud, materialitas, sampling, bukti, uji substantif, etika dan opini.",
+      "url": "https://opentuition.com/acca/aa/",
+      "sources": [
+        "https://openstax.org/books/principles-financial-accounting/pages/7-why-it-matters"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A10Tes mingguan",
+      "course": "A10",
+      "title": "Tes mingguan · Audit dan sistem informasi",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Buat kertas kerja audit piutang dengan risiko, sampel, prosedur dan kesimpulan.",
+      "url": "https://opentuition.com/acca/aa/",
+      "sources": [
+        "https://openstax.org/books/principles-financial-accounting/pages/7-why-it-matters"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A11Kuis bab",
+      "course": "A11",
+      "title": "Kuis bab · Sektor publik dan grup",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Baca SAP untuk pelaporan pemerintah. Pada kasus terpisah, hitung akuisisi, goodwill, kepentingan nonpengendali dan eliminasi.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://opentuition.com/acca/fr/practice/section-c/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A11Tes mingguan",
+      "course": "A11",
+      "title": "Tes mingguan · Sektor publik dan grup",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Serahkan ringkasan SAP serta lembar konsolidasi induk dan anak.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://opentuition.com/acca/fr/practice/section-c/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A11Ujian kumulatif",
+      "course": "A11",
+      "title": "Ujian kumulatif · Sektor publik dan grup",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://opentuition.com/acca/fr/practice/section-c/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A12Kuis bab",
+      "course": "A12",
+      "title": "Kuis bab · Konsolidasi lanjutan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Gabungkan arus kas grup, entitas asosiasi, pengaturan bersama dan translasi valuta asing. Periksa laba intra-grup.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://opentuition.com/acca/sbr/notes/sbr-7-group-statement-of-cash-flows/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A12Tes mingguan",
+      "course": "A12",
+      "title": "Tes mingguan · Konsolidasi lanjutan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Rekonsiliasi arus kas grup dan jelaskan asal setiap eliminasi.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://opentuition.com/acca/sbr/notes/sbr-7-group-statement-of-cash-flows/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A13Kuis bab",
+      "course": "A13",
+      "title": "Kuis bab · Pelaporan kompleks",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Analisis instrumen keuangan, kerugian kredit ekspektasian, pajak tangguhan, sewa, imbalan kerja, EPS dan segmen.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://opentuition.com/acca/aaa/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A13Tes mingguan",
+      "course": "A13",
+      "title": "Tes mingguan · Pelaporan kompleks",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Buat memo perlakuan dua transaksi kompleks serta hitung EPS setelah koreksi.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://opentuition.com/acca/aaa/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A14Kuis bab",
+      "course": "A14",
+      "title": "Kuis bab · Kinerja dan valuasi",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Hubungkan EVA, balanced scorecard, risiko audit dan valuasi. Ambil laporan lima tahun satu emiten dan cek kualitas laba.",
+      "url": "https://opentuition.com/acca/apm/",
+      "sources": [
+        "https://opentuition.com/acca/afm/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A14Tes mingguan",
+      "course": "A14",
+      "title": "Tes mingguan · Kinerja dan valuasi",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bangun model historis tiga laporan. Catat sumber setiap angka dan tiga risiko utama.",
+      "url": "https://opentuition.com/acca/apm/",
+      "sources": [
+        "https://opentuition.com/acca/afm/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "A15Kuis bab",
+      "course": "A15",
+      "title": "Kuis bab · Proyek dan ujian akhir",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Proyeksikan lima tahun, uji skenario dan valuasi, lalu pertahankan asumsi di hadapan penguji. Pilih kasus SBR baru.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://www.accaglobal.com/sg/en/student/exam-support-resources/professional-exams-study-resources/cbe-platform-support.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "A15Tes mingguan",
+      "course": "A15",
+      "title": "Tes mingguan · Proyek dan ujian akhir",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Kumpulkan model, memo investasi, ringkasan audit dan presentasi lima slide.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://www.accaglobal.com/sg/en/student/exam-support-resources/professional-exams-study-resources/cbe-platform-support.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "A15Ujian kumulatif",
+      "course": "A15",
+      "title": "Ujian kumulatif · Proyek dan ujian akhir",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://opentuition.com/acca/sbr/",
+      "sources": [
+        "https://www.accaglobal.com/sg/en/student/exam-support-resources/professional-exams-study-resources/cbe-platform-support.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "C0Kuis bab",
+      "course": "C0",
+      "title": "Kuis bab · Matematika rekayasa",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Ulangi aljabar, trigonometri, limit, turunan dan integral. Gunakan matriks untuk sistem linear dan kenali persamaan diferensial.",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+      "sources": [
+        "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C0Tes mingguan",
+      "course": "C0",
+      "title": "Tes mingguan · Matematika rekayasa",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Selesaikan enam soal kalkulus dan dua sistem persamaan. Periksa dengan substitusi.",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+      "sources": [
+        "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C1Kuis bab",
+      "course": "C1",
+      "title": "Kuis bab · Fisika dan vektor",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Uraikan gaya, hukum Newton, resultan, momen dan kopel. Tetapkan sumbu, satuan dan tanda sebelum menghitung.",
+      "url": "https://engineeringstatics.org/",
+      "sources": [
+        "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C1Tes mingguan",
+      "course": "C1",
+      "title": "Tes mingguan · Fisika dan vektor",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Gambar delapan diagram benda bebas dan periksa arah serta satuan setiap gaya.",
+      "url": "https://engineeringstatics.org/",
+      "sources": [
+        "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C2Kuis bab",
+      "course": "C2",
+      "title": "Kuis bab · Statika",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Hitung reaksi tumpuan, beban terbagi, rangka batang, portal, titik berat dan momen inersia luas.",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/",
+      "sources": [
+        "https://engineeringstatics.org/Chapter_08-geogebra-interactives.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C2Tes mingguan",
+      "course": "C2",
+      "title": "Tes mingguan · Statika",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Selesaikan 20 soal keseimbangan termasuk dua rangka. Uji jumlah gaya dan momen.",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/",
+      "sources": [
+        "https://engineeringstatics.org/Chapter_08-geogebra-interactives.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C3Kuis bab",
+      "course": "C3",
+      "title": "Kuis bab · Kekuatan bahan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Hubungkan tegangan, regangan, elastisitas, deformasi aksial, torsi, lentur, geser, lendutan, lingkaran Mohr dan tekuk.",
+      "url": "https://ocw.mit.edu/courses/1-033-mechanics-of-material-systems-an-energy-approach-fall-2003/pages/exams/",
+      "sources": [
+        "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C3Tes mingguan",
+      "course": "C3",
+      "title": "Tes mingguan · Kekuatan bahan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Lengkapi 20 soal mekanika tambahan dan bandingkan dua diagram gaya dalam.",
+      "url": "https://ocw.mit.edu/courses/1-033-mechanics-of-material-systems-an-energy-approach-fall-2003/pages/exams/",
+      "sources": [
+        "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C3Ujian kumulatif",
+      "course": "C3",
+      "title": "Ujian kumulatif · Kekuatan bahan",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://ocw.mit.edu/courses/1-033-mechanics-of-material-systems-an-energy-approach-fall-2003/pages/exams/",
+      "sources": [
+        "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C4Kuis bab",
+      "course": "C4",
+      "title": "Kuis bab · Pengukuran dan gambar",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Olah elevasi, sipat datar, poligon, koordinat dan kontur. Gambar potongan dan hitung volume galian serta timbunan.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C4Tes mingguan",
+      "course": "C4",
+      "title": "Tes mingguan · Pengukuran dan gambar",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Serahkan peta, profil memanjang dan tabel volume dari titik simulasi. Laporkan galat penutup.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C5Kuis bab",
+      "course": "C5",
+      "title": "Kuis bab · Analisis struktur dasar",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Bedakan struktur statis tertentu dan tak tentu. Hitung rangka, garis pengaruh, diagram geser dan momen.",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/",
+      "sources": [
+        "https://gate2026.iitg.ac.in/download.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C5Tes mingguan",
+      "course": "C5",
+      "title": "Tes mingguan · Analisis struktur dasar",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Analisis dua balok dengan beban berbeda dan cek diagram terhadap reaksi.",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/",
+      "sources": [
+        "https://gate2026.iitg.ac.in/download.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C6Kuis bab",
+      "course": "C6",
+      "title": "Kuis bab · Analisis struktur lanjut",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Gunakan kerja virtual, slope-deflection, distribusi momen dan matriks kekakuan pada model portal sederhana.",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/",
+      "sources": [
+        "https://gate2026.iitg.ac.in/QPs-answer-keys.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C6Tes mingguan",
+      "course": "C6",
+      "title": "Tes mingguan · Analisis struktur lanjut",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan perpindahan dari dua metode. Jelaskan pengaruh kondisi batas.",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/",
+      "sources": [
+        "https://gate2026.iitg.ac.in/QPs-answer-keys.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C7Kuis bab",
+      "course": "C7",
+      "title": "Kuis bab · Material dan beton",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pelajari semen, agregat, perilaku baja tulangan dan beton. Telaah lentur, geser, retak dan lendutan pada balok serta pelat.",
+      "url": "https://ocw.mit.edu/courses/1-054-mechanics-and-design-of-concrete-structures-spring-2004/pages/assignments/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C7Tes mingguan",
+      "course": "C7",
+      "title": "Tes mingguan · Material dan beton",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Kerjakan kasus akademik balok dan pelat. Cantumkan asumsi bahan dan cek hasil numerik.",
+      "url": "https://ocw.mit.edu/courses/1-054-mechanics-and-design-of-concrete-structures-spring-2004/pages/assignments/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C7Ujian kumulatif",
+      "course": "C7",
+      "title": "Ujian kumulatif · Material dan beton",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://ocw.mit.edu/courses/1-054-mechanics-and-design-of-concrete-structures-spring-2004/pages/assignments/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C8Kuis bab",
+      "course": "C8",
+      "title": "Kuis bab · Struktur baja",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Bahas batang tarik dan tekan, tekuk lokal dan lateral, balok, kolom, portal, sambungan baut dan las.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C8Tes mingguan",
+      "course": "C8",
+      "title": "Tes mingguan · Struktur baja",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan dua mode kegagalan pada soal kuliah dan tunjukkan pengaruh panjang efektif.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C9Kuis bab",
+      "course": "C9",
+      "title": "Kuis bab · Mekanika tanah",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Klasifikasi tanah, pemadatan, permeabilitas, tegangan efektif, konsolidasi dan kuat geser.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C9Tes mingguan",
+      "course": "C9",
+      "title": "Tes mingguan · Mekanika tanah",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Baca data uji contoh, gambar profil tegangan dan periksa pengaruh perubahan muka air.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C10Kuis bab",
+      "course": "C10",
+      "title": "Kuis bab · Fondasi dan lereng",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Telusuri daya dukung, penurunan, stabilitas lereng serta perilaku fondasi dangkal dan dalam.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C10Tes mingguan",
+      "course": "C10",
+      "title": "Tes mingguan · Fondasi dan lereng",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan dua alternatif fondasi pada data sintetis dan laporkan sensitivitas parameter.",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C11Kuis bab",
+      "course": "C11",
+      "title": "Kuis bab · Hidraulika dan hidrologi",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Gunakan hidrostatika, kontinuitas, Bernoulli, aliran pipa dan saluran. Kaitkan hujan, limpasan, air tanah, drainase dan banjir.",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/assignments/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C11Tes mingguan",
+      "course": "C11",
+      "title": "Tes mingguan · Hidraulika dan hidrologi",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Buat hidrograf dan profil aliran simulasi. Uji neraca air dan perubahan debit puncak.",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/assignments/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C11Ujian kumulatif",
+      "course": "C11",
+      "title": "Ujian kumulatif · Hidraulika dan hidrologi",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/assignments/",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C12Kuis bab",
+      "course": "C12",
+      "title": "Kuis bab · Transportasi",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Pelajari alinyemen horizontal dan vertikal, arus lalu lintas, kapasitas, perkerasan dan perencanaan jaringan.",
+      "url": "https://ocw.mit.edu/courses/1-201j-introduction-to-transportation-systems-fall-2006/pages/exams/",
+      "sources": [
+        "https://gate2026.iitg.ac.in/download.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C12Tes mingguan",
+      "course": "C12",
+      "title": "Tes mingguan · Transportasi",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan dua skenario volume lalu lintas. Jelaskan pengaruhnya terhadap tingkat pelayanan.",
+      "url": "https://ocw.mit.edu/courses/1-201j-introduction-to-transportation-systems-fall-2006/pages/exams/",
+      "sources": [
+        "https://gate2026.iitg.ac.in/download.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C13Kuis bab",
+      "course": "C13",
+      "title": "Kuis bab · Manajemen konstruksi",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Hitung kuantitas, RAB, ketergantungan kegiatan, lintasan kritis dan earned value. Satukan data studi kawasan.",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/index.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C13Tes mingguan",
+      "course": "C13",
+      "title": "Tes mingguan · Manajemen konstruksi",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Susun RAB dan jadwal. Simulasikan satu keterlambatan, lalu hitung dampak waktunya.",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/index.html",
+      "sources": [
+        "https://gate2025.iitr.ac.in/question-papers.html"
+      ],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C14Kuis bab",
+      "course": "C14",
+      "title": "Kuis bab · Elemen hingga",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Susun diskretisasi, fungsi bentuk, matriks elemen dan batas. Uji solusi linear, konvergensi mesh, dinamika dan nonlinieritas.",
+      "url": "https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/pages/exams/",
+      "sources": [],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C14Tes mingguan",
+      "course": "C14",
+      "title": "Tes mingguan · Elemen hingga",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Bandingkan tiga ukuran mesh dengan kasus analitik dan laporkan galat relatif.",
+      "url": "https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/pages/exams/",
+      "sources": [],
+      "demo": true,
+      "pass": 80
+    },
+    {
+      "id": "C15Kuis bab",
+      "course": "C15",
+      "title": "Kuis bab · Proyek kawasan",
+      "type": "External examination",
+      "duration": "3 × 20 min",
+      "instructions": "Gabungkan peta, gambar teknik, analisis struktur dan tanah, model drainase, volume, biaya, jadwal dan hasil elemen hingga.",
+      "url": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+      "sources": [
+        "https://gate2026.iitg.ac.in/question-paper-pattern.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "C15Tes mingguan",
+      "course": "C15",
+      "title": "Tes mingguan · Proyek kawasan",
+      "type": "External examination",
+      "duration": "60 min",
+      "instructions": "Serahkan laporan akademik beserta model, keterbatasan data dan catatan pemeriksaan silang.",
+      "url": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+      "sources": [
+        "https://gate2026.iitg.ac.in/question-paper-pattern.html"
+      ],
+      "demo": true,
+      "pass": 70
+    },
+    {
+      "id": "C15Ujian kumulatif",
+      "course": "C15",
+      "title": "Ujian kumulatif · Proyek kawasan",
+      "type": "External examination",
+      "duration": "180 min",
+      "instructions": "Kerjakan paket baru untuk empat minggu terakhir.",
+      "url": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+      "sources": [
+        "https://gate2026.iitg.ac.in/question-paper-pattern.html"
+      ],
+      "demo": true,
+      "pass": 70
+    }
+  ],
+  "attempts": [],
+  "resources": [
+    {
+      "id": "fb403947bb61d9a55557437443866f90",
+      "title": "MIT · Kalkulus I",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "17faf7e4fa6652b4ed156022fcdbfa0a",
+      "title": "MIT · Multivariabel",
+      "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "d2e052c2fff446320f43c9f339fad785",
+      "title": "Paul’s Math Notes",
+      "url": "https://tutorial.math.lamar.edu/",
+      "institution": "tutorial.math.lamar.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "04a8128e545a204bde5781ee344fc136",
+      "title": "3Blue1Brown · Kalkulus",
+      "url": "https://www.3blue1brown.com/topics/calculus",
+      "institution": "www.3blue1brown.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "1248ad7a2c3eb60fdaf3138ddb28f1c9",
+      "title": "MIT · Gilbert Strang",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "7078e2f25983548e7be830ec4b873025",
+      "title": "3Blue1Brown · Matriks",
+      "url": "https://www.3blue1brown.com/topics/linear-algebra",
+      "institution": "www.3blue1brown.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "6de93b1ced0b4d4edb8d38fc0948a7d6",
+      "title": "R for Data Science 2e",
+      "url": "https://r4ds.hadley.nz/",
+      "institution": "r4ds.hadley.nz",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "f8b535ecac1bed0cdcfedaf1e4aae17a",
+      "title": "OpenIntro · IMS",
+      "url": "https://www.openintro.org/go/?id=ims_online",
+      "institution": "www.openintro.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "049a7c8a4eb3662d8db118c4b351627a",
+      "title": "Harvard 110 · Video",
+      "url": "https://stat110.hsites.harvard.edu/youtube",
+      "institution": "stat110.hsites.harvard.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "7e807fa82f7477963cd1602ece04c5a1",
+      "title": "Penn State · STAT 414",
+      "url": "https://online.stat.psu.edu/stat414/",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "bc6b3f8248da6904f71fa81030dd944a",
+      "title": "MIT · Probability",
+      "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "5326c4cdd02f7d99bcab194c75404a90",
+      "title": "Random Services",
+      "url": "https://www.randomservices.org/random/",
+      "institution": "www.randomservices.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "bb39ce54b493af0bbe32b9cec0aa194e",
+      "title": "Penn State · STAT 415",
+      "url": "https://online.stat.psu.edu/stat415/",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "183200a5c43b580bbf0aa2e7df2375e7",
+      "title": "MIT · 18.650",
+      "url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "6979e637326761d4981d1fba2a179e91",
+      "title": "StatQuest",
+      "url": "https://www.youtube.com/@statquest",
+      "institution": "www.youtube.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "290cdc09938d7fc149d5cdbe14eed55c",
+      "title": "Penn State · STAT 506",
+      "url": "https://online.stat.psu.edu/stat506/",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "60b6cd0bdf3b8ed68a091a848347b1d3",
+      "title": "Penn State · STAT 501",
+      "url": "https://online.stat.psu.edu/stat501/index",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "6a656b67585f5796bb2f8f7518311f67",
+      "title": "ISL · Buku dan lab R/Python",
+      "url": "https://www.statlearning.com/",
+      "institution": "www.statlearning.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "880e41595e6fb443b63afe9a05fa0a85",
+      "title": "Penn State · STAT 504",
+      "url": "https://online.stat.psu.edu/stat504/index",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "5d7a25f04c0a34000f7446022483f545",
+      "title": "Bayes Rules · Logistik",
+      "url": "https://www.bayesrulesbook.com/chapter-13",
+      "institution": "www.bayesrulesbook.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "bb69fceb7efe878eae10e169f98cd6ff",
+      "title": "Penn State · STAT 503",
+      "url": "https://online.stat.psu.edu/stat503/",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "6942d6118b296a3a329939246391cd18",
+      "title": "Penn State · STAT 505",
+      "url": "https://online.stat.psu.edu/stat505/",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "774f157b606ffa652da365660dbb810e",
+      "title": "ISL · Video kuliah",
+      "url": "https://www.statlearning.com/online-courses",
+      "institution": "www.statlearning.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "7be10114272deffabce2640ef00538fd",
+      "title": "FPP3 · Bab 1–10",
+      "url": "https://otexts.com/fpp3/",
+      "institution": "otexts.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "724f1fbc192de03e825172ba01143417",
+      "title": "Penn State · STAT 510",
+      "url": "https://online.stat.psu.edu/stat510/",
+      "institution": "online.stat.psu.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "5498d1edd6b58b1c87f4c69eb22b67c8",
+      "title": "Statsmodels · Deret waktu",
+      "url": "https://www.statsmodels.org/stable/tsa.html",
+      "institution": "www.statsmodels.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "312bc30656edc11bef44722b90b95665",
+      "title": "Bayes Rules · Latihan",
+      "url": "https://www.bayesrulesbook.com/",
+      "institution": "www.bayesrulesbook.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "f94fa51960159082fd522938b31fabad",
+      "title": "PyMC · Studi kasus",
+      "url": "https://www.pymc.io/projects/examples/en/latest/",
+      "institution": "www.pymc.io",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "2024e0283891350f432ea6ae80a0bd42",
+      "title": "Scikit-learn · Panduan",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "institution": "scikit-learn.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "4c3dc1a18f940e96b4e24e6f0b7380d5",
+      "title": "Statistical Rethinking",
+      "url": "https://github.com/rmcelreath/stat_rethinking_2024",
+      "institution": "github.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "6c3da2b96ebe4e7b50b408ed4fb63699",
+      "title": "Elements of Statistical Learning",
+      "url": "https://hastie.su.domains/ElemStatLearn/",
+      "institution": "hastie.su.domains",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "40ae1731f4e81937ba54eea9ced78438",
+      "title": "MIT · Proses stokastik",
+      "url": "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "e5813eec872920fa769ddbb4b75ddd0b",
+      "title": "Causal Inference · Mixtape",
+      "url": "https://mixtape.scunning.com/",
+      "institution": "mixtape.scunning.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "a254a1d92281255dc197ff5dc2619ff0",
+      "title": "Causal Inference · Python",
+      "url": "https://matheusfacure.github.io/python-causality-handbook/landing-page.html",
+      "institution": "matheusfacure.github.io",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "2da551545bbd608e497a5cb83e662314",
+      "title": "Advanced R",
+      "url": "https://adv-r.hadley.nz/",
+      "institution": "adv-r.hadley.nz",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "e5ea329214183a97a60032460b5ecab5",
+      "title": "BPS",
+      "url": "https://www.bps.go.id/",
+      "institution": "www.bps.go.id",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "d180b8a8092ddbfb09ed9aafc68a9560",
+      "title": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "institution": "data.worldbank.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "ef5a3ded45ac6e918c212bd590a1deff",
+      "title": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "institution": "fred.stlouisfed.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "e2d113a293315aa5800a52bafca4d9c3",
+      "title": "UCI Repository",
+      "url": "https://archive.ics.uci.edu/",
+      "institution": "archive.ics.uci.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "fcf92db5e21a03d62bf3c92a7b5fa46a",
+      "title": "MIT · Ujian kalkulus",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/exams/",
+      "institution": "ocw.mit.edu",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "d865c36f970c693a9127d45f22a6b95c",
+      "title": "MIT · Ujian matriks",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/",
+      "institution": "ocw.mit.edu",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "96a88519ec69d47100edf80cbeece8d1",
+      "title": "Khan · Course challenge",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "institution": "www.khanacademy.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "eae0b29ce5a2db31863beb5b21abc857",
+      "title": "Harvard · Soal dan solusi",
+      "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+      "institution": "stat110.hsites.harvard.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "133648078aba7d98c712ae0962a3e152",
+      "title": "MIT · Ujian 18.443",
+      "url": "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/exams/",
+      "institution": "ocw.mit.edu",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "06f21747c00f62bb5c12f1c4a29ccaaa",
+      "title": "MIT · Tugas 18.650",
+      "url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/pages/assignments/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "8efeb0fff82f7cbf643d5ce3b1c32c76",
+      "title": "GATE · ST 2025 dan kunci",
+      "url": "https://gate2025.iitr.ac.in/question-papers.html",
+      "institution": "gate2025.iitr.ac.in",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "fd938325020af4e171df75216bc540ce",
+      "title": "Harvard · Handouts",
+      "url": "https://stat110.hsites.harvard.edu/handouts",
+      "institution": "stat110.hsites.harvard.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "722699f6b300d0e447bdff278526470c",
+      "title": "GATE · ST 2026 dan kunci",
+      "url": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+      "institution": "gate2026.iitg.ac.in",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "efeea785bad5ba065e245b83dfc52c07",
+      "title": "GATE · Format dan skor",
+      "url": "https://gate2026.iitg.ac.in/question-paper-pattern.html",
+      "institution": "gate2026.iitg.ac.in",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "f79682a19b5759451f941a0bf2276ebe",
+      "title": "GATE · Silabus",
+      "url": "https://gate2026.iitg.ac.in/exam-papers-and-syllabus.html",
+      "institution": "gate2026.iitg.ac.in",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "e4455513b1ed21c0b6dbb39a58039aec",
+      "title": "GATE · Arsip",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "institution": "gate2026.iitg.ac.in",
+      "type": "Examination",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "a6fced8e5deb6227e828cf04a9a159cb",
+      "title": "Kaggle Datasets",
+      "url": "https://www.kaggle.com/datasets",
+      "institution": "www.kaggle.com",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "3239a8519f66512f6f72e5a406ecdca5",
+      "title": "OpenML",
+      "url": "https://www.openml.org/",
+      "institution": "www.openml.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "fde59f3abf5ee64eb8bc53f81963ca02",
+      "title": "Our World in Data",
+      "url": "https://ourworldindata.org/",
+      "institution": "ourworldindata.org",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "c90cb4cccbd3feffa49d98aad4c832e3",
+      "title": "UC Berkeley · Statistika",
+      "url": "https://statistics.berkeley.edu/academics/undergrad/major",
+      "institution": "statistics.berkeley.edu",
+      "type": "External course",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "39a1d641817a605379e2e503954cd3b2",
+      "title": "ASA · Kurikulum statistika",
+      "url": "https://www.amstat.org/docs/default-source/amstat-documents/guidelines2014-11-15.pdf",
+      "institution": "www.amstat.org",
+      "type": "PDF",
+      "subject": "Statistika",
+      "demo": true
+    },
+    {
+      "id": "865c1a13a081b13c3d66f14007803035",
+      "title": "Accounting Stuff · Dasar",
+      "url": "https://www.youtube.com/watch?v=yYX4bvQSqbo",
+      "institution": "www.youtube.com",
+      "type": "Video lecture",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "77e48ce4935a5d1c53487a8a4191c95d",
+      "title": "OpenStax · Keuangan bab 1–5",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/preface",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "babae2cdc092c312873326fe4c1edbaa",
+      "title": "ACCA FA · Latihan",
+      "url": "https://opentuition.com/acca/fa/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "16ac8e33850b87b301df3420b646084d",
+      "title": "Accounting Stuff · Kanal",
+      "url": "https://www.youtube.com/@AccountingStuff",
+      "institution": "www.youtube.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "f6b384eb8c335b595316d5b98fd565a1",
+      "title": "Tony Bell · Kuliah",
+      "url": "https://www.youtube.com/@TonyBell",
+      "institution": "www.youtube.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "62498d26e4438b89ed1758dc7df0b3ab",
+      "title": "OpenStax · Bab 1",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "a14a167b67fb450a8343d94fbf603ccb",
+      "title": "OpenStax · Bab 6–16",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-why-it-matters",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "8341d007054d87c0d8f121a4a18e671f",
+      "title": "OpenStax · Kuis bab 9",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-multiple-choice",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "871d328cbe553517e9983c50d3589658",
+      "title": "OpenStax · Kuis bab 10",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-multiple-choice",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "1102cea292a035bcb201eff47b9e5a58",
+      "title": "OpenStax · Manajerial",
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/preface",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "52a839f6cbc83c21b4d9eb7e57e1157e",
+      "title": "Manajerial · PDF",
+      "url": "https://assets.openstax.org/oscms-prodcms/media/documents/ManagerialAccounting-OP_x3x7rSO.pdf",
+      "institution": "assets.openstax.org",
+      "type": "PDF",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "41fad4e9d34107561eb853fc64416ff6",
+      "title": "ACCA MA · Biaya",
+      "url": "https://opentuition.com/acca/ma/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "634e39b308c201ed36327978bcb6be6d",
+      "title": "ACCA PM · Kinerja",
+      "url": "https://opentuition.com/acca/pm/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "10156080400910c5241d1139c1fef2ba",
+      "title": "PM · Catatan dan soal",
+      "url": "https://opentuition.com/acca/pm/notes/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "5956971bc146f1b4445adeed86399e14",
+      "title": "ACCA FR · Pelaporan",
+      "url": "https://opentuition.com/acca/fr/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "1596a41da7db5a10d84507533c9d1e43",
+      "title": "FR · Catatan dan soal",
+      "url": "https://opentuition.com/acca/fr/notes/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "cc898d5136abe382089b9b8d00b8d8e9",
+      "title": "FR · Video revisi",
+      "url": "https://opentuition.com/acca/fr/acca-financial-reporting-revision-lectures/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "7ef71f82bf698e49fe91f70461f019f8",
+      "title": "OpenStax · Finance",
+      "url": "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "cb1066f00c21f4c3deffd426972a3e5d",
+      "title": "ACCA FM · Keuangan",
+      "url": "https://opentuition.com/acca/fm/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "c519d165ff74b65fae2916be88bc928d",
+      "title": "FM · Catatan dan soal",
+      "url": "https://opentuition.com/acca/fm/notes/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "a5a05be7e0a151fe29a29f5856fbe001",
+      "title": "DJP · Edukasi pajak",
+      "url": "https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/729-materi-edukasi",
+      "institution": "www.pajak.go.id",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "30b4827df015587b07b91114e2ec3ead",
+      "title": "DJP · Panduan Coretax",
+      "url": "https://www.pajak.go.id/id/coretaxpedia/buku-panduan-coretax-djp",
+      "institution": "www.pajak.go.id",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "9781c8c25a9dd95572d502e6ecb6274e",
+      "title": "DJP · Kanal video",
+      "url": "https://www.youtube.com/@DitjenPajakRI",
+      "institution": "www.youtube.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "4ba4541f90db551d730959400d376741",
+      "title": "ACCA · Contoh resmi FFA",
+      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ffa/ffa-pilot-papers.html",
+      "institution": "www.accaglobal.com",
+      "type": "Examination",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "9a32eca531c89723f54bc95b03342810",
+      "title": "FR · Kasus bagian C",
+      "url": "https://opentuition.com/acca/fr/practice/section-c/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "49d4ccdf6fe857a23c3645456a0ef6db",
+      "title": "FR · Simulasi 3 jam",
+      "url": "https://opentuition.com/acca/fr/mock/full/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "8603448b5a25552b9f1716bd37911ca0",
+      "title": "OpenStax · Sistem informasi",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-why-it-matters",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "e34de0a5df2c5242a597001b692bcd79",
+      "title": "ACCA AA · Audit",
+      "url": "https://opentuition.com/acca/aa/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "0e7800376a641430645b00d61e5d311a",
+      "title": "AA · Catatan dan soal",
+      "url": "https://opentuition.com/acca/aa/notes/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "ea64256f9edd2d869ffc5cdcf29fca65",
+      "title": "KSAP · SAP 2025 (PDF)",
+      "url": "https://www.ksap.org/sap/wp-content/uploads/2025/01/Buku-SAP-2025.pdf",
+      "institution": "www.ksap.org",
+      "type": "PDF",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "8503d4c7b9d180ac65c8ea3e90c600b1",
+      "title": "IDX · Laporan emiten",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan/",
+      "institution": "www.idx.co.id",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "bb798f62e9ae6aa6006a5cd1097cf221",
+      "title": "Damodaran · Valuasi",
+      "url": "https://pages.stern.nyu.edu/~adamodar/",
+      "institution": "pages.stern.nyu.edu",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "209ccc20159ecb555929d53b0daeb267",
+      "title": "LibreOffice Calc",
+      "url": "https://www.libreoffice.org/",
+      "institution": "www.libreoffice.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "367962458247f08f5a7efa7942811b1e",
+      "title": "GnuCash",
+      "url": "https://www.gnucash.org/",
+      "institution": "www.gnucash.org",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "57c042d71ded5760bfb649e93af309f3",
+      "title": "ACCA SBR · Kasus grup",
+      "url": "https://opentuition.com/acca/sbr/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "90209308e01df2a59e7c1fe77399dde0",
+      "title": "SBR · Catatan dan soal",
+      "url": "https://opentuition.com/acca/sbr/notes/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "7fc9f2f421fef80fb46e330c2a37ae4e",
+      "title": "SBR · Arus kas grup",
+      "url": "https://opentuition.com/acca/sbr/notes/sbr-7-group-statement-of-cash-flows/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "5cb8a933b839aed434d72b15ac844ac6",
+      "title": "ACCA APM · Kinerja",
+      "url": "https://opentuition.com/acca/apm/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "ee552a9aaa0c778fd9a2f24b6ece5ef8",
+      "title": "ACCA AFM · Valuasi",
+      "url": "https://opentuition.com/acca/afm/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "ea55dfdbc89be65c4787c8ff8df05b54",
+      "title": "ACCA AAA · Audit lanjut",
+      "url": "https://opentuition.com/acca/aaa/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "157d3210d856801191a9a9b7b4736e62",
+      "title": "ACCA · Platform opsional",
+      "url": "https://www.accaglobal.com/sg/en/student/exam-support-resources/professional-exams-study-resources/cbe-platform-support.html",
+      "institution": "www.accaglobal.com",
+      "type": "Examination",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "bda282bc6931e1ff8b1f79b2ff342dd7",
+      "title": "OpenTuition · Semua ACCA",
+      "url": "https://opentuition.com/acca/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "b8512b81390586d3bf95c3a30cad97a2",
+      "title": "FA · Soal per bab",
+      "url": "https://opentuition.com/acca/fa/notes/",
+      "institution": "opentuition.com",
+      "type": "External course",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "7c35fd17767da0f1152dda5d87619c8e",
+      "title": "NTU · Struktur Akuntansi",
+      "url": "https://www.ntu.edu.sg/media/docs/librariesprovider84/nbs-ug/all-e-brochures/2_bachelor_of_accountancy_.pdf#page=8",
+      "institution": "www.ntu.edu.sg",
+      "type": "PDF",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "7dab3d394899f4a65c71cb4967f72d3e",
+      "title": "QAA · Accounting 2025",
+      "url": "https://www.qaa.ac.uk/docs/qaa/sbs/subject-benchmark-statement-accounting-2025.pdf",
+      "institution": "www.qaa.ac.uk",
+      "type": "PDF",
+      "subject": "Akuntansi",
+      "demo": true
+    },
+    {
+      "id": "0a22d0ec0cbb8d07b9588a499c9c3810",
+      "title": "Engineering Statics",
+      "url": "https://engineeringstatics.org/",
+      "institution": "engineeringstatics.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "3410e63f6129ccb086b9de9daf0f352b",
+      "title": "Jeff Hanson",
+      "url": "https://www.youtube.com/@1234jhanson",
+      "institution": "www.youtube.com",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "4208dafba940f3693f274e386c2cfe66",
+      "title": "The Efficient Engineer",
+      "url": "https://www.youtube.com/@TheEfficientEngineer",
+      "institution": "www.youtube.com",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "c2f140190890d52bac8182b613673fe5",
+      "title": "OpenStax · Fisika I",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/preface",
+      "institution": "openstax.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "60a73205b850207fd645f392474512a4",
+      "title": "Strength of Materials",
+      "url": "https://engineeringmechanicsoer.github.io/StrengthBook/",
+      "institution": "engineeringmechanicsoer.github.io",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "7e1c99b6bcd38d145aef7c43e3f1e73c",
+      "title": "Soal kekuatan bahan",
+      "url": "https://engineeringmechanicsoer.github.io/StrengthOfMaterialsExercises/",
+      "institution": "engineeringmechanicsoer.github.io",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "eaa70b44b015a0de129c43293ccc257a",
+      "title": "NPTEL · Surveying",
+      "url": "https://amrita.digimat.in/nptel/courses/video/105104101/L01.html",
+      "institution": "amrita.digimat.in",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "eec4798d5cf89329e9c29d53162cb146",
+      "title": "NPTEL · GPS",
+      "url": "https://amrita.digimat.in/nptel/courses/video/105107157/L01.html",
+      "institution": "amrita.digimat.in",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "84eb9970adfba42764ca7b20bf3fa3f8",
+      "title": "QGIS · Manual latihan",
+      "url": "https://docs.qgis.org/latest/en/docs/training_manual/",
+      "institution": "docs.qgis.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "c46ed0aa1953bd6bc250f3f2e7a9137f",
+      "title": "FreeCAD · Dokumentasi",
+      "url": "https://wiki.freecad.org/",
+      "institution": "wiki.freecad.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "7fc9dc550a09956ba6362256af4a349d",
+      "title": "Udoeyo · Analisis struktur",
+      "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29",
+      "institution": "eng.libretexts.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "eadce6d8b3b908a0ffeae2b5f8681d3e",
+      "title": "StructureFree",
+      "url": "https://www.youtube.com/@structurefree",
+      "institution": "www.youtube.com",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "e35edf7b7ea1c39ead8491a8ec65bf62",
+      "title": "OpenSeesPy",
+      "url": "https://openseespydoc.readthedocs.io/",
+      "institution": "openseespydoc.readthedocs.io",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "cce278ca54a2e943780418bbdc2fccf7",
+      "title": "MIT · Beton",
+      "url": "https://ocw.mit.edu/courses/1-054-mechanics-and-design-of-concrete-structures-spring-2004/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "a4c56690dfe0b225684507f01b3d7c5b",
+      "title": "NPTEL · Beton bertulang",
+      "url": "https://amrita.digimat.in/nptel/courses/video/105105105/L01.html",
+      "institution": "amrita.digimat.in",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "9e65fcd91c58b0acfd173806eea11b88",
+      "title": "IIT · Pengantar beton",
+      "url": "https://www.youtube.com/watch?v=pIdaC_I6H_M",
+      "institution": "www.youtube.com",
+      "type": "Video lecture",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "18c1751be1ab690b62b5cdb22d859132",
+      "title": "NPTEL · Baja",
+      "url": "https://www.classcentral.com/course/youtube-design-of-steel-structures-47758",
+      "institution": "www.classcentral.com",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "8787dc3c7f820e4503e4df527d0aa7fe",
+      "title": "NPTEL · Sambungan",
+      "url": "https://www.youtube.com/watch?v=FeAlg1loe8U",
+      "institution": "www.youtube.com",
+      "type": "Video lecture",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "3aea47410df02ac6e840175d9dccbaa3",
+      "title": "NPTEL · Silabus baja",
+      "url": "https://www.digimat.in/nptel/courses/video/105105162/105105162.pdf",
+      "institution": "www.digimat.in",
+      "type": "PDF",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "a704fabc3b79da34d31869788720a416",
+      "title": "LibreTexts · Fondasi",
+      "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e",
+      "institution": "eng.libretexts.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "66c943f7a72302a50b02bc3fe9ed0689",
+      "title": "MIT · Mekanika tanah",
+      "url": "https://ocw.mit.edu/courses/1-361-advanced-soil-mechanics-fall-2004/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "b765b1f73e8d5afbf271c9850480eb49",
+      "title": "MIT · Catatan tanah",
+      "url": "https://ocw.mit.edu/courses/1-361-advanced-soil-mechanics-fall-2004/pages/lecture-notes/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "f854ced01b4fe62802714775f09e8a19",
+      "title": "MIT · Mekanika fluida",
+      "url": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "090befeaaecd9467ea3a8831c6c5d9b1",
+      "title": "MIT · Air tanah",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/lecture-notes/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "c8e8215b2dca0abeebb0da659da07742",
+      "title": "MIT · Sistem air",
+      "url": "https://ocw.mit.edu/courses/1-731-water-resource-systems-fall-2006/pages/lecture-notes/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "709d138535d9ee81ec229a9607d2cebc",
+      "title": "HEC-RAS",
+      "url": "https://www.hec.usace.army.mil/software/hec-ras/",
+      "institution": "www.hec.usace.army.mil",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "9bc1718554e4b52d122dc2295207de70",
+      "title": "HEC-HMS",
+      "url": "https://www.hec.usace.army.mil/software/hec-hms/",
+      "institution": "www.hec.usace.army.mil",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "f0ab98bc1c3336b3efcd9b1d1a5b719b",
+      "title": "IIT Bombay · Transportasi",
+      "url": "https://www.civil.iitb.ac.in/~vmtom/nptel/index.php",
+      "institution": "www.civil.iitb.ac.in",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "333d6ecdeeffc5dda4e5605721b2bef8",
+      "title": "CMU · Manajemen proyek",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/index.html",
+      "institution": "www.cmu.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "02716984c74867ae9bae38c3b363e42f",
+      "title": "ProjectLibre",
+      "url": "https://www.projectlibre.com/",
+      "institution": "www.projectlibre.com",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "4cfbd3f0e01ecd0506c09ea37ba45225",
+      "title": "MIT · Elemen hingga",
+      "url": "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "9f7abb525a5815d5af0622d938c90647",
+      "title": "OpenSees",
+      "url": "https://opensees.berkeley.edu/",
+      "institution": "opensees.berkeley.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "10b661d943af87d4517aa3f0cf2faf0f",
+      "title": "CalculiX",
+      "url": "https://www.calculix.de/",
+      "institution": "www.calculix.de",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "88a678fbe9ad2be1972f513d5d6c2c83",
+      "title": "Gmsh",
+      "url": "https://gmsh.info/",
+      "institution": "gmsh.info",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "d524b0358c5c5831fe51f6a4f9e216d5",
+      "title": "Bonsai · BIM",
+      "url": "https://bonsaibim.org/",
+      "institution": "bonsaibim.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "64157c56916c82abb2cdade77ed1173a",
+      "title": "MIT · Soal mekanika",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/assignments/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "c0406b655d0abca89ebb56b0fadd8939",
+      "title": "Statika · Diagram interaktif",
+      "url": "https://engineeringstatics.org/Chapter_08-geogebra-interactives.html",
+      "institution": "engineeringstatics.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "a8b0eed7447caa431a04913544fb750d",
+      "title": "MIT · Ujian bahan",
+      "url": "https://ocw.mit.edu/courses/1-033-mechanics-of-material-systems-an-energy-approach-fall-2003/pages/exams/",
+      "institution": "ocw.mit.edu",
+      "type": "Examination",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "49d71703f7eabd8546f4f7109a93887d",
+      "title": "LibreCAD",
+      "url": "https://librecad.org/",
+      "institution": "librecad.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "6bd7e4a1b937bdf1c5f65d1312a4ee9f",
+      "title": "Python",
+      "url": "https://www.python.org/",
+      "institution": "www.python.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "3a3fb811810d42e399aba2f3664fd4fa",
+      "title": "GNU Octave",
+      "url": "https://octave.org/",
+      "institution": "octave.org",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "f8e13d5e15d6558724729ecc34176b9e",
+      "title": "MIT · Tugas beton",
+      "url": "https://ocw.mit.edu/courses/1-054-mechanics-and-design-of-concrete-structures-spring-2004/pages/assignments/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "78d0d3ecf9e686afc29d897930526e52",
+      "title": "MIT · Ujian air tanah",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/assignments/",
+      "institution": "ocw.mit.edu",
+      "type": "External course",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "36667ca17c96a61f119cf33cd254281e",
+      "title": "MIT · Ujian transportasi",
+      "url": "https://ocw.mit.edu/courses/1-201j-introduction-to-transportation-systems-fall-2006/pages/exams/",
+      "institution": "ocw.mit.edu",
+      "type": "Examination",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "cb1870f712527c25a41e44800a489b27",
+      "title": "MIT · Ujian elemen hingga",
+      "url": "https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/pages/exams/",
+      "institution": "ocw.mit.edu",
+      "type": "Examination",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "b8f63c2bb3ce38bed82dae701056667c",
+      "title": "NTU · Kurikulum Sipil",
+      "url": "https://www.ntu.edu.sg/media/docs/librariesprovider117/admission/curriculum/civil/cee_pi.pdf",
+      "institution": "www.ntu.edu.sg",
+      "type": "PDF",
+      "subject": "Teknik Sipil",
+      "demo": true
+    },
+    {
+      "id": "2881050a5994d8548587ca2b29b3cefa",
+      "title": "ABET · Sipil, hlm. 23",
+      "url": "https://www.abet.org/wp-content/uploads/2025/12/2026-2027_EAC_Criteria.pdf#page=23",
+      "institution": "www.abet.org",
+      "type": "PDF",
+      "subject": "Teknik Sipil",
+      "demo": true
+    }
+  ],
+  "questions": [],
+  "bookmarks": []
+}
