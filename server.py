@@ -1,13 +1,14 @@
 import os, json, sqlite3, secrets, time, uuid, base64, hashlib
 from pathlib import Path
 from contextlib import contextmanager
-from urllib.parse import urlsplit, parse_qs, parse_qsl, urlencode
+from urllib.parse import urlsplit
 import re
 import math
 from fastapi import FastAPI, Request, HTTPException, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import JSONResponse
 from metadata import metadata
+from external_routes import identity as url_identity, resolve
 
 from migrations.upgrade import upgrade_records, upgrade_enrollments, upgrade_assessments, upgrade_focus, meaningful
 
@@ -119,6 +120,7 @@ def validate(table, r, conn):
         "attempts": {"answers", "snapshot"},
         "bookmarks": {"tags"},
         "questions": {"options"},
+        "resources": {"pageAliases"},
         "courses": {"requires"},
         "assessments": {"sources"},
     }
@@ -157,6 +159,10 @@ def validate(table, r, conn):
         ):
             check(web(r[key]), "Use an HTTP or HTTPS URL")
     if table == "resources":
+        aliases = r.get("pageAliases", [])
+        check(isinstance(aliases, list) and len(aliases) <= 200
+              and all(isinstance(a, str) and len(a) <= 5000 and web(a) for a in aliases),
+              "Invalid resource page links")
         check(
             r.get("type") in types and r.get("url"),
             "Invalid resource type or missing URL",
@@ -503,27 +509,15 @@ def update_progress(payload: dict):
         return read(conn)
 
 
-def url_identity(url):
-    """Recognize links to the same YouTube video and ignore common referral parameters."""
-    parsed = urlsplit(url)
-    host = parsed.hostname or ""
-    video = None
-    if host == "youtu.be":
-        video = parsed.path.strip("/")
-    elif host in ("youtube.com", "www.youtube.com", "m.youtube.com", "www.youtube-nocookie.com"):
-        video = parse_qs(parsed.query).get("v", [""])[0] if parsed.path == "/watch" else None
-        match = re.fullmatch(r"/(?:shorts|embed|live)/([^/]+)/?", parsed.path)
-        if match:
-            video = match[1]
-    if video and re.fullmatch(r"[A-Za-z0-9_-]{11}", video):
-        return ("youtube", video)
-    params = [(k,v) for k,v in parse_qsl(parsed.query, keep_blank_values=True) if not k.lower().startswith("utm_")]
-    return (parsed.scheme, parsed.netloc.lower(), parsed.path or "/", urlencode(params), parsed.fragment)
+def update_aliases(conn, row):
+    data = {k: v for k, v in row.items() if k not in ("id", "url")}
+    conn.execute("UPDATE resources SET data=? WHERE id=?", (json.dumps(data), row["id"]))
 
 
 @app.post("/api/extension")
 def extension(req: Request, payload: dict):
-    with db(True) as conn:
+    action = payload.get("action")
+    with db(action not in ("lookup", "find")) as conn:
         _, prefs, token = conn.execute(
             "SELECT version,prefs,token FROM settings"
         ).fetchone()
@@ -534,56 +528,56 @@ def extension(req: Request, payload: dict):
             raise HTTPException(403, "Enable extension and check pairing key")
         url = payload["url"]
         check(web(url), "Invalid page")
-        row = conn.execute(
-            "SELECT id,data FROM resources WHERE url=?", (url,)
-        ).fetchone()
-        if not row:
-            identity = url_identity(url)
-            candidates = [
-                (rid, data) for rid, original, data in conn.execute("SELECT id,url,data FROM resources WHERE url NOT LIKE 'pdf:%'")
-                if url_identity(original) == identity
-            ]
-            check(len(candidates) <= 1, "Several library resources match this URL. Open the exact saved URL.")
-            row = candidates[0] if candidates else None
-        inherited = False
-        # Exact URLs and aliases always win. Only inherit explicitly scoped paths.
-        if not row:
-            request_url = urlsplit(url)
-            for rid, original, data in conn.execute("SELECT id,url,data FROM resources WHERE url NOT LIKE 'pdf:%'"):
-                root = urlsplit(original)
-                if request_url.netloc.lower() != root.netloc.lower() or request_url.scheme != root.scheme:
-                    continue
-                host = root.hostname
-                path = request_url.path
-                if (host == "tutorial.math.lamar.edu" and root.path in ("", "/")
-                    and path.lower().startswith(("/classes/calci/", "/problems/calci/", "/practice/calci/"))):
-                    row = (rid, data)
-                    inherited = True
-                    break
-                if (host == "ocw.mit.edu" and re.fullmatch(r"/courses/[^/]+/", root.path)
-                    and path.startswith(root.path) and not path.endswith(".pdf")):
-                    row = (rid, data)
-                    inherited = True
-                    break
-        action = payload.get("action")
-        check(action in ("lookup", "add", "save", "complete", "start", "manual"), "Invalid extension action")
+        check(action in ("lookup", "add", "save", "complete", "start", "manual", "find", "link", "unlink"),
+              "Invalid extension action")
+        records = [
+            dict(json.loads(data), id=rid, url=original)
+            for rid, original, data in conn.execute("SELECT id,url,data FROM resources WHERE url NOT LIKE 'pdf:%'")
+        ]
+        if action == "find":
+            return {"resources": [
+                {"id": r["id"], "title": r["title"], "host": urlsplit(r["url"]).hostname}
+                for r in records
+            ]}
+        owner_url = payload.get("ownerUrl")
+        if not isinstance(owner_url, str) or len(owner_url) > 2048 or not web(owner_url):
+            owner_url = None
+        row, match = resolve(url, records, owner_url)
         changed = False
-        if not row and action == "add":
+        if action == "link":
+            check(match in ("unmatched", "section"), "This page already has a saved link")
+            target = next((r for r in records if r["id"] == payload.get("resource")), None)
+            check(target is not None, "Saved resource not found")
+            target.setdefault("pageAliases", []).append(url)
+            validate("resources", target, conn)
+            update_aliases(conn, target)
+            row, match, changed = target, "linked", True
+        elif action == "unlink":
+            check(match == "linked", "Only links you added can be removed here")
+            row["pageAliases"] = [a for a in row["pageAliases"] if url_identity(a) != url_identity(url)]
+            update_aliases(conn, row)
+            conn.execute("UPDATE settings SET version=version+1")
+            row, match = resolve(url, records, owner_url)
+        elif not row and action == "add":
+            check(match != "ambiguous", "Several resources match. Open the exact saved link.")
             rid = str(uuid.uuid4())
             identity = url_identity(url)
-            item = dict(
+            row = dict(
                 id=rid,
                 title=payload.get("title") or url,
                 institution=urlsplit(url).hostname,
                 url="https://www.youtube.com/watch?v=" + identity[1] if identity[0] == "youtube" else url,
                 type="Video lecture" if identity[0] == "youtube" or payload.get("seconds") else "Article",
             )
-            insert(conn, "resources", item)
-            row = (rid, json.dumps(item))
-            changed = True
+            insert(conn, "resources", row)
+            match, changed = "exact", True
         if not row:
-            return {}
-        rid, data = row
+            return {"ambiguous": True} if match == "ambiguous" else {}
+        rid = row["id"]
+        inherited = match in ("section", "linked")
+        video_tracking = not inherited and url_identity(row["url"])[0] not in (
+            "brown-topic", "youtube-list", "youtube-channel"
+        )
         courses = resource_courses(conn, rid)
         allowed = not courses or any(c["enrolled"] for c in courses)
         p = get_progress(conn, rid)
@@ -591,7 +585,7 @@ def extension(req: Request, payload: dict):
             check(allowed, "Enroll in an associated course in Learning Hub first")
             changes = {}
             if action == "save":
-                check(not inherited, "Save course progress manually for a linked subpage")
+                check(video_tracking, "Use manual progress for a collection or linked subpage")
                 check(payload.get("seconds", 0) > 0, "No accessible video. Use Start learning or Mark as completed.")
                 changes = dict(position=payload.get("position", 0), seconds=payload["seconds"])
             elif action == "start":
@@ -603,8 +597,8 @@ def extension(req: Request, payload: dict):
             p, changed = save_progress(conn, rid, changes, prefs.get("threshold", 95))
         if changed:
             conn.execute("UPDATE settings SET version=version+1")
-        return dict(id=rid, title=json.loads(data)["title"], courses=[c["title"] for c in courses],
-                    tracking_allowed=allowed, inherited=inherited, **p)
+        return dict(id=rid, title=row["title"], courses=[c["title"] for c in courses],
+                    tracking_allowed=allowed, video_tracking=video_tracking, inherited=inherited, linked=match == "linked", **p)
 
 
 app.mount("/", StaticFiles(directory=ROOT / "dist", html=True, check_dir=False))

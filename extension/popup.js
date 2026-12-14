@@ -1,16 +1,31 @@
 const el = (id) => document.getElementById(id);
 let tab;
 let hasVideo = false;
+let resources = [];
+let resourcePage;
 
 function error(e) {
   el("info").textContent = e.message;
-  for (const id of ["save", "complete", "start", "manualSave", "add", "allow"])
+  el("retry").hidden = false;
+  for (const id of [
+    "save",
+    "complete",
+    "start",
+    "manualSave",
+    "add",
+    "allow",
+    "link",
+    "unlink",
+  ])
     el(id).disabled = true;
 }
 
-async function refresh(action) {
+async function refresh(action, extra = {}, expectedUrl) {
   [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-  const url = tab.url;
+  const url = tab?.url;
+  if (expectedUrl && expectedUrl !== url)
+    throw Error("The page changed. Retry to check the active page.");
+  el("retry").hidden = true;
   if (!url?.startsWith("http")) throw Error("Open a learning website.");
   let media = {};
   try {
@@ -20,14 +35,27 @@ async function refresh(action) {
         const v =
           document.querySelector("video.html5-main-video") ||
           document.querySelector("video");
-        return v &&
+        const uploader =
+          ["www.youtube.com", "m.youtube.com", "youtube.com"].includes(
+            location.hostname,
+          ) &&
+          document.querySelector(
+            'ytd-watch-metadata #owner ytd-channel-name a[href^="/@"]',
+          );
+        const ownerUrl = uploader?.href;
+        const playingMedia =
+          v &&
           Number.isFinite(v.duration) &&
           v.duration > 0 &&
           !document.querySelector(
             "#movie_player.ad-showing, #movie_player.ad-interrupting",
-          )
-          ? { position: v.currentTime, seconds: v.duration }
-          : {};
+          );
+        return {
+          ...(ownerUrl ? { ownerUrl } : {}),
+          ...(playingMedia
+            ? { position: v.currentTime, seconds: v.duration }
+            : {}),
+        };
       },
     });
     media = result || {};
@@ -40,13 +68,14 @@ async function refresh(action) {
     url,
     title: tab.title,
     ...media,
+    ...extra,
     ...(action === "manual"
       ? { percent: Number(el("manualPercent").value) }
       : {}),
   });
   if (data.error) throw Error(data.error);
-  hasVideo = hasVideo && !data.inherited;
-  el("save").hidden = !hasVideo;
+  hasVideo = hasVideo && !data.inherited && data.video_tracking !== false;
+  el("save").hidden = !hasVideo || !data.title || !data.tracking_allowed;
   el("info").textContent = data.title
     ? [
         data.title,
@@ -65,18 +94,79 @@ async function refresh(action) {
           ? "Saved position: " + Math.floor(data.position || 0) + " s"
           : "Manual tracking available",
       ].join("\n")
-    : tab.title + " · Add this page to your library to track it.";
-  el("add").hidden = !!data.title;
+    : data.ambiguous
+      ? "This page matches multiple resources. Open the exact saved URL."
+      : tab.title +
+        " · Link this page to an existing resource or add it separately.";
+  el("linkPanel").hidden = !!data.title || !!data.ambiguous;
+  el("unlink").hidden = !data.linked;
+  el("unlink").disabled = !data.linked;
+  el("linkPanel").open = false;
+  el("complete").textContent = data.inherited
+    ? "Mark saved resource completed"
+    : "Mark as completed";
+  el("add").hidden = !!data.title || !!data.ambiguous;
   el("add").disabled = Boolean(data.title);
   for (const id of ["complete", "start", "manualSave"])
     el(id).disabled = !data.title || !data.tracking_allowed;
+  for (const id of ["complete", "start", "manualSave", "manualLabel"])
+    el(id).hidden = !data.title || !data.tracking_allowed;
+  el("allow").hidden =
+    !data.title || !!data.inherited || data.video_tracking === false;
   el("save").disabled = !data.title || !data.tracking_allowed || !hasVideo;
   el("manualPercent").disabled = el("manualSave").disabled;
   el("manualPercent").value = data.percent || 0;
   el("allow").disabled = false;
-  if (action === "add")
+  if (["add", "link", "unlink"].includes(action))
     chrome.tabs.sendMessage(tab.id, { refresh: true }).catch(() => {});
 }
+
+function filterResources() {
+  const term = el("resourceSearch").value.trim().toLowerCase();
+  const host = new URL(resourcePage).hostname.replace(/^www\./, "");
+  const results = resources.filter((r) =>
+    (r.title + " " + r.host).toLowerCase().includes(term),
+  );
+  results.sort(
+    (a, b) =>
+      Number(b.host.replace(/^www\./, "") === host) -
+        Number(a.host.replace(/^www\./, "") === host) ||
+      a.title.localeCompare(b.title),
+  );
+  el("resourceList").replaceChildren(
+    ...results.map((r) => new Option(r.title + " · " + r.host, r.id)),
+  );
+  el("resourceList").selectedIndex = -1;
+  el("link").disabled = true;
+}
+el("linkPanel").ontoggle = async () => {
+  if (!el("linkPanel").open) return;
+  try {
+    resourcePage = tab.url;
+    const data = await chrome.runtime.sendMessage({
+      action: "find",
+      url: resourcePage,
+    });
+    if (data.error) throw Error(data.error);
+    resources = data.resources;
+    filterResources();
+  } catch (e) {
+    error(e);
+  }
+};
+el("resourceSearch").oninput = () => resourcePage && filterResources();
+el("resourceList").onchange = () => {
+  el("link").disabled = !el("resourceList").value;
+};
+el("link").onclick = () => {
+  const resource = el("resourceList").value;
+  if (resource) {
+    el("link").disabled = true;
+    refresh("link", { resource }, resourcePage).catch(error);
+  }
+};
+el("unlink").onclick = () => refresh("unlink", {}, tab?.url).catch(error);
+el("retry").onclick = () => refresh("lookup").catch(error);
 
 for (const id of ["save", "complete", "add", "start"])
   el(id).onclick = () => refresh(id).catch(error);

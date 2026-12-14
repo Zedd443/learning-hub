@@ -98,6 +98,7 @@
         !data?.title ||
         !data.tracking_allowed ||
         data.inherited ||
+        data.video_tracking === false ||
         advertising()
       )
         return;

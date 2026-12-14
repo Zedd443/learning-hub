@@ -211,3 +211,34 @@ class TestHub(unittest.TestCase):
         updated = {l["id"]:l for l in result["lessons"]}
         self.assertEqual(updated["S11m0"]["sectionPercent"],100)
         self.assertFalse(updated["S12m0"].get("sectionPercent"))
+
+    def test_link_and_unlink_external_page_without_duplicate_or_progress(self):
+        self.state["prefs"]["extension"] = True
+        self.assertEqual(self.save().status_code, 200)
+        headers = {"Authorization": "Bearer " + self.state["token"]}
+        page = "https://example.com/lessons/new-lesson"
+        def action(name, url=page, **extra):
+            return self.client.post("/api/extension", json=dict(action=name, url=url, **extra), headers=headers)
+        brown = next(r for r in self.state["resources"] if r["title"] == "3Blue1Brown · Calculus")
+        lesson = "https://www.3blue1brown.com/lessons/derivatives/"
+        self.assertEqual(action("lookup", lesson).json()["id"], brown["id"])
+        self.assertEqual(action("lookup").json(), {})
+        self.assertIn(brown["id"], {r["id"] for r in action("find").json()["resources"]})
+        linked = action("link", resource=brown["id"]).json()
+        self.assertEqual(linked["id"], brown["id"])
+        self.assertTrue(linked["linked"])
+        self.assertTrue(linked["inherited"])
+        self.assertFalse(linked["tracking_allowed"])
+        self.assertEqual(action("lookup", page + "?utm_source=learning#section").json()["id"], brown["id"])
+        self.assertEqual(action("link", resource="anything").status_code, 422)
+        self.assertEqual(len(server.state()["resources"]), len(self.state["resources"]))
+        self.assertEqual(server.state()["progress"], [])
+        self.state = server.state()
+        next(c for c in self.state["courses"] if c["id"] == "S0")["enrolled"] = True
+        self.assertEqual(self.save().status_code, 200)
+        self.assertEqual(action("save", seconds=100, position=100).status_code, 422)
+        self.assertEqual(action("save", brown["url"], seconds=100, position=100).status_code, 422)
+        self.assertEqual(action("manual", percent=30).json()["percent"], 30)
+        self.assertEqual(action("unlink").json(), {})
+        self.assertEqual(action("lookup", lesson).json()["percent"], 30)
+        self.assertEqual(action("lookup").json(), {})

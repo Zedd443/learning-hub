@@ -1,0 +1,73 @@
+{
+  "calculus": {
+    "playlist": "PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+    "lessons": [
+      "essence-of-calculus",
+      "derivatives",
+      "derivatives-power-rule",
+      "derivatives-trig-functions",
+      "chain-rule-and-product-rule",
+      "eulers-number",
+      "implicit-differentiation",
+      "limits",
+      "integration",
+      "area-and-slope",
+      "higher-order-derivatives",
+      "taylor-series",
+      "derivatives-and-transforms"
+    ],
+    "videos": [
+      "WUvTyaaNkzM",
+      "9vKqVkMQHKk",
+      "S0_qX4VJhMQ",
+      "YG15m2VwSjA",
+      "m2MIpDrF7Es",
+      "qb40J4N1fa4",
+      "kfF40MiS7zA",
+      "rfG8ce4nNh0",
+      "FnJqaIESC2s",
+      "BLkz5LGWihw",
+      "3d6DsjIBzJ4",
+      "CfW845LNObM"
+    ]
+  },
+  "linear-algebra": {
+    "playlist": "PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+    "lessons": [
+      "vectors",
+      "span",
+      "linear-transformations",
+      "matrix-multiplication",
+      "3d-transformations",
+      "determinant",
+      "inverse-matrices",
+      "nonsquare-matrices",
+      "dot-products",
+      "cross-products",
+      "cross-products-extended",
+      "cramers-rule",
+      "change-of-basis",
+      "eigenvalues",
+      "quick-eigen",
+      "abstract-vector-spaces"
+    ],
+    "videos": [
+      "fNk_zzaMoSs",
+      "k7RM-ot2NWY",
+      "kYB8IZa5AuE",
+      "XkY2DOUCWMU",
+      "rHLEWRxRGiM",
+      "Ip3X9LOh2dk",
+      "uQhTuRlWMxw",
+      "v8VSDg_WQlA",
+      "LyGKycYT2v0",
+      "eu6i7WJeinw",
+      "BaM7OCEm3G0",
+      "jBsC34PxzoM",
+      "P2LTAUO1TdA",
+      "PFDu9oVAE-g",
+      "e50Bj7jn9IQ",
+      "TgKwz5Ikpc8"
+    ]
+  }
+}
