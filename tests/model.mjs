@@ -121,8 +121,16 @@ test("the next action skips optional material, then leads through attempts to th
   for (const a of courseTests(d, c)) {
     assert.equal(courseStep(d, c).item.id, a.id);
     d.attempts.push({ assessment: a.id, status: "Submitted" });
+    assert.equal(courseStep(d, c).label, "Grade submission");
+    assert.notEqual(status(d, "courses", c), "Completed");
+    d.attempts.at(-1).status = "Failed";
+    assert.equal(courseStep(d, c).label, "Retry assessment");
+    d.attempts.at(-1).status = "Passed";
   }
   assert.equal(courseStep(d, c).objective, true);
+  assert.equal(status(d, "courses", c), "Review objective");
+  c.reviewed = true;
+  assert.equal(status(d, "courses", c), "Completed");
   const other = d.courses[1];
   d.lessons = d.lessons.filter((l) => l.module !== "S1m");
   assert.equal(courseStep(d, other).table, "assessments");

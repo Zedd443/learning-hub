@@ -66,6 +66,12 @@ export function path(d, t, x) {
   };
 }
 export function lessons(d, t, x) {
+  if (t === "courses") {
+    const ids = new Set(
+      d.modules.filter((m) => m.course === x.id).map((m) => m.id),
+    );
+    return d.lessons.filter((l) => ids.has(l.module));
+  }
   return d.lessons.filter((l) => path(d, "lessons", l)[t]?.id === x.id);
 }
 export function materials(d, id) {
@@ -103,13 +109,21 @@ export function percent(d, t, x) {
       ) / links.length,
     );
   }
-  const list = lessons(d, t, x).filter(
-    (l) =>
-      !l.optional &&
-      (t === "courses" ||
-        t === "modules" ||
-        !path(d, "lessons", l).courses.optional),
-  );
+  if (t === "programs" || t === "semesters") {
+    const terms = new Set(
+      t === "semesters"
+        ? [x.id]
+        : d.semesters.filter((s) => s.program === x.id).map((s) => s.id),
+    );
+    const core = d.courses.filter((c) => terms.has(c.semester) && !c.optional);
+    const exams = d.assessments.filter((a) => terms.has(a.semester));
+    const done =
+      core.filter((c) => c.enrolled && c.reviewed && courseStep(d, c).objective)
+        .length +
+      exams.filter((a) => status(d, "assessments", a) === "Passed").length;
+    return Math.floor((100 * done) / (core.length + exams.length || 1));
+  }
+  const list = lessons(d, t, x).filter((l) => !l.optional);
   return list.length
     ? Math.floor(
         (100 * list.filter((l) => percent(d, "lessons", l) === 100).length) /
@@ -123,7 +137,12 @@ export function status(d, t, x) {
       d.attempts.filter((a) => a.assessment === x.id).at(-1)?.status ||
       "Not started"
     );
-  if (t === "courses" && !x.enrolled) return "Not enrolled";
+  if (t === "courses") {
+    if (!x.enrolled) return "Not enrolled";
+    const step = courseStep(d, x);
+    if (step.objective) return x.reviewed ? "Completed" : "Review objective";
+    if (step.table === "assessments") return step.label;
+  }
   if (t === "lessons" && !enrolled(d, t, x)) return "Not started";
   const p = percent(d, t, x);
   if (p === 100) return "Completed";
@@ -370,21 +389,23 @@ export function courseStep(d, c) {
           : "Open lesson",
     };
   const test = courseTests(d, c).find(
-    (a) => !["Passed", "Submitted"].includes(status(d, "assessments", a)),
+    (a) => status(d, "assessments", a) !== "Passed",
   );
   if (test)
     return {
       table: "assessments",
       item: test,
       label:
-        status(d, "assessments", test) === "In progress"
-          ? "Resume assessment"
-          : "Open assessment",
+        {
+          "In progress": "Resume assessment",
+          Submitted: "Grade submission",
+          Failed: "Retry assessment",
+        }[status(d, "assessments", test)] || "Open assessment",
     };
   return {
     table: "courses",
     item: c,
-    label: "Review objective",
+    label: c.reviewed ? "View results" : "Review objective",
     objective: true,
   };
 }

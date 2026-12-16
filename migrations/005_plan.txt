@@ -1,0 +1,159 @@
+# S1
+S0
+S16|Descriptive Statistics|7:Units, variables and measurement scales|7:Median, quartiles and spread|Compare two skewed samples and justify a summary statistic.|Median of 2, 4, 7, 9, 90?|7
+S17|Python Programming|py:Control flow and functions|py:Lists and dictionaries|Write a frequency counter and test it on an empty list.|What does len(set([1,1,2,4])) return?|3
+S18|Data Visualization|6:Mapping variables to aesthetics|6:Facets and scales|Redraw a misleading chart with comparable axes.|How many panels result from crossing 2 rows and 3 columns of categories?|6
+S19|Discrete Mathematics|8:Counting by multiplication|8:Permutations and combinations|Enumerate ordered and unordered samples without replacement.|How many unordered pairs can be selected from 8 people?|28
+S20|Data Collection and Ethics|7:Observational versus experimental data|7:Selection bias and nonresponse|Write a consent-aware survey plan and list two sources of bias.|Of 200 invitations, 120 respond. Nonresponse rate in percent?|40
+# S2
+S1 S0
+S2 S19
+S21 S17|Relational Databases|sql:Tables and primary keys|sql:Joins and aggregates|Join transactions to customers and reconcile totals.|An inner join matches 3 left rows and 4 right rows on the same single key. Output rows?|12
+S22 S0 S17|Numerical Analysis|oct:Polynomial evaluation and roots|oct:Numerical integration|Compare quadrature error at two step sizes.|One trapezoid for x squared on [0,2] gives what integral estimate?|4
+S23 S16|Exploratory Data Analysis|6:Variation and unusual values|6:Covariation and missing observations|Profile missingness by group and investigate an outlier.|With Q1=4 and Q3=10, what is the upper 1.5 IQR fence?|19
+S24 S17|Reproducible Computing|6:Projects and file paths|6:Quarto reports|Render a report from raw data in a clean session.|A pipeline drops 5 of 80 rows then appends 12. Final row count?|87
+# S3
+S3 S2 S0
+S25 S1|Data Wrangling|6:Pivoting wide and long data|6:String and date transformations|Reshape a monthly panel and check key uniqueness.|20 complete units across 12 months yield how many unit-month rows?|240
+S26 S2 S17|Monte Carlo Methods|11:Random samples and simulation|9:Variance of sample means|Estimate a tail probability and report simulation uncertainty.|For Bernoulli p=0.5 and 100 independent trials, standard error of the proportion?|0.05
+S27 S1|Matrix Methods|4:Orthogonal projection|4:Singular value decomposition|Construct a rank-one approximation and quantify residual error.|For singular values 5 and 2, squared Frobenius error of the best rank-one approximation?|4
+S28 S20 S2|Survey Design|15:Stratification and allocation|15:Cluster sampling and weights|Design a stratified survey and compute inclusion weights.|What is the inverse probability weight for inclusion probability 0.125?|8
+S29 S1 S0|Optimization for Statistics|1:Gradients and directional derivatives|1:Constraints and stationary points|Minimize a squared loss and verify curvature.|For loss (x-3)^2, take one gradient step from 0 with rate 0.1. New x?|0.6
+# S4
+S4 S3
+S5 S4
+S6 S5 S28
+S7 S1 S5
+S30 S3|Stochastic Processes|31:Transition probabilities|31:Stationary distributions|Find equilibrium probabilities for a two-state chain.|Transition probabilities A to B=0.2 and B to A=0.3. Stationary probability of A?|0.6
+S31 S5|Resampling Methods|7:Randomization tests|7:Bootstrap distributions|Compare a permutation test with a bootstrap interval.|For a size-2 bootstrap from two distinct rows, probability the first row is never drawn?|0.25
+# S5
+S8 S7
+S9 S6
+S10 S27 S5
+S11 S7
+S32 S6|Categorical Data Analysis|18:Contingency tables|18:Independence and association|Compare odds across two exposure groups.|For a 2 by 2 table with rows (8,2) and (4,4), cross-product odds ratio ad/bc?|4
+S33 S7|Causal Inference|32:Potential outcomes and confounding|32:Difference in differences|Estimate a policy effect and discuss parallel trends.|Treated mean rises 5 to 12, control rises 4 to 7. Difference in differences?|4
+# S6
+S12 S11 S3
+S34 S7|Predictive Modeling|17:Training and test error|17:Cross-validation and feature selection|Compare validation errors against a baseline without leakage.|Mean squared error for residuals -1, 2 and 2?|3
+S35 S10|Unsupervised Learning|17:Hierarchical linkage|28:Silhouette analysis|Compare cluster stability under two feature scalings.|Silhouette for within distance 2 and nearest other cluster distance 5?|0.6
+S36 S1 S25|Advanced R Programming|34:Environments and lexical scope|34:Function factories and iteration|Write a reusable transformation with explicit input checks.|How many values does seq(2,10,by=2) produce?|5
+S37 S21 S25|Large Dataset Processing|6:Lazy database queries|6:Arrow and partitioned files|Aggregate a partitioned dataset without loading all rows.|How many batches of at most 1000 rows cover 10001 rows?|11
+S38 S7|Nonlinear Regression|17:Polynomial regression|17:Splines and smoothers|Compare a spline to a polynomial on held-out observations.|A full degree-4 univariate polynomial has how many coefficients including intercept?|5
+# S7
+S13 S12 S34
+S39 S12|Bayesian Computation|27:Posterior sampling|27:Trace diagnostics and posterior prediction|Compare two chains and report effective sample size.|With 4000 draws and integrated autocorrelation time 5, effective sample size?|800
+S40 S34|High-Dimensional Statistics|30:Ridge penalties|30:Lasso and sparsity|Trace coefficient paths and explain feature scaling.|For coefficients 3 and -4, what is the L1 norm?|7
+S41 S11|Economic Data Lab|37:Series definitions and frequencies|23:Inflation adjustments and transformations|Align two time series and compute real growth.|Nominal index 132 and price index 110, both base 100. Real index?|120
+S14 S33 S6
+# S8
+S42 S34 S32|Classification Diagnostics|28:Confusion matrices and thresholds|28:Calibration curves|Choose a threshold under asymmetric error costs.|With TP=18, FP=6 and FN=2, precision as a fraction?|0.75
+S43 S14 S24|Replication Lab|38:Dataset documentation|6:Executable analysis reports|Replicate a published summary and reconcile discrepancies.|Reported mean 40 and replicated mean 42. Absolute relative discrepancy in percent?|5
+S44 S13 S42|Model Monitoring|28:Time-aware validation splits|23:Rolling forecast accuracy|Set a drift trigger and test it on successive windows.|MAE rises from 4 to 5. Relative increase in percent?|25
+S15 S14 S43
+# A1
+A0
+A16|Introduction to Business|biz:Ownership structures|biz:Functions and organizational design|Map responsibilities for a small trading company.|Three partners split 900 in a 2:2:1 ratio. Smallest share?|180
+A17|Microeconomics|micro:Demand and supply|micro:Elasticity and pricing|Estimate the revenue impact of a price change.|At equilibrium 100-2P=10+P. Find P.|30
+A18|Business Mathematics|73:Percentages and compound growth|73:Annuities and present value|Compare two payment schedules on the same date.|Future value of 1000 after 2 years at 10% compounded annually?|1210
+A19|Business Statistics|7:Sample summaries|7:Sampling variability|Compare average sales and variability across stores.|Weighted average price of 2 units at 10 and 3 units at 15?|13
+A20|Spreadsheet Fundamentals|calc:Relative and absolute references|calc:Conditional sums and validation|Build a sales register with independently checked totals.|If A1:A3 holds 4, 7, 9 what does SUMIF for values above 5 sum to?|16
+# A2
+A1 A0
+A2 A0
+A21 A0|Bookkeeping Lab|89:Chart of accounts|89:Posting and balancing transactions|Post ten transactions and reconcile the ledger to a trial balance.|Cash starts at 800, receives 240 and pays 150. Ending cash?|890
+A22 A16|Business Law and Ethics|biz:Ethical decision making|biz:Corporate responsibility and stakeholders|Draft a conflict-of-interest disclosure and propose a safeguard.|An executive wants to award a contract to a relative without competitive bids. Explain the conflict and propose an independent review.|manual
+A23 A17|Macroeconomics|macro:GDP and national accounts|macro:Inflation and monetary policy|Interpret a rate change for a borrowing business.|Consumption 60, investment 20, government 25, exports 10, imports 15. GDP?|100
+A24 A20|Accounting Databases|sql:Invoice tables and constraints|sql:Joining invoices and payments|Find unmatched payments and duplicate invoices.|100 unique invoices include 8 unpaid. How many are paid if none are partial?|92
+# A3
+A3 A1 A2
+A4 A1
+A25 A2|Receivables and Credit Risk|57:Receivables and write-offs|57:Aging and allowance estimates|Prepare an aging schedule and adjusting entry.|Expected loss on 1000 at 2% and 500 at 10% combined?|70
+A26 A2|Inventory Systems Lab|57:Perpetual inventory entries|57:Physical counts and shrinkage|Reconcile a physical count to perpetual records.|Book count 125, actual 119, unit cost 8. Shrinkage cost?|48
+A27 A24 A21|Internal Controls|82:Transaction authorization|83:Segregation of duties and walkthroughs|Prepare a control matrix for purchases and disbursements.|6 exceptions in 120 approvals. Exception rate in percent?|5
+A28 A19 A20|Accounting Analytics|6:Importing ledger files|6:Grouping and exception filters|Identify unusual entries by vendor and reporting period.|A vendor accounts for 45 of 300 total spend. Share in percent?|15
+# A4
+A5 A4
+A6 A3
+A8 A18 A3
+A29 A4|Process Costing Lab|65:Equivalent units|65:Production cost reconciliation|Reconcile completed output and ending work in process.|800 completed units plus 200 ending units 40% converted. Weighted-average conversion equivalents?|880
+A30 A3|Cash Flow Analysis|57:Indirect operating cash flows|73:Free cash flow|Bridge net income to operating and free cash flows.|Net income 100, depreciation 20, inventory increase 15, no other adjustments. Operating cash flow?|105
+A31 A3 A19|Financial Statement Analysis|73:Liquidity and leverage ratios|86:Comparative annual statements|Explain a change in profitability using a ratio decomposition.|Profit margin 0.1, asset turnover 2 and equity multiplier 3. ROE in percent?|60
+# A5
+A7 A6
+A9 A1
+A10 A27 A3
+A32 A8|Investment Appraisal|73:Discounted project cash flows|74:NPV sensitivity and scenarios|Compare two investments using incremental cash flows.|Initial cost 80, receipt 110 after one year, discount rate 10%. NPV?|20
+A33 A5|Responsibility Accounting|65:Cost and profit centers|68:Controllability and incentives|Prepare a controllable profit report for two divisions.|Controllable revenue 500 less controllable costs 380. Controllable margin?|120
+A34 A5 A20|Financial Planning Lab|65:Linked operating budgets|calc:Scenario analysis|Build a rolling sales, inventory and cash budget.|Sales 900 units, desired closing stock 120 and opening stock 80. Planned production?|940
+# A6
+A11 A7
+A35 A10|Audit Sampling|83:Sampling risk and populations|15:Systematic and random selection|Document a sample selection and evaluate exceptions.|Systematic interval for population 2400 and sample 80?|30
+A36 A9|Tax Administration Lab|77:Registration and taxpayer records|76:Filing evidence and reconciliations|Build a simulated filing checklist with dated official references.|Simulated liability 750 and credits 620. Balance payable?|130
+A37 A8|Treasury Management|74:Cash conversion cycle|75:Short-term financing|Prepare a 13-week liquidity forecast and size a funding gap.|Inventory 40 days, collection 25 days, payment 30 days. Cash cycle in days?|35
+A38 A8|Financial Risk Management|74:Currency exposures|94:Hedging alternatives|Compare unhedged and hedged cash flows in a scenario.|Net USD payable after offsetting 250 receivable against 900 payable?|650
+A39 A7|Public Sector Accounting Lab|85:Budget realization reports|85:Accrual statements and notes|Reconcile a simulated budget report to accrual records.|Actual expenditure 840 versus budget 1000. Budget utilization in percent?|84
+# A7
+A12 A11
+A13 A7
+A40 A35|Advanced Assurance|95:Risk assessment and group audits|95:Opinions and reporting implications|Draft an evidence memo and justify the proposed opinion.|Projected misstatement 95 exceeds materiality 70 by how much?|25
+A41 A33|Strategic Management Accounting|93:Performance indicators|68:Relevant costs and limiting factors|Rank products under a scarce capacity constraint.|Unit contribution 36 for 3 machine hours. Contribution per machine hour?|12
+A42 A28 A31|Accounting Research Methods|7:Confounding and study design|86:Issuer selection and annual report evidence|Specify a testable question and construct a firm-year sample.|12 firms over 5 years less 7 missing observations. Usable firm-years?|53
+# A8
+A14 A32 A31
+A43 A12|Group Cash Flow Lab|92:Acquisition cash flows|90:Elimination of internal transfers|Prepare a group cash bridge with acquisition adjustments.|Cash consideration 600 less subsidiary cash acquired 90. Net outflow magnitude?|510
+A44 A13 A34|Integrated Financial Modeling|87:Growth and reinvestment assumptions|calc:Cross-statement checks|Link three forecast statements and test the balance sheet identity.|Forecast assets 950 and liabilities 580. Required equity?|370
+A15 A14 A44 A42
+# C1
+C0
+C1
+C16|Engineering Chemistry|chem:Composition and stoichiometry|chem:Solutions and concentration|Prepare a mass balance for a simulated materials sample.|Mass percent of 12 g salt in 300 g total solution?|4
+C17|Engineering Graphics|139:Coordinates and layers|139:Dimensioning and drawing scales|Produce a dimensioned plan and elevation of a simple room.|At 1:100 scale, 6 m is how many mm on paper?|60
+C18|Computational Thinking|py:Loops and conditional expressions|py:Functions and error handling|Write a unit converter with invalid input checks.|How many values are produced by range(0,10,2)?|5
+C19|Physics Laboratory|104:Units and significant figures|104:Motion measurements and uncertainty|Fit a velocity from repeated position observations.|Displacement 12 m in 3 s. Average velocity in m/s?|4
+# C2
+C2 C1
+C4 C17
+C20 C0|Multivariable Engineering Mathematics|1:Partial differentiation|1:Area and volume integrals|Integrate a nonuniform load over a rectangle.|Integral of x over 0 to 2 in x and 0 to 3 in y?|6
+C21 C18|Engineering Probability and Statistics|7:Distributions and sample summaries|7:Confidence intervals for means|Quantify the uncertainty of a material test mean.|Sample SD 12 with 36 independent observations. Estimated standard error?|2
+C22 C1|Dynamics|104:Newton laws and acceleration|104:Work and energy|Check a motion calculation using energy conservation.|Kinetic energy in J of 4 kg moving at 3 m/s?|18
+C23 C16|Materials Science|116:Binders and aggregates|116:Hydration and curing|Compare two concrete mixes and document curing effects.|Water mass 180 and cement mass 360. Water-cement ratio?|0.5
+# C3
+C3 C2
+C9 C2
+C24 C18 C0|Numerical Methods|oct:Linear systems and residuals|oct:Numerical root finding|Check convergence against a case with a known solution.|One Newton step for x squared minus 2 from x=2 gives what value?|1.5
+C25 C4|Geospatial Analysis|109:Coordinate reference systems|109:Buffers and spatial joins|Map a corridor and report its area in projected units.|A rectangular 2 km by 20 m corridor covers how many hectares?|4
+C26 C23 C21|Materials Testing Lab|116:Strength test procedures|7:Scatter and outlier analysis|Compare replicate strength measurements with a variability report.|Mean of 24, 27 and 30 MPa in MPa?|27
+C27 C20|Fluid Mechanics|123:Fluid properties and pressure fields|123:Momentum control volumes|Draw a control volume and balance momentum for steady flow.|Mass flow 4 kg/s changes velocity from 2 to 5 m/s along one axis. Momentum rate change in N?|12
+# C4
+C5 C3
+C10 C9
+C11 C27
+C12 C4
+C28 C9|Geotechnical Laboratory|122:Index properties|122:Moisture and density curves|Plot a compaction curve and identify its peak.|Wet mass 120 g and dry mass 100 g. Gravimetric water content in percent?|20
+C29 C3|Structural Mechanics Lab|106:Axial deformation|105:Beam deflections|Compare an analytical solution with a measured deflection.|Measured deflection 11 mm versus predicted 10 mm. Absolute difference as percent of prediction?|10
+# C5
+C6 C5 C24
+C7 C5 C23
+C8 C5
+C30 C11|Open Channel Flow|123:Energy in free surface flow|126:Cross sections and water profiles|Compare two channel profiles under identical inflows.|Flow of 12 cubic m/s through 6 square m. Mean velocity in m/s?|2
+C31 C11 C21|Catchment Hydrology|127:Loss models and effective rainfall|127:Runoff hydrographs|Compare simulated runoff volumes for two storm events.|10 mm effective rainfall over 2 square km gives what volume in cubic m?|20000
+C32 C12|Traffic Operations|128:Speed, density and flow|128:Signal timing and capacity|Compare peak demand with effective intersection capacity.|Density 20 vehicles/km and mean speed 45 km/h. Flow in vehicles/hour?|900
+# C6
+C13 C17
+C33 C12 C9|Pavement Engineering|128:Subgrade and pavement layers|128:Traffic loading and deterioration|Estimate rehabilitation quantities for a road segment.|Volume in cubic m for a 100 m by 7 m overlay 0.05 m thick?|35
+C34 C10 C28|Ground Improvement|120:Settlement mechanisms|121:Consolidation and drainage paths|Compare settlement time under two drainage assumptions.|If time scales with drainage length squared, by what factor does time change when length doubles?|4
+C35 C31|Water Resources Planning|125:Reservoir mass balance|125:Allocation under scarcity|Simulate monthly storage under contrasting demands.|Initial storage 80, inflow 30, release 25 and loss 5. Final storage?|80
+C36 C17 C25|Building Information Modeling|135:IFC elements and properties|135:Model quantities and drawing exchange|Reconcile model quantities with a dimensioned plan.|Gross wall area 36 square m less two openings of 3 square m each. Net area?|30
+C37 C6 C22|Structural Dynamics|104:Oscillations and damping|113:Modal analysis|Compare a computed natural frequency to a single oscillator.|Undamped angular frequency in rad/s for stiffness 400 N/m and mass 4 kg?|10
+# C7
+C14 C6 C24
+C38 C13|Construction Economics|129:Cost estimation and escalation|129:Discounted life-cycle costs|Compare life-cycle costs of two maintenance strategies.|Present cost of 110 due in one year at 10% discount?|100
+C39 C13|Project Scheduling Lab|129:Precedence networks and float|130:Resource leveling|Build a baseline schedule and identify a critical path.|Two parallel paths last 8 and 11 days before a shared 2-day finish. Total days?|13
+C40 C13 C21|Quality and Risk Management|129:Quality control and inspections|129:Uncertainty in project planning|Create a risk register with expected costs and owners.|Expected cost for a 0.2 probability of a 5000 loss?|1000
+C41 C30 C31|Urban Drainage Modeling|127:Catchment runoff scenarios|126:Hydraulic boundary conditions|Document a drainage model and test sensitivity to inflow.|Peak flow rises from 8 to 10 cubic m/s. Increase in percent?|25
+# C8
+C42 C14 C29|Computational Verification|134:Mesh refinement|131:Error and convergence|Report successive mesh results and compare to a benchmark.|Computed value 98 versus benchmark 100. Absolute relative error in percent?|2
+C43 C35 C38|Infrastructure Alternatives|125:Multi-objective planning|129:Evaluation of project alternatives|Rank three alternatives and test sensitivity to weights.|Weighted score for 80 with weight 0.6 and 60 with weight 0.4?|72
+C44 C36 C39|Construction Coordination|135:Model coordination and issues|129:Change orders and documentation|Issue a coordinated drawing revision with a change register.|Original cost 900, additions 120 and deductions 35. Revised cost?|985
+C15 C41 C44 C43 C7

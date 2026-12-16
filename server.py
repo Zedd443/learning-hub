@@ -10,6 +10,7 @@ from fastapi.responses import JSONResponse
 from metadata import metadata
 from external_routes import identity as url_identity, resolve
 
+from migrations.curriculum import expand
 from migrations.upgrade import upgrade_records, upgrade_enrollments, upgrade_assessments, upgrade_focus, meaningful
 
 ROOT = Path(__file__).parent.resolve()
@@ -89,6 +90,14 @@ def db(write=False):
                 upgrade_focus(saved)
                 replace(conn, saved)
                 conn.execute("PRAGMA user_version=4")
+            conn.commit()
+        if conn.execute("PRAGMA user_version").fetchone()[0] < 5:
+            conn.execute("BEGIN IMMEDIATE")
+            if conn.execute("PRAGMA user_version").fetchone()[0] < 5:
+                saved = read(conn)
+                expand(saved)
+                replace(conn, saved)
+                conn.execute("PRAGMA user_version=5")
             conn.commit()
         conn.execute("BEGIN IMMEDIATE" if write else "BEGIN")
         yield conn
@@ -394,6 +403,7 @@ def save(payload: dict):
         if payload.get("rotate") or not conn.execute("SELECT 1 FROM courses LIMIT 1").fetchone():
             if payload.get("lessons") and not any(l.get("focus") for l in payload["lessons"]):
                 upgrade_focus(payload)
+            expand(payload)
         replace(conn, payload)
         if payload.get("rotate"):
             conn.execute("UPDATE settings SET token=?", (secrets.token_urlsafe(32),))
@@ -488,7 +498,11 @@ def update_progress(payload: dict):
             check(conn.execute("SELECT 1 FROM resources WHERE id=?", (rid,)).fetchone(), "Resource missing")
             courses = resource_courses(conn, rid)
             check(not courses or any(c["enrolled"] for c in courses), "Enroll in an associated course first")
-            p, changed = save_progress(conn, rid, changes, settings.get("threshold", 95))
+            if lesson and lesson.get("scopedResource") == rid and set(changes) == {"percent"}:
+                number(changes["percent"], 0, 100)
+                changed = changes["percent"] != lesson.get("sectionPercent", 0)
+            else:
+                p, changed = save_progress(conn, rid, changes, settings.get("threshold", 95))
         else:
             check(lesson is not None, "Missing resource or lesson")
             check(not conn.execute("SELECT 1 FROM links WHERE lesson=?", (lesson_id,)).fetchone(), "Select a resource")

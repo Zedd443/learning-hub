@@ -28,7 +28,7 @@ class TestHub(unittest.TestCase):
         self.assertEqual(server.state()["progress"], self.state["progress"])
 
     def test_atomic_and_cycles(self):
-        self.state["courses"][0]["requires"] = [self.state["courses"][1]["id"]]
+        self.state["courses"][0]["requires"] = ["S1"]
         self.assertEqual(self.save().status_code, 422)
         self.assertNotIn("requires", server.state()["courses"][0])
         self.state = server.state()
@@ -103,7 +103,9 @@ class TestHub(unittest.TestCase):
         self.assertTrue(result["progress"][0]["started"])
         self.assertEqual(result["prefs"]["lastLesson"], l)
         result = self.client.post("/api/progress", json={**payload, "changes": {"percent": 100}}).json()
-        self.assertEqual(result["progress"][0]["percent"], 100)
+        self.assertEqual(result["progress"][0]["percent"], 0)
+        self.assertEqual(result["lessons"][0]["sectionPercent"], 100)
+        self.assertEqual(result["lessons"][1]["sectionPercent"], 0)
 
     def test_external_video_alias_and_no_enrollment_on_lookup_or_add(self):
         self.state["prefs"]["extension"] = True
@@ -133,7 +135,7 @@ class TestHub(unittest.TestCase):
             conn.execute("PRAGMA user_version=1")
             conn.execute("UPDATE courses SET data=json_remove(data,'$.enrolled')")
             conn.execute("UPDATE courses SET data=json_set(data,'$.title','My custom course') WHERE id='S0'")
-            for lesson in self.state["lessons"][:2]:
+            for lesson in (l for l in self.state["lessons"] if l["id"] in ("S0m0","S0m1")):
                 original = server.upgrade_records.__globals__["TRANSLATIONS"]["lessons"][lesson["id"]]["title"][0]
                 broken = original.encode("utf-8").decode("cp1252")
                 conn.execute("UPDATE lessons SET data=json_set(data,'$.title',?,'$.started',json('true')) WHERE id=?", (broken, lesson["id"]))
@@ -242,3 +244,40 @@ class TestHub(unittest.TestCase):
         self.assertEqual(action("unlink").json(), {})
         self.assertEqual(action("lookup", lesson).json()["percent"], 30)
         self.assertEqual(action("lookup").json(), {})
+
+    def test_v4_curriculum_upgrade_keeps_work(self):
+        payload = json.loads((server.ROOT/"templates/demo.json").read_text(encoding="utf8"))
+        server.upgrade_focus(payload)
+        payload["courses"][0].update(title="Custom calculus", enrolled=True)
+        payload["progress"] = [dict(id=payload["links"][0]["resource"], percent=37)]
+        payload["attempts"] = [dict(id="submitted", assessment=payload["assessments"][0]["id"],
+            status="Submitted", snapshot=[], answers={"work":"Existing work"}, **{"pass":80})]
+        with server.db(True) as conn:
+            server.replace(conn,payload)
+            conn.execute("PRAGMA user_version=4")
+        after = server.state()
+        self.assertEqual(after["courses"][0]["title"],"Custom calculus")
+        self.assertTrue(after["courses"][0]["enrolled"])
+        self.assertEqual(after["progress"],payload["progress"])
+        self.assertEqual(after["attempts"],payload["attempts"])
+        self.assertEqual(after["lessons"][0]["sectionPercent"],37)
+        self.assertEqual(after["lessons"][1]["sectionPercent"],0)
+        self.assertEqual(after,server.state())
+
+    def test_programs_and_assessments(self):
+        d = self.state
+        visited = set()
+        for p in d["programs"]:
+            terms = [s["id"] for s in d["semesters"] if s["program"] == p["id"]]
+            self.assertEqual(len(terms),8)
+            for term, count in zip(terms,[6,6,6,6,6,6,5,4]):
+                courses = [c for c in d["courses"] if c["semester"]==term]
+                self.assertEqual(len(courses),count)
+                for c in courses:
+                    self.assertTrue(set(c.get("requires",[])) <= visited)
+                    visited.add(c["id"])
+                    self.assertTrue(any(a.get("course")==c["id"] for a in d["assessments"]))
+                    modules={m["id"] for m in d["modules"] if m["course"]==c["id"]}
+                    self.assertTrue(any(l["module"] in modules and not l.get("optional") for l in d["lessons"]))
+        self.assertEqual(len(visited),135)
+        self.assertEqual(len(set(q["assessment"] for q in d["questions"])),94)
