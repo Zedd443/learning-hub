@@ -264,6 +264,40 @@ class TestHub(unittest.TestCase):
         self.assertEqual(after["lessons"][1]["sectionPercent"],0)
         self.assertEqual(after,server.state())
 
+    def test_lesson_endpoints_preserve_existing_work(self):
+        original = self.state
+        by_lesson = {link["lesson"]: link for link in original["links"]}
+        self.assertEqual(by_lesson["S16.0.lesson"]["endpoint"],
+                         "https://openintrostat.github.io/ims/data-hello.html")
+        self.assertEqual(by_lesson["S31.1.lesson"]["endpoint"],
+                         "https://openintrostat.github.io/ims/foundations-bootstrapping.html")
+        for link in original["links"]:
+            link.pop("endpoint", None)
+        by_lesson["S16.0.lesson"]["endpoint"] = "https://example.com/custom"
+        lesson = next(l for l in original["lessons"] if l["id"] == "S31.1.lesson")
+        lesson["sectionPercent"] = 42
+        original["prefs"]["extension"] = True
+        with server.db(True) as conn:
+            server.replace(conn, original)
+            conn.execute("PRAGMA user_version=5")
+        after = server.state()
+        links = {link["lesson"]: link for link in after["links"]}
+        self.assertEqual(links["S16.0.lesson"]["endpoint"], "https://example.com/custom")
+        self.assertEqual(links["S31.1.lesson"]["endpoint"],
+                         "https://openintrostat.github.io/ims/foundations-bootstrapping.html")
+        self.assertEqual(next(l for l in after["lessons"] if l["id"] == lesson["id"])["sectionPercent"], 42)
+        headers = {"Authorization": "Bearer " + after["token"], "Origin": "chrome-extension://test"}
+        lookup = self.client.post("/api/extension", headers=headers,
+                                  json={"action": "lookup", "url": "https://example.com/custom"})
+        self.assertEqual(lookup.status_code, 200)
+        self.assertEqual(lookup.json()["id"], links["S16.0.lesson"]["resource"])
+        self.assertTrue(lookup.json()["inherited"])
+        self.assertFalse(lookup.json()["video_tracking"])
+        self.assertEqual(server.state(), after)
+        after["links"][0]["endpoint"] = "javascript:alert(1)"
+        self.state = after
+        self.assertEqual(self.save().status_code, 422)
+
     def test_programs_and_assessments(self):
         d = self.state
         visited = set()

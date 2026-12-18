@@ -142,7 +142,7 @@ def course_match(saved, visited):
     return 0
 
 
-def resolve(url, records, owner_url=None):
+def resolve(url, records, owner_url=None, section_links=()):
     """Return (resource, match mode) without guessing among equal matches."""
     key = identity(url)
     for row in records:
@@ -156,6 +156,10 @@ def resolve(url, records, owner_url=None):
     ]
     if manual:
         return (manual[0], "linked") if len(manual) == 1 else (None, "ambiguous")
+    section_ids = {rid for rid, endpoint in section_links if endpoint and identity(endpoint) == key}
+    sections = [row for row in records if row.get("id") in section_ids]
+    if sections:
+        return (sections[0], "section") if len(sections) == 1 else (None, "ambiguous")
     scores = [(course_match(row["url"], url), row) for row in records]
     best = max((score for score, _ in scores), default=0)
     if best:

@@ -1,0 +1,1287 @@
+{
+  "S1m3": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Sample data for plots",
+    "https://openintrostat.github.io/ims/explore-numerical.html"
+  ],
+  "S16.1.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Median, quartiles and spread",
+    "https://openintrostat.github.io/ims/explore-numerical.html"
+  ],
+  "A19.0.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Sample summaries",
+    "https://openintrostat.github.io/ims/explore-numerical.html"
+  ],
+  "C21.0.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Distributions and sample summaries",
+    "https://openintrostat.github.io/ims/explore-numerical.html"
+  ],
+  "S5m2": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Bootstrap intervals",
+    "https://openintrostat.github.io/ims/foundations-bootstrapping.html"
+  ],
+  "S31.1.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Bootstrap distributions",
+    "https://openintrostat.github.io/ims/foundations-bootstrapping.html"
+  ],
+  "A19.1.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Sampling variability",
+    "https://openintrostat.github.io/ims/foundations-bootstrapping.html"
+  ],
+  "S6m2": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Interpret a p-value in context",
+    "https://openintrostat.github.io/ims/foundations-randomization.html"
+  ],
+  "S9m1": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Randomization examples",
+    "https://openintrostat.github.io/ims/foundations-randomization.html"
+  ],
+  "S31.0.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Randomization tests",
+    "https://openintrostat.github.io/ims/foundations-randomization.html"
+  ],
+  "S16.0.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Units, variables and measurement scales",
+    "https://openintrostat.github.io/ims/data-hello.html"
+  ],
+  "S20.0.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Observational versus experimental data",
+    "https://openintrostat.github.io/ims/data-design.html"
+  ],
+  "S20.1.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Selection bias and nonresponse",
+    "https://openintrostat.github.io/ims/data-design.html"
+  ],
+  "A42.0.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Confounding and study design",
+    "https://openintrostat.github.io/ims/data-design.html"
+  ],
+  "C21.1.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Confidence intervals for means",
+    "https://openintrostat.github.io/ims/inference-one-mean.html"
+  ],
+  "C26.1.lesson": [
+    "https://www.openintro.org/go/?id=ims_online",
+    "Scatter and outlier analysis",
+    "https://openintrostat.github.io/ims/model-slr.html"
+  ],
+  "S1m2": [
+    "https://r4ds.hadley.nz/",
+    "Import and transform data in R",
+    "https://r4ds.hadley.nz/data-import.html"
+  ],
+  "A28.0.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Importing ledger files",
+    "https://r4ds.hadley.nz/data-import.html"
+  ],
+  "S15m4": [
+    "https://r4ds.hadley.nz/",
+    "Build a reproducible analysis and report",
+    "https://r4ds.hadley.nz/quarto.html"
+  ],
+  "S24.1.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Quarto reports",
+    "https://r4ds.hadley.nz/quarto.html"
+  ],
+  "S43.1.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Executable analysis reports",
+    "https://r4ds.hadley.nz/quarto.html"
+  ],
+  "S18.0.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Mapping variables to aesthetics",
+    "https://r4ds.hadley.nz/data-visualize.html"
+  ],
+  "S18.1.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Facets and scales",
+    "https://r4ds.hadley.nz/layers.html"
+  ],
+  "S23.0.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Variation and unusual values",
+    "https://r4ds.hadley.nz/EDA.html"
+  ],
+  "S23.1.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Covariation and missing observations",
+    "https://r4ds.hadley.nz/EDA.html"
+  ],
+  "S24.0.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Projects and file paths",
+    "https://r4ds.hadley.nz/workflow-scripts.html"
+  ],
+  "S25.0.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Pivoting wide and long data",
+    "https://r4ds.hadley.nz/data-tidy.html"
+  ],
+  "S25.1.lesson": [
+    "https://r4ds.hadley.nz/",
+    "String and date transformations",
+    "https://r4ds.hadley.nz/strings.html"
+  ],
+  "S37.0.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Lazy database queries",
+    "https://r4ds.hadley.nz/databases.html"
+  ],
+  "S37.1.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Arrow and partitioned files",
+    "https://r4ds.hadley.nz/arrow.html"
+  ],
+  "A28.1.lesson": [
+    "https://r4ds.hadley.nz/",
+    "Grouping and exception filters",
+    "https://r4ds.hadley.nz/data-transform.html"
+  ],
+  "S2m1": [
+    "https://online.stat.psu.edu/stat414/",
+    "PMFs, PDFs and cumulative probability",
+    "https://online.stat.psu.edu/stat414/Lesson07"
+  ],
+  "S3m1": [
+    "https://online.stat.psu.edu/stat414/",
+    "Distribution families, moments and covariance",
+    "https://online.stat.psu.edu/stat414/Lesson10"
+  ],
+  "S26.1.lesson": [
+    "https://online.stat.psu.edu/stat414/",
+    "Variance of sample means",
+    "https://online.stat.psu.edu/stat414/Lesson27"
+  ],
+  "S4m0": [
+    "https://online.stat.psu.edu/stat415/",
+    "Sampling distributions and estimator bias",
+    "https://online.stat.psu.edu/stat415/Lesson02"
+  ],
+  "S5m0": [
+    "https://online.stat.psu.edu/stat415/",
+    "Confidence intervals and error rates",
+    "https://online.stat.psu.edu/stat415/Lesson06"
+  ],
+  "S6m1": [
+    "https://online.stat.psu.edu/stat415/",
+    "Select a test and check its assumptions",
+    "https://online.stat.psu.edu/stat415/Lesson10"
+  ],
+  "S7m0": [
+    "https://online.stat.psu.edu/stat501/index",
+    "OLS assumptions and residual diagnostics",
+    "https://online.stat.psu.edu/stat501/Lesson04"
+  ],
+  "S8m0": [
+    "https://online.stat.psu.edu/stat504/index",
+    "Links, Poisson counts and overdispersion",
+    "https://online.stat.psu.edu/stat504/Lesson09"
+  ],
+  "S9m0": [
+    "https://online.stat.psu.edu/stat503/",
+    "Blocking, factorial designs and ANOVA",
+    "https://online.stat.psu.edu/stat503/Lesson05"
+  ],
+  "S10m0": [
+    "https://online.stat.psu.edu/stat505/",
+    "MANOVA and factor analysis",
+    "https://online.stat.psu.edu/stat505/Lesson08"
+  ],
+  "S11m1": [
+    "https://online.stat.psu.edu/stat510/",
+    "Stationarity, ACF, PACF and ARIMA",
+    "https://online.stat.psu.edu/stat510/Lesson01"
+  ],
+  "S28.0.lesson": [
+    "https://online.stat.psu.edu/stat506/",
+    "Stratification and allocation",
+    "https://online.stat.psu.edu/stat506/Lesson06"
+  ],
+  "S11m0": [
+    "https://otexts.com/fpp3/",
+    "Seasonality and decomposition",
+    "https://otexts.com/fpp3/decomposition.html"
+  ],
+  "S12m0": [
+    "https://otexts.com/fpp3/",
+    "Exponential smoothing, dynamic regression and rolling validation",
+    "https://otexts.com/fpp3/exponential-smoothing.html"
+  ],
+  "S41.1.lesson": [
+    "https://otexts.com/fpp3/",
+    "Inflation adjustments and transformations",
+    "https://otexts.com/fpp3/decomposition.html#sec-transformations"
+  ],
+  "S44.1.lesson": [
+    "https://otexts.com/fpp3/",
+    "Rolling forecast accuracy",
+    "https://otexts.com/fpp3/toolbox.html#sec-tscv"
+  ],
+  "S13m3": [
+    "https://scikit-learn.org/stable/user_guide.html",
+    "Alternative Python estimators",
+    "https://scikit-learn.org/stable/modules/linear_model.html"
+  ],
+  "S35.1.lesson": [
+    "https://scikit-learn.org/stable/user_guide.html",
+    "Silhouette analysis",
+    "https://scikit-learn.org/stable/modules/clustering.html#silhouette-coefficient"
+  ],
+  "S42.0.lesson": [
+    "https://scikit-learn.org/stable/user_guide.html",
+    "Confusion matrices and thresholds",
+    "https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics"
+  ],
+  "S42.1.lesson": [
+    "https://scikit-learn.org/stable/user_guide.html",
+    "Calibration curves",
+    "https://scikit-learn.org/stable/modules/calibration.html#calibration-curves"
+  ],
+  "S44.0.lesson": [
+    "https://scikit-learn.org/stable/user_guide.html",
+    "Time-aware validation splits",
+    "https://scikit-learn.org/stable/modules/cross_validation.html#cross-validation-of-time-series-data"
+  ],
+  "S12m1": [
+    "https://www.bayesrulesbook.com/",
+    "Conjugate priors and posterior updates",
+    "https://www.bayesrulesbook.com/chapter-5"
+  ],
+  "S14m2": [
+    "https://mixtape.scunning.com/",
+    "Design a study and identify assumptions for a causal claim",
+    "https://mixtape.scunning.com/03-potential_outcomes_and_randomization"
+  ],
+  "S33.0.lesson": [
+    "https://mixtape.scunning.com/",
+    "Potential outcomes and confounding",
+    "https://mixtape.scunning.com/03-potential_outcomes_and_randomization"
+  ],
+  "S33.1.lesson": [
+    "https://mixtape.scunning.com/",
+    "Difference in differences",
+    "https://mixtape.scunning.com/09-difference_in_differences"
+  ],
+  "S14m4": [
+    "https://adv-r.hadley.nz/",
+    "Monte Carlo programming",
+    "https://adv-r.hadley.nz/functionals.html"
+  ],
+  "S36.0.lesson": [
+    "https://adv-r.hadley.nz/",
+    "Environments and lexical scope",
+    "https://adv-r.hadley.nz/environments.html"
+  ],
+  "S36.1.lesson": [
+    "https://adv-r.hadley.nz/",
+    "Function factories and iteration",
+    "https://adv-r.hadley.nz/function-factories.html"
+  ],
+  "S17.0.lesson": [
+    "https://docs.python.org/3/tutorial/",
+    "Control flow and functions",
+    "https://docs.python.org/3/tutorial/controlflow.html"
+  ],
+  "C18.0.lesson": [
+    "https://docs.python.org/3/tutorial/",
+    "Loops and conditional expressions",
+    "https://docs.python.org/3/tutorial/controlflow.html"
+  ],
+  "S17.1.lesson": [
+    "https://docs.python.org/3/tutorial/",
+    "Lists and dictionaries",
+    "https://docs.python.org/3/tutorial/datastructures.html"
+  ],
+  "C18.1.lesson": [
+    "https://docs.python.org/3/tutorial/",
+    "Functions and error handling",
+    "https://docs.python.org/3/tutorial/errors.html"
+  ],
+  "S21.0.lesson": [
+    "https://www.postgresql.org/docs/current/tutorial.html",
+    "Tables and primary keys",
+    "https://www.postgresql.org/docs/current/tutorial-table.html"
+  ],
+  "A24.0.lesson": [
+    "https://www.postgresql.org/docs/current/tutorial.html",
+    "Invoice tables and constraints",
+    "https://www.postgresql.org/docs/current/tutorial-table.html"
+  ],
+  "S21.1.lesson": [
+    "https://www.postgresql.org/docs/current/tutorial.html",
+    "Joins and aggregates",
+    "https://www.postgresql.org/docs/current/tutorial-join.html"
+  ],
+  "A24.1.lesson": [
+    "https://www.postgresql.org/docs/current/tutorial.html",
+    "Joining invoices and payments",
+    "https://www.postgresql.org/docs/current/tutorial-join.html"
+  ],
+  "S22.0.lesson": [
+    "https://docs.octave.org/latest/",
+    "Polynomial evaluation and roots",
+    "https://docs.octave.org/latest/Polynomial-Manipulations.html"
+  ],
+  "S22.1.lesson": [
+    "https://docs.octave.org/latest/",
+    "Numerical integration",
+    "https://docs.octave.org/latest/Functions-of-One-Variable.html"
+  ],
+  "C24.0.lesson": [
+    "https://docs.octave.org/latest/",
+    "Linear systems and residuals",
+    "https://docs.octave.org/latest/Solving-Systems-of-Linear-Equations.html"
+  ],
+  "C24.1.lesson": [
+    "https://docs.octave.org/latest/",
+    "Numerical root finding",
+    "https://docs.octave.org/latest/Solvers.html"
+  ],
+  "A0m2": [
+    "https://opentuition.com/acca/fa/",
+    "Practice classifying transactions",
+    "https://opentuition.com/acca/fa/notes/fa-3-double-entry-bookkeeping/"
+  ],
+  "A4m2": [
+    "https://opentuition.com/acca/ma/",
+    "Practice overhead allocation",
+    "https://opentuition.com/acca/ma/notes/ma-8-accounting-for-overheads/"
+  ],
+  "A5m1": [
+    "https://opentuition.com/acca/pm/",
+    "Variance analysis and transfer pricing",
+    "https://opentuition.com/acca/pm/notes/pm-13-standard-costing-and-basic-variance-analysis/"
+  ],
+  "A5m2": [
+    "https://opentuition.com/acca/pm/notes/",
+    "Additional budget problems",
+    "https://opentuition.com/acca/pm/notes/pm-11-budgeting/"
+  ],
+  "A33.1.lesson": [
+    "https://opentuition.com/acca/pm/",
+    "Controllability and incentives",
+    "https://opentuition.com/acca/pm/notes/pm-17-divisional-performance-measurement/"
+  ],
+  "A41.1.lesson": [
+    "https://opentuition.com/acca/pm/",
+    "Relevant costs and limiting factors",
+    "https://opentuition.com/acca/pm/notes/pm-6-limiting-factors/"
+  ],
+  "A6m0": [
+    "https://opentuition.com/acca/fr/",
+    "Revenue recognition and asset measurement",
+    "https://opentuition.com/acca/fr/notes/fr-16-revenue-from-contracts-with-customers-ifrs-15/"
+  ],
+  "A6m1": [
+    "https://opentuition.com/acca/fr/notes/",
+    "Reference for measurement rules",
+    "https://opentuition.com/acca/fr/notes/fr-5-non-current-assets/"
+  ],
+  "A6m2": [
+    "https://opentuition.com/acca/fr/acca-financial-reporting-revision-lectures/",
+    "Impairment examples",
+    "https://opentuition.com/acca/fr/notes/fr-7-impairments-ias-36/"
+  ],
+  "A7m0": [
+    "https://opentuition.com/acca/fr/",
+    "Reporting framework refresher",
+    "https://opentuition.com/acca/fr/notes/fr-1-iasb-conceptual-framework/"
+  ],
+  "A7m1": [
+    "https://opentuition.com/acca/fr/notes/",
+    "Provisions, estimates, fair value and disclosures",
+    "https://opentuition.com/acca/fr/notes/fr-13-provisions-contingent-assets-and-contingent-liabilities-ias-37/"
+  ],
+  "A7m2": [
+    "https://opentuition.com/acca/fr/acca-financial-reporting-revision-lectures/",
+    "Worked disclosure cases",
+    "https://opentuition.com/acca/fr/notes/fr-18-fair-value-ifrs-13/"
+  ],
+  "A8m1": [
+    "https://opentuition.com/acca/fm/",
+    "Working capital decisions",
+    "https://opentuition.com/acca/fm/notes/fm-3-management-of-working-capital-1/"
+  ],
+  "A37.0.lesson": [
+    "https://opentuition.com/acca/fm/",
+    "Cash conversion cycle",
+    "https://opentuition.com/acca/fm/notes/fm-3-management-of-working-capital-1/"
+  ],
+  "A8m2": [
+    "https://opentuition.com/acca/fm/notes/",
+    "Extra NPV problems",
+    "https://opentuition.com/acca/fm/notes/fm-7-investment-appraisal-methods/"
+  ],
+  "A32.1.lesson": [
+    "https://opentuition.com/acca/fm/",
+    "NPV sensitivity and scenarios",
+    "https://opentuition.com/acca/fm/notes/fm-10-investment-appraisal-under-uncertainty/"
+  ],
+  "A37.1.lesson": [
+    "https://opentuition.com/acca/fm/notes/",
+    "Short-term financing",
+    "https://opentuition.com/acca/fm/notes/fm-6-management-of-working-capital-4-cash/"
+  ],
+  "A38.0.lesson": [
+    "https://opentuition.com/acca/fm/",
+    "Currency exposures",
+    "https://opentuition.com/acca/fm/notes/fm-23-foreign-exchange-risk-management/"
+  ],
+  "A10m1": [
+    "https://opentuition.com/acca/aa/",
+    "Materiality, evidence, testing and opinions",
+    "https://opentuition.com/acca/aa/notes/aa-10-audit-evidence/"
+  ],
+  "A10m2": [
+    "https://opentuition.com/acca/aa/notes/",
+    "Audit revision problems",
+    "https://opentuition.com/acca/aa/notes/aa-9-audit-risk/"
+  ],
+  "A27.1.lesson": [
+    "https://opentuition.com/acca/aa/",
+    "Segregation of duties and walkthroughs",
+    "https://opentuition.com/acca/aa/notes/aa-12-internal-control/"
+  ],
+  "A35.0.lesson": [
+    "https://opentuition.com/acca/aa/",
+    "Sampling risk and populations",
+    "https://opentuition.com/acca/aa/notes/aa-11-audit-sampling/"
+  ],
+  "A11m1": [
+    "https://opentuition.com/acca/sbr/",
+    "Acquisition accounting, goodwill and NCI",
+    "https://opentuition.com/acca/sbr/notes/sbr-3-basic-group-structures/"
+  ],
+  "A11m2": [
+    "https://opentuition.com/acca/sbr/notes/",
+    "Consolidation reference",
+    "https://opentuition.com/acca/sbr/notes/sbr-3-basic-group-structures/"
+  ],
+  "A43.1.lesson": [
+    "https://opentuition.com/acca/sbr/",
+    "Elimination of internal transfers",
+    "https://opentuition.com/acca/sbr/notes/sbr-3-basic-group-structures/"
+  ],
+  "A12m0": [
+    "https://opentuition.com/acca/sbr/",
+    "Associates, joint arrangements and intragroup profit",
+    "https://opentuition.com/acca/sbr/notes/sbr-4-joint-arrangements-ifrs-11/"
+  ],
+  "A12m1": [
+    "https://opentuition.com/acca/sbr/notes/",
+    "Currency translation reference",
+    "https://opentuition.com/acca/sbr/notes/sbr-6-foreign-currency-ias-21/"
+  ],
+  "A13m0": [
+    "https://opentuition.com/acca/sbr/notes/",
+    "Instruments, leases, tax, benefits and EPS",
+    "https://opentuition.com/acca/sbr/notes/sbr-14-financial-instruments-ias-32-ifrs-7-and-ifrs-9/"
+  ],
+  "A13m1": [
+    "https://opentuition.com/acca/sbr/",
+    "Apply disclosures to a reporting case",
+    "https://opentuition.com/acca/sbr/notes/sbr-16-operating-segments-ifrs-8/"
+  ],
+  "A15m3": [
+    "https://opentuition.com/acca/sbr/",
+    "Defend a new reporting case",
+    "https://opentuition.com/acca/sbr/notes/sbr-28-management-commentary-and-interpretation-of-financial-statements/"
+  ],
+  "A13m2": [
+    "https://opentuition.com/acca/aaa/",
+    "Evaluate audit risks from estimates",
+    "https://opentuition.com/acca/aaa/notes/aaa-14-relevant-accounting-standards/"
+  ],
+  "A40.0.lesson": [
+    "https://opentuition.com/acca/aaa/",
+    "Risk assessment and group audits",
+    "https://opentuition.com/acca/aaa/notes/aaa-21-group-audits/"
+  ],
+  "A40.1.lesson": [
+    "https://opentuition.com/acca/aaa/",
+    "Opinions and reporting implications",
+    "https://opentuition.com/acca/aaa/notes/aaa-25-the-auditors-report-3-types-of-audit-opinion/"
+  ],
+  "A14m3": [
+    "https://opentuition.com/acca/apm/",
+    "Assess performance metrics",
+    "https://opentuition.com/acca/apm/notes/apm-9-financial-performance-measurement/"
+  ],
+  "A41.0.lesson": [
+    "https://opentuition.com/acca/apm/",
+    "Performance indicators",
+    "https://opentuition.com/acca/apm/notes/apm-11-non-financial-performance-measurement/"
+  ],
+  "A14m4": [
+    "https://opentuition.com/acca/afm/",
+    "Alternative valuation methods",
+    "https://opentuition.com/acca/afm/notes/afm-16-the-valuation-of-acquisitions-and-mergers/"
+  ],
+  "A38.1.lesson": [
+    "https://opentuition.com/acca/afm/",
+    "Hedging alternatives",
+    "https://opentuition.com/acca/afm/notes/afm-19-foreign-exchange-risk-management-2/"
+  ],
+  "A0m1": [
+    "https://openstax.org/books/principles-financial-accounting/pages/preface",
+    "Accounting equation, journal entries and ledger balances",
+    "https://openstax.org/books/principles-financial-accounting/pages/3-1-describe-principles-assumptions-and-concepts-of-accounting-and-their-relationship-to-financial-statements"
+  ],
+  "A1m0": [
+    "https://openstax.org/books/principles-financial-accounting/pages/preface",
+    "Adjusting entries, trial balance and closing",
+    "https://openstax.org/books/principles-financial-accounting/pages/4-1-explain-the-concepts-and-guidelines-affecting-adjusting-entries"
+  ],
+  "A25.0.lesson": [
+    "https://openstax.org/books/principles-financial-accounting/pages/preface",
+    "Receivables and write-offs",
+    "https://openstax.org/books/principles-financial-accounting/pages/9-2-account-for-uncollectible-accounts-using-the-balance-sheet-and-income-statement-approaches"
+  ],
+  "A25.1.lesson": [
+    "https://openstax.org/books/principles-financial-accounting/pages/preface",
+    "Aging and allowance estimates",
+    "https://openstax.org/books/principles-financial-accounting/pages/9-2-account-for-uncollectible-accounts-using-the-balance-sheet-and-income-statement-approaches"
+  ],
+  "A26.0.lesson": [
+    "https://openstax.org/books/principles-financial-accounting/pages/preface",
+    "Perpetual inventory entries",
+    "https://openstax.org/books/principles-financial-accounting/pages/10-3-calculate-the-cost-of-goods-sold-and-ending-inventory-using-the-perpetual-method"
+  ],
+  "A26.1.lesson": [
+    "https://openstax.org/books/principles-financial-accounting/pages/preface",
+    "Physical counts and shrinkage",
+    "https://openstax.org/books/principles-financial-accounting/pages/10-4-explain-and-demonstrate-the-impact-of-inventory-valuation-errors-on-the-income-statement-and-balance-sheet"
+  ],
+  "A30.0.lesson": [
+    "https://openstax.org/books/principles-financial-accounting/pages/preface",
+    "Indirect operating cash flows",
+    "https://openstax.org/books/principles-financial-accounting/pages/16-3-prepare-the-statement-of-cash-flows-using-the-indirect-method"
+  ],
+  "A2m0": [
+    "https://openstax.org/books/principles-financial-accounting/pages/6-why-it-matters",
+    "Cash reconciliation, receivables and inventory costing",
+    "https://openstax.org/books/principles-financial-accounting/pages/8-1-analyze-fraud-in-the-accounting-workplace"
+  ],
+  "A3m0": [
+    "https://openstax.org/books/principles-financial-accounting/pages/6-why-it-matters",
+    "Depreciation, liabilities, equity and cash flow statements",
+    "https://openstax.org/books/principles-financial-accounting/pages/11-1-distinguish-between-tangible-and-intangible-assets"
+  ],
+  "A10m0": [
+    "https://openstax.org/books/principles-financial-accounting/pages/7-why-it-matters",
+    "Transaction cycles and information controls",
+    "https://openstax.org/books/principles-financial-accounting/pages/7-1-define-and-describe-the-components-of-an-accounting-information-system"
+  ],
+  "A27.0.lesson": [
+    "https://openstax.org/books/principles-financial-accounting/pages/7-why-it-matters",
+    "Transaction authorization",
+    "https://openstax.org/books/principles-financial-accounting/pages/7-1-define-and-describe-the-components-of-an-accounting-information-system"
+  ],
+  "A4m0": [
+    "https://openstax.org/books/principles-managerial-accounting/pages/preface",
+    "Job, process and activity-based costing",
+    "https://openstax.org/books/principles-managerial-accounting/pages/4-1-distinguish-between-job-order-costing-and-process-costing"
+  ],
+  "A5m0": [
+    "https://openstax.org/books/principles-managerial-accounting/pages/preface",
+    "CVP and master budgets",
+    "https://openstax.org/books/principles-managerial-accounting/pages/7-1-describe-how-and-why-managers-use-budgets"
+  ],
+  "A34.0.lesson": [
+    "https://openstax.org/books/principles-managerial-accounting/pages/preface",
+    "Linked operating budgets",
+    "https://openstax.org/books/principles-managerial-accounting/pages/7-2-prepare-operating-budgets"
+  ],
+  "A29.0.lesson": [
+    "https://openstax.org/books/principles-managerial-accounting/pages/preface",
+    "Equivalent units",
+    "https://openstax.org/books/principles-managerial-accounting/pages/5-3-explain-and-compute-equivalent-units-and-total-cost-of-production-in-an-initial-processing-stage"
+  ],
+  "A29.1.lesson": [
+    "https://openstax.org/books/principles-managerial-accounting/pages/preface",
+    "Production cost reconciliation",
+    "https://openstax.org/books/principles-managerial-accounting/pages/5-4-explain-and-compute-equivalent-units-and-total-cost-of-production-in-a-subsequent-processing-stage"
+  ],
+  "A33.0.lesson": [
+    "https://openstax.org/books/principles-managerial-accounting/pages/preface",
+    "Cost and profit centers",
+    "https://openstax.org/books/principles-managerial-accounting/pages/9-1-differentiate-between-centralized-and-decentralized-management"
+  ],
+  "A8m0": [
+    "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+    "Discounting, capital structure and cost of capital",
+    "https://openstax.org/books/principles-finance/pages/7-1-now-versus-later-concepts"
+  ],
+  "A18.0.lesson": [
+    "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+    "Percentages and compound growth",
+    "https://openstax.org/books/principles-finance/pages/7-1-now-versus-later-concepts"
+  ],
+  "A18.1.lesson": [
+    "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+    "Annuities and present value",
+    "https://openstax.org/books/principles-finance/pages/8-2-annuities"
+  ],
+  "A30.1.lesson": [
+    "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+    "Free cash flow",
+    "https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows"
+  ],
+  "A31.0.lesson": [
+    "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+    "Liquidity and leverage ratios",
+    "https://openstax.org/books/principles-finance/pages/6-1-ratios-condensing-information-into-smaller-pieces"
+  ],
+  "A32.0.lesson": [
+    "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+    "Discounted project cash flows",
+    "https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method"
+  ],
+  "C1m3": [
+    "https://openstax.org/books/university-physics-volume-1/pages/preface",
+    "Newton’s laws, units and signs",
+    "https://openstax.org/books/university-physics-volume-1/pages/5-1-forces"
+  ],
+  "C22.0.lesson": [
+    "https://openstax.org/books/university-physics-volume-1/pages/preface",
+    "Newton laws and acceleration",
+    "https://openstax.org/books/university-physics-volume-1/pages/5-1-forces"
+  ],
+  "C19.0.lesson": [
+    "https://openstax.org/books/university-physics-volume-1/pages/preface",
+    "Units and significant figures",
+    "https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics"
+  ],
+  "C19.1.lesson": [
+    "https://openstax.org/books/university-physics-volume-1/pages/preface",
+    "Motion measurements and uncertainty",
+    "https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity"
+  ],
+  "C22.1.lesson": [
+    "https://openstax.org/books/university-physics-volume-1/pages/preface",
+    "Work and energy",
+    "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+  ],
+  "C37.0.lesson": [
+    "https://openstax.org/books/university-physics-volume-1/pages/preface",
+    "Oscillations and damping",
+    "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+  ],
+  "A16.0.lesson": [
+    "https://openstax.org/books/introduction-business/pages/1-introduction",
+    "Ownership structures",
+    "https://openstax.org/books/introduction-business/pages/4-1-going-it-alone-sole-proprietorships"
+  ],
+  "A16.1.lesson": [
+    "https://openstax.org/books/introduction-business/pages/1-introduction",
+    "Functions and organizational design",
+    "https://openstax.org/books/introduction-business/pages/7-1-building-organizational-structures"
+  ],
+  "A22.0.lesson": [
+    "https://openstax.org/books/introduction-business/pages/1-introduction",
+    "Ethical decision making",
+    "https://openstax.org/books/introduction-business/pages/2-1-understanding-business-ethics"
+  ],
+  "A22.1.lesson": [
+    "https://openstax.org/books/introduction-business/pages/1-introduction",
+    "Corporate responsibility and stakeholders",
+    "https://openstax.org/books/introduction-business/pages/2-1-understanding-business-ethics"
+  ],
+  "C16.0.lesson": [
+    "https://openstax.org/books/chemistry-2e/pages/1-introduction",
+    "Composition and stoichiometry",
+    "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+  ],
+  "C16.1.lesson": [
+    "https://openstax.org/books/chemistry-2e/pages/1-introduction",
+    "Solutions and concentration",
+    "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+  ],
+  "A17.0.lesson": [
+    "https://openstax.org/books/principles-microeconomics-3e/pages/1-introduction",
+    "Demand and supply",
+    "https://openstax.org/books/principles-microeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services"
+  ],
+  "A17.1.lesson": [
+    "https://openstax.org/books/principles-microeconomics-3e/pages/1-introduction",
+    "Elasticity and pricing",
+    "https://openstax.org/books/principles-microeconomics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply"
+  ],
+  "A23.0.lesson": [
+    "https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction",
+    "GDP and national accounts",
+    "https://openstax.org/books/principles-macroeconomics-3e/pages/6-1-measuring-the-size-of-the-economy-gross-domestic-product"
+  ],
+  "A23.1.lesson": [
+    "https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction",
+    "Inflation and monetary policy",
+    "https://openstax.org/books/principles-macroeconomics-3e/pages/15-4-monetary-policy-and-economic-outcomes"
+  ],
+  "C3m0": [
+    "https://engineeringmechanicsoer.github.io/StrengthBook/",
+    "Stress, strain, torsion, bending and buckling",
+    "https://engineeringmechanicsoer.github.io/StrengthBook/Chapter%202.html"
+  ],
+  "C3m1": [
+    "https://engineeringmechanicsoer.github.io/StrengthOfMaterialsExercises/",
+    "Practice deformation calculations",
+    "https://engineeringmechanicsoer.github.io/StrengthOfMaterialsExercises/problem5_1dynamicsubmit.html"
+  ],
+  "C29.0.lesson": [
+    "https://engineeringmechanicsoer.github.io/StrengthOfMaterialsExercises/",
+    "Axial deformation",
+    "https://engineeringmechanicsoer.github.io/StrengthOfMaterialsExercises/problem5_1dynamicsubmit.html"
+  ],
+  "C4m2": [
+    "https://docs.qgis.org/latest/en/docs/training_manual/",
+    "Generate contours and profiles",
+    "https://docs.qgis.org/3.44/en/docs/training_manual/rasters/terrain_analysis.html"
+  ],
+  "C12m1": [
+    "https://docs.qgis.org/latest/en/docs/training_manual/",
+    "Map a route and compare alternatives",
+    "https://docs.qgis.org/3.44/en/docs/training_manual/vector_analysis/network_analysis.html"
+  ],
+  "C15m0": [
+    "https://docs.qgis.org/latest/en/docs/training_manual/",
+    "Prepare the site map",
+    "https://docs.qgis.org/3.44/en/docs/training_manual/assessment/index.html#create-a-base-map"
+  ],
+  "C25.0.lesson": [
+    "https://docs.qgis.org/latest/en/docs/training_manual/",
+    "Coordinate reference systems",
+    "https://docs.qgis.org/3.44/en/docs/training_manual/vector_analysis/reproject_transform.html"
+  ],
+  "C25.1.lesson": [
+    "https://docs.qgis.org/latest/en/docs/training_manual/",
+    "Buffers and spatial joins",
+    "https://docs.qgis.org/3.44/en/docs/training_manual/vector_analysis/basic_analysis.html"
+  ],
+  "C0m0": [
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "Derivatives and integrals for engineering applications",
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/"
+  ],
+  "S0.unit2": [
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "Optimization and related rates",
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/part-b-optimization-related-rates-and-newtons-method/"
+  ],
+  "S0.unit3": [
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "Definite integrals and the fundamental theorem",
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/part-b-second-fundamental-theorem-areas-volumes/"
+  ],
+  "S0m1": [
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "Partial derivatives, multiple integrals and Lagrange multipliers",
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/"
+  ],
+  "C0m1": [
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "Extension: multivariable methods",
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/"
+  ],
+  "C20.0.lesson": [
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "Partial differentiation",
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/"
+  ],
+  "S29.0.lesson": [
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "Gradients and directional derivatives",
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/part-b-chain-rule-gradient-and-directional-derivatives/"
+  ],
+  "S29.1.lesson": [
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "Constraints and stationary points",
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/part-c-lagrange-multipliers-and-constrained-differentials/"
+  ],
+  "C20.1.lesson": [
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "Area and volume integrals",
+    "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/3.-double-integrals-and-line-integrals-in-the-plane/part-a-double-integrals/"
+  ],
+  "S0m2": [
+    "https://tutorial.math.lamar.edu/",
+    "Extra derivative and integral drills",
+    "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx"
+  ],
+  "C0m4": [
+    "https://tutorial.math.lamar.edu/",
+    "Algebra and trigonometry refresher",
+    "https://tutorial.math.lamar.edu/Classes/Alg/Alg.aspx"
+  ],
+  "S0m3": [
+    "https://www.3blue1brown.com/topics/calculus",
+    "Visual intuition for limits",
+    "https://www.3blue1brown.com/lessons/limits/"
+  ],
+  "C0m3": [
+    "https://www.3blue1brown.com/topics/calculus",
+    "Visualize rates of change",
+    "https://www.3blue1brown.com/lessons/derivatives/"
+  ],
+  "S1m1": [
+    "https://www.3blue1brown.com/topics/linear-algebra",
+    "Visualize basis changes",
+    "https://www.3blue1brown.com/lessons/change-of-basis/"
+  ],
+  "S6m0": [
+    "https://online.stat.psu.edu/stat506/",
+    "Choose a sampling design",
+    "https://online.stat.psu.edu/stat506/Lesson01"
+  ],
+  "S28.1.lesson": [
+    "https://online.stat.psu.edu/stat506/",
+    "Cluster sampling and weights",
+    "https://online.stat.psu.edu/stat506/Lesson07"
+  ],
+  "A35.1.lesson": [
+    "https://online.stat.psu.edu/stat506/",
+    "Systematic and random selection",
+    "https://online.stat.psu.edu/stat506/Lesson08"
+  ],
+  "S32.0.lesson": [
+    "https://online.stat.psu.edu/stat504/index",
+    "Contingency tables",
+    "https://online.stat.psu.edu/stat504/Lesson03"
+  ],
+  "S32.1.lesson": [
+    "https://online.stat.psu.edu/stat504/index",
+    "Independence and association",
+    "https://online.stat.psu.edu/stat504/Lesson03"
+  ],
+  "S1m0": [
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "Matrix operations, rank, eigenvalues and least squares",
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-2-elimination-with-matrices/"
+  ],
+  "C0m2": [
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "Solve linear systems and verify by substitution",
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-2-elimination-with-matrices/"
+  ],
+  "S27.0.lesson": [
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "Orthogonal projection",
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-15-projections-onto-subspaces/"
+  ],
+  "S27.1.lesson": [
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "Singular value decomposition",
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/"
+  ],
+  "S14m1": [
+    "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/",
+    "Track: stochastic processes",
+    "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/resources/lecture-1-introduction-and-probability-review/"
+  ],
+  "S30.0.lesson": [
+    "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/",
+    "Transition probabilities",
+    "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/resources/lecture-7-finite-state-markov-chains-the-matrix-approach/"
+  ],
+  "S30.1.lesson": [
+    "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/",
+    "Stationary distributions",
+    "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/resources/lecture-8-markov-eigenvalues-and-eigenvectors/"
+  ],
+  "S0.unit4": [
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "Substitution and integration by parts",
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-4-techniques-of-integration/"
+  ],
+  "S0.unit5": [
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "Improper integrals and Taylor series",
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-5-exploring-the-infinite/"
+  ],
+  "C1m0": [
+    "https://engineeringstatics.org/",
+    "Resolve forces, moments and couples",
+    "https://engineeringstatics.org/Chapter_04.html"
+  ],
+  "C2m0": [
+    "https://engineeringstatics.org/",
+    "Support reactions, distributed loads and trusses",
+    "https://engineeringstatics.org/Chapter_05.html"
+  ],
+  "C3m3": [
+    "https://engineeringstatics.org/Chapter_08-geogebra-interactives.html",
+    "Explore section properties",
+    "https://engineeringstatics.org/Chapter_10.html"
+  ],
+  "C5m2": [
+    "https://engineeringstatics.org/Chapter_08-geogebra-interactives.html",
+    "Interactive equilibrium check",
+    "https://engineeringstatics.org/Chapter_05-equilibrium-examples-.html"
+  ],
+  "C29.1.lesson": [
+    "https://engineeringmechanicsoer.github.io/StrengthBook/",
+    "Beam deflections",
+    "https://engineeringmechanicsoer.github.io/StrengthBook/Chapter%2011.html"
+  ],
+  "C12m0": [
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/index.php",
+    "Alignment, traffic, pavement and network capacity",
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/511_FundParams.html"
+  ],
+  "C32.0.lesson": [
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/index.php",
+    "Speed, density and flow",
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/511_FundParams.html"
+  ],
+  "C32.1.lesson": [
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/index.php",
+    "Signal timing and capacity",
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/571_TrSignal.html"
+  ],
+  "C33.0.lesson": [
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/index.php",
+    "Subgrade and pavement layers",
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/403_PavMatSoil.html"
+  ],
+  "C33.1.lesson": [
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/index.php",
+    "Traffic loading and deterioration",
+    "https://www.civil.iitb.ac.in/~vmtom/nptel/402_FacAffPavDes.html"
+  ],
+  "A1m3": [
+    "https://www.gnucash.org/",
+    "Reproduce the closing cycle in software",
+    "https://www.gnucash.org/docs/v5/C/gnucash-guide/chapter_txns.html"
+  ],
+  "A21.1.lesson": [
+    "https://www.gnucash.org/",
+    "Posting and balancing transactions",
+    "https://www.gnucash.org/docs/v5/C/gnucash-guide/chapter_txns.html"
+  ],
+  "A21.0.lesson": [
+    "https://www.gnucash.org/",
+    "Chart of accounts",
+    "https://www.gnucash.org/docs/v5/C/gnucash-guide/chapter_accts.html"
+  ],
+  "C6m1": [
+    "https://openseespydoc.readthedocs.io/",
+    "Verify frame response computationally",
+    "https://openseespydoc.readthedocs.io/en/latest/src/PortalFrame2d.html"
+  ],
+  "C14m4": [
+    "https://openseespydoc.readthedocs.io/",
+    "Python solver interface",
+    "https://openseespydoc.readthedocs.io/en/latest/src/PortalFrame2d.html"
+  ],
+  "C37.1.lesson": [
+    "https://openseespydoc.readthedocs.io/",
+    "Modal analysis",
+    "https://openseespydoc.readthedocs.io/en/latest/src/eigen.html"
+  ],
+  "S12m2": [
+    "https://www.pymc.io/projects/examples/en/latest/",
+    "Reproduce the posterior computationally",
+    "https://www.pymc.io/projects/examples/en/latest/samplers/sampling_conjugate_step.html"
+  ],
+  "S39.0.lesson": [
+    "https://www.pymc.io/projects/examples/en/latest/",
+    "Posterior sampling",
+    "https://www.pymc.io/projects/examples/en/latest/samplers/sampling_conjugate_step.html"
+  ],
+  "S13m2": [
+    "https://www.pymc.io/projects/examples/en/latest/",
+    "Fit and diagnose a hierarchical model",
+    "https://www.pymc.io/projects/examples/en/latest/case_studies/hierarchical_partial_pooling.html"
+  ],
+  "S39.1.lesson": [
+    "https://www.pymc.io/projects/examples/en/latest/",
+    "Trace diagnostics and posterior prediction",
+    "https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/posterior_predictive.html#posterior-predictive"
+  ],
+  "S3m2": [
+    "https://www.randomservices.org/random/",
+    "Simulate the law of large numbers and the CLT",
+    "https://www.randomservices.org/random/sample/LLN.html"
+  ],
+  "S26.0.lesson": [
+    "https://www.randomservices.org/random/",
+    "Random samples and simulation",
+    "https://www.randomservices.org/random/sample/index.html"
+  ],
+  "C13m0": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Quantities, costs and earned value",
+    "https://www.cmu.edu/cee/projects/PMbook/05_Cost_Estimation.html"
+  ],
+  "C38.0.lesson": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Cost estimation and escalation",
+    "https://www.cmu.edu/cee/projects/PMbook/05_Cost_Estimation.html"
+  ],
+  "C38.1.lesson": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Discounted life-cycle costs",
+    "https://www.cmu.edu/cee/projects/PMbook/06_Economic_Evaluation_of_Facility_Investments.html"
+  ],
+  "C43.1.lesson": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Evaluation of project alternatives",
+    "https://www.cmu.edu/cee/projects/PMbook/06_Economic_Evaluation_of_Facility_Investments.html"
+  ],
+  "C39.0.lesson": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Precedence networks and float",
+    "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html"
+  ],
+  "C40.0.lesson": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Quality control and inspections",
+    "https://www.cmu.edu/cee/projects/PMbook/13_Quality_Control_and_Safety_During_Construction.html"
+  ],
+  "C40.1.lesson": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Uncertainty in project planning",
+    "https://www.cmu.edu/cee/projects/PMbook/09_Construction_Planning.html"
+  ],
+  "C44.1.lesson": [
+    "https://www.cmu.edu/cee/projects/PMbook/index.html",
+    "Change orders and documentation",
+    "https://www.cmu.edu/cee/projects/PMbook/12_Cost_Control,_Monitoring,_and_Accounting.html"
+  ],
+  "C11m3": [
+    "https://www.hec.usace.army.mil/software/hec-ras/",
+    "Channel flow modeling",
+    "https://www.hec.usace.army.mil/confluence/rasdocs/rasum/6.4/working-with-hec-ras"
+  ],
+  "C30.1.lesson": [
+    "https://www.hec.usace.army.mil/software/hec-ras/",
+    "Cross sections and water profiles",
+    "https://www.hec.usace.army.mil/confluence/rasdocs/rasum/6.4/working-with-hec-ras"
+  ],
+  "C41.1.lesson": [
+    "https://www.hec.usace.army.mil/software/hec-ras/",
+    "Hydraulic boundary conditions",
+    "https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/latest/basic-data-requirements/steady-flow-data"
+  ],
+  "C11m4": [
+    "https://www.hec.usace.army.mil/software/hec-hms/",
+    "Rainfall–runoff modeling",
+    "https://www.hec.usace.army.mil/software/hec-hms/documentation.aspx"
+  ],
+  "C15m2": [
+    "https://www.hec.usace.army.mil/software/hec-hms/",
+    "Model drainage scenarios",
+    "https://www.hec.usace.army.mil/software/hec-hms/documentation.aspx"
+  ],
+  "C31.0.lesson": [
+    "https://www.hec.usace.army.mil/software/hec-hms/",
+    "Loss models and effective rainfall",
+    "https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/canopy-surface-infiltration-and-runoff-volume/infiltration/available-loss-methods"
+  ],
+  "C31.1.lesson": [
+    "https://www.hec.usace.army.mil/software/hec-hms/",
+    "Runoff hydrographs",
+    "https://www.hec.usace.army.mil/software/hec-hms/documentation.aspx"
+  ],
+  "C41.0.lesson": [
+    "https://www.hec.usace.army.mil/software/hec-hms/",
+    "Catchment runoff scenarios",
+    "https://www.hec.usace.army.mil/software/hec-hms/documentation.aspx"
+  ],
+  "S7m1": [
+    "https://www.statlearning.com/",
+    "Fit a model and check interactions in R",
+    "https://www.statlearning.com/resources-second-edition"
+  ],
+  "S8m1": [
+    "https://www.statlearning.com/",
+    "Fit and compare classifiers",
+    "https://www.statlearning.com/resources-second-edition"
+  ],
+  "S34.1.lesson": [
+    "https://www.statlearning.com/",
+    "Cross-validation and feature selection",
+    "https://www.statlearning.com/resources-second-edition"
+  ],
+  "S38.0.lesson": [
+    "https://www.statlearning.com/",
+    "Polynomial regression",
+    "https://www.statlearning.com/resources-second-edition"
+  ],
+  "S38.1.lesson": [
+    "https://www.statlearning.com/",
+    "Splines and smoothers",
+    "https://www.statlearning.com/resources-second-edition"
+  ],
+  "S13m0": [
+    "https://www.statlearning.com/",
+    "Regularization, trees, cross-validation and SVMs",
+    "https://www.statlearning.com/resources-second-edition"
+  ],
+  "S4m1": [
+    "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/",
+    "Derive moment and likelihood estimators",
+    "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/resources/lecture-6-video/"
+  ],
+  "S5m1": [
+    "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/",
+    "Fisher information, efficiency and sufficiency",
+    "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/resources/lecture-5-video/"
+  ],
+  "C14m0": [
+    "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/",
+    "Element formulation and convergence",
+    "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/video_galleries/linear/"
+  ],
+  "C42.1.lesson": [
+    "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/",
+    "Error and convergence",
+    "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/video_galleries/linear/"
+  ],
+  "C10m0": [
+    "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e",
+    "Bearing capacity, foundations and settlement",
+    "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e/05%3A_BEARING_CAPACITY_OF_SHALLOW_FOUNDATIONS"
+  ],
+  "C34.0.lesson": [
+    "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e",
+    "Settlement mechanisms",
+    "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e/04%3A_SETTLEMENT_OF_SHALLOW_FOUNDATIONS"
+  ],
+  "C5m0": [
+    "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29",
+    "Determinacy, influence lines and force diagrams",
+    "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.09%3A_Influence_Lines_for_Statically_Determinate_Structures"
+  ],
+  "S14m3": [
+    "https://matheusfacure.github.io/python-causality-handbook/landing-page.html",
+    "Implement the causal design in Python",
+    "https://matheusfacure.github.io/python-causality-handbook/01-Introduction-To-Causality.html"
+  ],
+  "C14m3": [
+    "https://gmsh.info/",
+    "Generate and refine a mesh",
+    "https://gmsh.info/doc/texinfo/gmsh.html#Gmsh-tutorial"
+  ],
+  "C42.0.lesson": [
+    "https://gmsh.info/",
+    "Mesh refinement",
+    "https://gmsh.info/doc/texinfo/gmsh.html#Gmsh-tutorial"
+  ],
+  "C4m4": [
+    "https://librecad.org/",
+    "Alternative 2D drafting tool",
+    "https://docs.librecad.org/en/latest/"
+  ],
+  "C17.0.lesson": [
+    "https://librecad.org/",
+    "Coordinates and layers",
+    "https://docs.librecad.org/en/latest/"
+  ],
+  "C17.1.lesson": [
+    "https://librecad.org/",
+    "Dimensioning and drawing scales",
+    "https://docs.librecad.org/en/latest/"
+  ],
+  "A14m2": [
+    "https://www.libreoffice.org/",
+    "Spreadsheet setup",
+    "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html"
+  ],
+  "A15m2": [
+    "https://www.libreoffice.org/",
+    "Build and stress-test a five-year projection",
+    "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html"
+  ],
+  "C13m2": [
+    "https://www.libreoffice.org/",
+    "Cost spreadsheet",
+    "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html"
+  ],
+  "A20.0.lesson": [
+    "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html",
+    "Relative and absolute references",
+    "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html#toc20"
+  ],
+  "C15m4": [
+    "https://bonsaibim.org/",
+    "Coordinate the BIM model",
+    "https://docs.bonsaibim.org/"
+  ],
+  "C36.0.lesson": [
+    "https://bonsaibim.org/",
+    "IFC elements and properties",
+    "https://docs.bonsaibim.org/"
+  ],
+  "C36.1.lesson": [
+    "https://bonsaibim.org/",
+    "Model quantities and drawing exchange",
+    "https://docs.bonsaibim.org/"
+  ],
+  "C44.0.lesson": [
+    "https://bonsaibim.org/",
+    "Model coordination and issues",
+    "https://docs.bonsaibim.org/"
+  ],
+  "C6m2": [
+    "https://www.python.org/",
+    "Python setup",
+    "https://www.python.org/downloads/"
+  ],
+  "C6m3": [
+    "https://octave.org/",
+    "Alternative matrix solver",
+    "https://docs.octave.org/latest/Solving-Systems-of-Linear-Equations.html"
+  ],
+  "S0m0": [
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "Limits and differentiation",
+    "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/"
+  ],
+  "S2m0": [
+    "https://stat110.hsites.harvard.edu/youtube",
+    "Counting, conditional probability and Bayes’ rule",
+    "https://www.youtube.com/watch?v=KbB0FjPg0mw"
+  ],
+  "S19.0.lesson": [
+    "https://stat110.hsites.harvard.edu/youtube",
+    "Counting by multiplication",
+    "https://www.youtube.com/watch?v=KbB0FjPg0mw"
+  ],
+  "S19.1.lesson": [
+    "https://stat110.hsites.harvard.edu/youtube",
+    "Permutations and combinations",
+    "https://www.youtube.com/watch?v=KbB0FjPg0mw"
+  ],
+  "S3m0": [
+    "https://stat110.hsites.harvard.edu/youtube",
+    "Intuition for expectation",
+    "https://www.youtube.com/watch?v=LX2q356N2rU"
+  ],
+  "S4m2": [
+    "https://www.youtube.com/@statquest",
+    "Visual check for maximum likelihood",
+    "https://www.youtube.com/watch?v=XepXtl9YKwc"
+  ],
+  "A1m1": [
+    "https://www.youtube.com/@AccountingStuff",
+    "Recap accruals",
+    "https://www.youtube.com/watch?v=H0N7tvXuJlU"
+  ]
+}

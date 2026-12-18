@@ -11,6 +11,7 @@ from metadata import metadata
 from external_routes import identity as url_identity, resolve
 
 from migrations.curriculum import expand
+from migrations.endpoints import upgrade_endpoints
 from migrations.upgrade import upgrade_records, upgrade_enrollments, upgrade_assessments, upgrade_focus, meaningful
 
 ROOT = Path(__file__).parent.resolve()
@@ -99,6 +100,14 @@ def db(write=False):
                 replace(conn, saved)
                 conn.execute("PRAGMA user_version=5")
             conn.commit()
+        if conn.execute("PRAGMA user_version").fetchone()[0] < 6:
+            conn.execute("BEGIN IMMEDIATE")
+            if conn.execute("PRAGMA user_version").fetchone()[0] < 6:
+                saved = read(conn)
+                upgrade_endpoints(saved)
+                replace(conn, saved)
+                conn.execute("PRAGMA user_version=6")
+            conn.commit()
         conn.execute("BEGIN IMMEDIATE" if write else "BEGIN")
         yield conn
         conn.commit()
@@ -183,6 +192,8 @@ def validate(table, r, conn):
                 ).fetchone(),
                 "Local PDF missing. Import a full backup.",
             )
+    if table == "links" and "endpoint" in r:
+        check(isinstance(r["endpoint"], str) and web(r["endpoint"]), "Invalid lesson endpoint")
     if table == "lessons":
         if "sectionPercent" in r:
             number(r["sectionPercent"], 0, 100)
@@ -404,6 +415,7 @@ def save(payload: dict):
             if payload.get("lessons") and not any(l.get("focus") for l in payload["lessons"]):
                 upgrade_focus(payload)
             expand(payload)
+            upgrade_endpoints(payload)
         replace(conn, payload)
         if payload.get("rotate"):
             conn.execute("UPDATE settings SET token=?", (secrets.token_urlsafe(32),))
@@ -556,7 +568,9 @@ def extension(req: Request, payload: dict):
         owner_url = payload.get("ownerUrl")
         if not isinstance(owner_url, str) or len(owner_url) > 2048 or not web(owner_url):
             owner_url = None
-        row, match = resolve(url, records, owner_url)
+        section_links = [(rid, json.loads(data).get("endpoint"))
+                         for rid, data in conn.execute("SELECT resource,data FROM links")]
+        row, match = resolve(url, records, owner_url, section_links)
         changed = False
         if action == "link":
             check(match in ("unmatched", "section"), "This page already has a saved link")
@@ -571,7 +585,7 @@ def extension(req: Request, payload: dict):
             row["pageAliases"] = [a for a in row["pageAliases"] if url_identity(a) != url_identity(url)]
             update_aliases(conn, row)
             conn.execute("UPDATE settings SET version=version+1")
-            row, match = resolve(url, records, owner_url)
+            row, match = resolve(url, records, owner_url, section_links)
         elif not row and action == "add":
             check(match != "ambiguous", "Several resources match. Open the exact saved link.")
             rid = str(uuid.uuid4())

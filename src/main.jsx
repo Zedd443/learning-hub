@@ -955,7 +955,10 @@ function Hub() {
         )
       : [];
     const pos = list.indexOf(l);
-    const url =
+    const endpoint = l && r && d.links.find(
+      (link) => link.lesson === l.id && link.resource === r.id,
+    )?.endpoint;
+    const url = endpoint || (
       scoped &&
       l.sectionPath &&
       r.url ===
@@ -968,7 +971,7 @@ function Hub() {
           ? "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx"
           : r?.url.startsWith("pdf:")
             ? "/api/pdf/" + r.url.slice(4)
-            : r?.url;
+            : r?.url);
     return (
       <>
         {crumbs(page, target)}
@@ -1075,8 +1078,13 @@ function Hub() {
                   rel="noreferrer"
                 >
                   <ExternalLink />
-                  Open original
+                  {endpoint ? "Open section" : "Open original"}
                 </a>
+                {endpoint && (
+                  <a className="button" href={r.url} target="_blank" rel="noreferrer">
+                    Full resource
+                  </a>
+                )}
                 {!r.url.startsWith("pdf:") && (
                   <p className="tracking-note">
                     <Puzzle />{" "}
