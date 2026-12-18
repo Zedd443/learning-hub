@@ -983,26 +983,12 @@ function Hub() {
             {course && enrollmentButton(course, true)}
           </div>
         )}
-        {l && (
-          <button onClick={() => hide(!hidden)}>
-            {hidden ? <PanelLeftOpen /> : <PanelLeftClose />}Lessons
-          </button>
+        {l && course && (
+          <a className="button" href={href("courses", course.id)}>
+            <ArrowLeft /> Back
+          </a>
         )}
         <div className="workspace">
-          {l && !hidden && (
-            <div className="panel outline">
-              {list.map((x) => (
-                <a
-                  className={l === x ? "active" : ""}
-                  key={x.id}
-                  href={href("lessons", x.id)}
-                >
-                  {x.focus || x.title}
-                  {badge("lessons", x)}
-                </a>
-              ))}
-            </div>
-          )}
           <div className="content">
             {l && (
               <>
